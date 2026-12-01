@@ -10,6 +10,68 @@
   },
   "mods": [
     {
+      "id": "absolum",
+      "title_id": "0100A83022A22000",
+      "name": "Absolum",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật v1.22",
+      "tagline": "Beat 'em up roguelite giả tưởng của Dotemu và Guard Crush: bốn đứa con của Uchawi chống lại Vua Mặt Trời Azra.",
+      "developer": "Dotemu / Guard Crush Games / Supamonks",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Hành động",
+        "Beat 'em up",
+        "Roguelite"
+      ],
+      "description": [
+        "Absolum là game beat 'em up roguelite với nét vẽ tay, chơi một mình hoặc hai người. Thế giới Talamh tan hoang sau Đại Thảm Hoạ, Vua Mặt Trời Azra lập Hội Đỏ Thẫm cấm phép thuật và săn lùng pháp sư. Karl, Galandra, Cider và Brome - những đứa con được Nữ Tu Rễ Uchawi hồi sinh - lên đường giải phóng vùng đất, mỗi lần gục ngã lại tái sinh và mạnh hơn.",
+        "Bản Việt hoá dịch toàn bộ cốt truyện, hội thoại nhân vật và NPC, giao diện, menu, hướng dẫn, mô tả kỹ năng và hiệu ứng. Font chữ thay trọn bộ để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật v1.22",
+          "text": "Bản Việt hoá làm trên bản cập nhật v1.22 của game. Bản khác có thể giữ tiếng Anh hoặc lỗi chữ."
+        }
+      ],
+      "done": [
+        "Toàn bộ cốt truyện, hội thoại nhân vật và NPC",
+        "Giao diện, menu, hướng dẫn, cài đặt",
+        "Mô tả Nghi Thức, Talent, Arcana, Trinket, vật phẩm và hiệu ứng"
+      ],
+      "kept": [
+        "Tên Nghi Thức (Ritual), Talent, Arcana, Trinket, vật phẩm (giữ tiếng Anh)",
+        "Thuật ngữ chiến đấu Deflect, Clash, Punish, Pressure",
+        "Chữ nằm trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 4982,
+        "kept": 1203,
+        "total": 0,
+        "chars": 231697
+      },
+      "sha256": "632a8fd74a15b3b82ca8dc22c69ad057b7b454d249327018d524985614c69774",
+      "size": 12228446,
+      "cd": "5d25776c07ddf1a5c948881bbf8d58d698df7f3a973d7568f603eba873ffe7d5",
+      "fh": [
+        "80b5bf00ef826b728027d363fde41035",
+        "452c5618922d2d2a3a6baf9087f5385b",
+        "517ebe14b363ba1f1612a1ab81f88a31",
+        "4ca90dfb16dd74f8c275c36a6e8a6655",
+        "a3d2992055f4f5981c80522dab5966bf"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Absolum_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/absolum_cover.jpg",
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/absolum_bg.jpg"
+    },
+    {
       "id": "acrc",
       "title_id": "010044700DEB0000",
       "name": "Assassin's Creed: The Rebel Collection",
@@ -5059,10 +5121,10 @@
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
       "stats": {
-        "lines": 28029,
-        "kept": 3880,
-        "total": 0,
-        "chars": 1304675
+        "lines": 27575,
+        "kept": 5231,
+        "total": 32806,
+        "chars": 1300411
       },
       "sha256": "321a62cfeb680bc8e467289d692ff54a53201018ba2d0a0edef7f113f679b66b",
       "size": 12724824,
@@ -14343,7 +14405,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1796056746,
+  "seq": 1796101017,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
