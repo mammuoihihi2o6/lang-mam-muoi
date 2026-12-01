@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "build": 44,
-    "version": "M12",
-    "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Mammuoihihi_M12.nro",
-    "sha256": "e530f5d4d07e18f339a3e17174828410d2d45d6370770cd9f6c5c78c11ccf8fe",
-    "size": 12978848,
-    "notes": "• Màn chi tiết bản Việt hoá có mục mới \"Phạm Vi Bản Dịch\": số câu đã dịch, số câu giữ nguyên tiếng Anh, số chữ tiếng Việt.\n• Hiện rõ danh sách nội dung đã dịch và những gì giữ nguyên (tên riêng, tên chiêu, vật phẩm...)."
+    "build": 45,
+    "version": "M13",
+    "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Mammuoihihi_M13.nro",
+    "sha256": "fedb5f4c15560a47d07641315932085c1bc1db8bf4314816a069a85a978d66e4",
+    "size": 12982944,
+    "notes": "• Ảnh bìa game đổi sang khung vuông 1:1 giống icon game Switch.\n• Cài bản Việt hoá thẳng từ cửa hàng SwitchU ở menu HOME: chọn game là app tự mở trang chi tiết và bắt đầu cài.\n• Thanh trạng thái hiện \"Chưa có mạng\" khi Switch mất kết nối, không còn hiện địa chỉ IP sai."
   },
   "mods": [
     {
@@ -67,9 +67,9 @@
         "a3d2992055f4f5981c80522dab5966bf"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Absolum_VietHoa_full_v1.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/absolum_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/absolum_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/absolum_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "acrc",
@@ -14405,7 +14405,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1796101017,
+  "seq": 1796116452,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
