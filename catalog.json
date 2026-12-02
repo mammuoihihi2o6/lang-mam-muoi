@@ -7385,7 +7385,7 @@
       "id": "grime-ii",
       "title_id": "010003402954C000",
       "name": "GRIME II",
-      "mod_version": "v1",
+      "mod_version": "v2",
       "game_version": "bản gốc v0",
       "tagline": "Một thân xác vô diện mang trong mình cơn đói nuốt cả thế giới, lang thang giữa những sinh vật được nặn từ đất sét, đá và sứ.",
       "developer": "Clover Bite / Kwalee",
@@ -7420,7 +7420,7 @@
         "Tên vật phẩm, vũ khí, trang bị, quái vật, chủng loài và cơ chế (Force, Grasp, Parry, Molds…)",
         "Chữ nằm trong ảnh (logo)"
       ],
-      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "changelog": "v2: sửa lỗi game bị crash ngay khi mở trên máy Switch thật (plugin Việt hoá mới). v1: bản đầu tiên trên app, dịch 100%.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
       "stats": {
@@ -7429,19 +7429,19 @@
         "total": 5960,
         "chars": 335008
       },
-      "sha256": "9d5325c058f63f150854c38b6ea8050389a13bda294cd9ff52ccc2d3c5aec1db",
-      "size": 3593849,
-      "cd": "2ca14a147d8f39c62dfdef7a1620b09569640fb16d6af4a13a56849b69e6b816",
+      "sha256": "550626b02ddda28fbd2d3ededaf0379f247a3600a507530e84eb524fb3163ac5",
+      "size": 3593835,
+      "cd": "79975dfceb0edb12f8b26cd68445c22dd917db5588522dd93c59c8c919dbffd3",
       "fh": [
         "ece6fe3a7711f5acba1155ec8ac39eb5",
-        "e4ca47fcaf0d02770fe994a6c315922f",
+        "640c23c1c5f22488adab646579ab58bd",
         "9735cb9fe41fd66bb20ef60a67627b45",
         "19831de4bc2cdbcab1ec38d90310dc4e"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/GRIMEII_VietHoa_full_v1.zip",
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/GRIMEII_VietHoa_full_v2.zip",
+      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/grime-ii_cover.e7a54790.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/grime-ii_bg.jpg",
-      "mirrors": []
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/grime-ii_bg.jpg"
     },
     {
       "id": "grime",
@@ -14405,7 +14405,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1796116452,
+  "seq": 1796182632,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
