@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "build": 45,
-    "version": "M13",
-    "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Mammuoihihi_M13.nro",
-    "sha256": "fedb5f4c15560a47d07641315932085c1bc1db8bf4314816a069a85a978d66e4",
-    "size": 12982944,
-    "notes": "• Ảnh bìa game đổi sang khung vuông 1:1 giống icon game Switch.\n• Cài bản Việt hoá thẳng từ cửa hàng SwitchU ở menu HOME: chọn game là app tự mở trang chi tiết và bắt đầu cài.\n• Thanh trạng thái hiện \"Chưa có mạng\" khi Switch mất kết nối, không còn hiện địa chỉ IP sai."
+    "build": 46,
+    "version": "M14",
+    "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Mammuoihihi_M14.nro",
+    "sha256": "b242a91aef23273793760bc2f5c51cbc4d6efce367e9eafeacfda9f0d799ba6e",
+    "size": 12987040,
+    "notes": "• Cài Việt hoá nhanh hơn: giải nén và ghi thẻ SD chạy song song, tải xong là gần như cài xong ngay, không còn phải chờ giải nén thêm vài giây."
   },
   "mods": [
     {
@@ -7439,9 +7439,9 @@
         "19831de4bc2cdbcab1ec38d90310dc4e"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/GRIMEII_VietHoa_full_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/grime-ii_cover.e7a54790.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/grime-ii_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/grime-ii_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "grime",
@@ -14405,7 +14405,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1796182632,
+  "seq": 1796209716,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
