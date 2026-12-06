@@ -1675,8 +1675,8 @@
         "02530d61f50a40351cc6c74520044292"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ArisenForceLifeDevotee_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/arisen-force_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/arisen-force_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "armello",
@@ -1720,6 +1720,43 @@
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/armello_cover.dca1aea4.jpg",
       "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/armello_bg.jpg",
       "mirrors": []
+    },
+    {
+      "id": "astrea-six-sided-oracles",
+      "title_id": "010071401A274000",
+      "name": "Astrea: Six-Sided Oracles",
+      "mod_version": "v1",
+      "game_version": "Xem bài gốc trên Discord",
+      "tagline": "Roguelike xây bộ xúc xắc: tung xúc xắc, hoá giải lời nguyền và vượt qua các vòng thử thách của nữ tư tế Astrea.",
+      "developer": "Little Leo Games",
+      "release": "",
+      "translator": "Phùng Hồng Quân",
+      "tags": [
+        "Việt hoá",
+        "Roguelike",
+        "Xúc xắc",
+        "Chiến thuật"
+      ],
+      "description": [
+        "Roguelike xây bộ xúc xắc: tung xúc xắc, hoá giải lời nguyền và vượt qua các vòng thử thách của nữ tư tế Astrea."
+      ],
+      "highlights": [],
+      "done": [],
+      "kept": [],
+      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-game trên Discord Làng Mắm Muối. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Phùng Hồng Quân.",
+      "cover_focus": 0.5,
+      "sha256": "75486f98685ee15bc88a3a727e29d60ee0b5b266c710d942d7c6a4b9f3f77257",
+      "size": 48076144,
+      "cd": "8e835677320061a78c03c34f01e2076a0423fc7c225a24241df16935cc5c06dd",
+      "fh": [
+        "e87371c0e29097afb649d320bc38fc98",
+        "8ef90164294d64a132ab755dd1c2aa9d",
+        "6513d7810466c614edf087abcdd93a13"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/AstreaSixSidedOracles_VietHoa.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/astrea-six-sided-oracles_cover.jpg"
     },
     {
       "id": "backpack-hero",
@@ -1854,8 +1891,8 @@
         "7fd6df391d89c80e641ce2e6c5a46366"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Balatro_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/balatro_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/balatro_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "bang-bang-bandits",
@@ -3340,8 +3377,8 @@
         "b0d953a22f673ce608cf25bae5eee9d1"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/BeholderConductor_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/beholder-conductor_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/beholder-conductor_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "beyond-galaxyland",
@@ -3512,9 +3549,9 @@
         "61bc1e908c2eb7a8229641ee9806b2fa"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/BoomerangFu_VietHoa_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/boomerang-fu_cover.ec4374e6.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/boomerang-fu_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/boomerang-fu_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "borderlands-3",
@@ -3552,8 +3589,8 @@
         "8770cdae350e028f846eefdcf05771d9"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Borderlands3_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/borderlands-3_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/borderlands-3_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "botworld-odyssey",
@@ -3807,51 +3844,8 @@
         "1d948e147b7faed4efd1270d9f889c05"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/CaptainToadTreasureTracker_VietHoa_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/captain-toad-treasure-tracker_cover.20928d5e.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/captain-toad-treasure-tracker_bg.jpg"
-    },
-    {
-      "id": "card-shark",
-      "title_id": "0100E20012952000",
-      "name": "Card Shark",
-      "mod_version": "v1",
-      "game_version": "Update 1.36.2207081544 (v262144), TID 0100E20012952000",
-      "tagline": "Phiêu lưu cốt truyện về những phi vụ lận bài ở nước Pháp thế kỷ 18; bạn học các kỹ thuậ...",
-      "developer": "",
-      "release": "",
-      "translator": "Bonano",
-      "tags": [
-        "Việt hoá"
-      ],
-      "description": [
-        "Phiêu lưu cốt truyện về những phi vụ lận bài ở nước Pháp thế kỷ 18; bạn học các kỹ thuật ảo thuật bài thật để lừa giới quý tộc."
-      ],
-      "highlights": [
-        {
-          "text": "Update 1.36.2207081544 (v262144), TID 0100E20012952000",
-          "title": "Dùng cho bản"
-        }
-      ],
-      "done": [],
-      "kept": [],
-      "changelog": "Tương thích bản cập nhật 1.36.2207081544 (v262144).",
-      "credit": "Việt hoá bởi Bonano.",
-      "cover_focus": 0.5,
-      "sha256": "a8ca28b8342d3af260322a3364da54b27a892e853357de6a4ead7579dbb4b6c2",
-      "size": 867992921,
-      "cd": "863ef3566a53d7726320f550770677619d4e36c28d10c37a2d208de9ae4cbd4f",
-      "fh": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "0870b57877ec9f1f3cb61865c915d955"
-      ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/CardShark_VietHoa.zip",
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/card-shark_cover.ad38e06b.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/card-shark_bg.e7ee1d3d.jpg",
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/captain-toad-treasure-tracker_bg.jpg",
       "mirrors": []
     },
     {
@@ -3939,9 +3933,9 @@
         "556d2dc867829fcaf0319fe6b292dfef"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/CatQuest3_VietHoa_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cat-quest-3_cover.e6bea1a6.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cat-quest-3_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cat-quest-3_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "cbc",
@@ -4210,8 +4204,8 @@
         "5fc78dc2b241a4a4cde5c5417d5b85c1"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ContraOperationGaluga_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/contra-operation-galuga_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/contra-operation-galuga_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "cooking-mama-cookstar",
@@ -4869,9 +4863,9 @@
         "7400048fced7bba0678dabf8c48094bd"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Diablo2Resurrected_VietHoa_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/diablo-2-resurrected_cover.b5a70b9f.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/diablo-2-resurrected_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/diablo-2-resurrected_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "dicefolk",
@@ -5236,6 +5230,41 @@
       "mirrors": []
     },
     {
+      "id": "dmc3-special-edition",
+      "title_id": "01007B600D5BC000",
+      "name": "Devil May Cry 3 Special Edition",
+      "mod_version": "v1",
+      "game_version": "Xem bài gốc trên Discord",
+      "tagline": "Hành động chém kiếm kinh điển: Dante đối đầu Vergil giữa tòa tháp ma quỷ Temen-ni-gru.",
+      "developer": "Capcom",
+      "release": "",
+      "translator": "Cộng đồng",
+      "tags": [
+        "Việt hoá",
+        "Hành động",
+        "Hack and slash"
+      ],
+      "description": [
+        "Hành động chém kiếm kinh điển: Dante đối đầu Vergil giữa tòa tháp ma quỷ Temen-ni-gru."
+      ],
+      "highlights": [],
+      "done": [],
+      "kept": [],
+      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-game trên Discord Làng Mắm Muối. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi cộng đồng Làng Mắm Muối.",
+      "cover_focus": 0.5,
+      "sha256": "20e0ab2a14dec7d348321c58fa787f36fcba0b57fbf6686692aa8813a73f640f",
+      "size": 31583495,
+      "cd": "6ddd4d42341e5ce81c6fef82e9e1141bac50f88dadec6b0a28e96338ed29e869",
+      "fh": [
+        "ed4b495135ae1396e0de0c017ab07a59",
+        "5d61150c2db602e4c979422354961f74"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DevilMayCry3SpecialEdition_VietHoa.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dmc3-special-edition_cover.jpg"
+    },
+    {
       "id": "dq7r",
       "title_id": "0100A9D01C446000",
       "name": "Dragon Quest VII Reimagined",
@@ -5283,6 +5312,42 @@
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dq7r_cover.0f6b8c1e.jpg",
       "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dq7r_bg.jpg",
       "mirrors": []
+    },
+    {
+      "id": "dqm-withered-world",
+      "title_id": "01000F1021FB0000",
+      "name": "Dragon Quest Monsters: The Dark Prince",
+      "mod_version": "v1",
+      "game_version": "Xem bài gốc trên Discord",
+      "tagline": "JRPG thu phục quái vật: hoàng tử Psaro chinh phục quái vật, phối giống và thống trị thế giới dưới lòng đất.",
+      "developer": "Square Enix",
+      "release": "",
+      "translator": "Cộng đồng",
+      "tags": [
+        "Việt hoá",
+        "Nhập vai",
+        "JRPG"
+      ],
+      "description": [
+        "JRPG thu phục quái vật: hoàng tử Psaro chinh phục quái vật, phối giống và thống trị thế giới dưới lòng đất."
+      ],
+      "highlights": [],
+      "done": [],
+      "kept": [],
+      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-game trên Discord Làng Mắm Muối. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi cộng đồng Làng Mắm Muối.",
+      "cover_focus": 0.5,
+      "sha256": "58592988295dd140b33b32bbbe03960650500bf4e860b810de9f67080e3e4d70",
+      "size": 10288228,
+      "cd": "6dd0df594efaee2910a1edc4b81dc9796ddaa742afb564d0f911a2b48fea16f9",
+      "fh": [
+        "75e7144577253917f6da7312ef5e585b",
+        "95cfff2652a79649ebf36394e43d2104",
+        "1f5589925851c4337a774dcae6caec0d"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DQMWitheredWorld_VietHoa.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dqm-withered-world_cover.jpg"
     },
     {
       "id": "dr-kawashima-brain-training",
@@ -5428,8 +5493,8 @@
         "971a25969d0a35ea58ab5d2cfb431877"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DrillCore_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/drill-core_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/drill-core_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "dst",
@@ -5538,9 +5603,9 @@
         "0d42c732541e572c35d3115670f9b67c"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DuckDetective_VietHoa_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/duck-detective_cover.4cc03a44.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/duck-detective_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/duck-detective_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "dwerve",
@@ -5582,8 +5647,8 @@
         "0b486659423f42b44aec7847db14be44"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Dwerve_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dwerve_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dwerve_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "everybody-1-2-switch-long-tieng",
@@ -7595,9 +7660,9 @@
         "33519a0c64c2005b2ada8a0ec3b4b858"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/GangBeasts_VietHoa_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/gang-beasts_cover.85993ae3.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/gang-beasts_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/gang-beasts_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "ggs",
@@ -7768,8 +7833,8 @@
         "9522f30f57a734751f9aad6cb994f267"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/GoatSimulator3_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/goat-simulator-3_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/goat-simulator-3_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "grime-ii",
@@ -8797,6 +8862,52 @@
       "mirrors": []
     },
     {
+      "id": "inmost",
+      "title_id": "0100F1401161E000",
+      "name": "INMOST",
+      "mod_version": "v1",
+      "game_version": "Xem bài gốc trên Discord",
+      "tagline": "Platformer phiêu lưu giải đố ba nhân vật trong một lâu đài ma ám, cốt truyện u buồn và đồ hoạ pixel-art.",
+      "developer": "Hidden Layer Games",
+      "release": "",
+      "translator": "Cộng đồng",
+      "tags": [
+        "Việt hoá",
+        "Phiêu lưu",
+        "Giải đố",
+        "Indie"
+      ],
+      "description": [
+        "Platformer phiêu lưu giải đố ba nhân vật trong một lâu đài ma ám, cốt truyện u buồn và đồ hoạ pixel-art."
+      ],
+      "highlights": [],
+      "done": [],
+      "kept": [],
+      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-game trên Discord Làng Mắm Muối. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi cộng đồng Làng Mắm Muối.",
+      "cover_focus": 0.5,
+      "sha256": "917eb6ce1e1642781434ff25f722063b145b439be73dbe92545e01ec4be321c5",
+      "size": 13604402,
+      "cd": "aad44033f158e9bca7b68245036820e4570aed8223062ed3e0f794a5062f7edc",
+      "fh": [
+        "9d8422b5513d3202f8f60f9c8bca03f3",
+        "015935cd38ebe575955321fec7248f8e",
+        "00202859a31ec6cc4fc84ce843dd2e5f",
+        "4af80fde8ee79e510d3caa4b551348da",
+        "48c956570f4cdafc2483437cf7314ef9",
+        "16eafe65351d75aa8e198e2a32fab87a",
+        "0826ace3094bd58d39a81dff126c4eb3",
+        "a685c36312672ffda4321ddf5ed983a5",
+        "eff668eda6a5cf6984e96c443dedc58b",
+        "11994dd5f951fd1e4c0bced117628764",
+        "e2d2a0356ae647ef5764a17d842136e6",
+        "7f436c6b3fd60c7d72f1283712ad4063"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Inmost_VietHoa.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inmost_cover.jpg"
+    },
+    {
       "id": "into-the-breach",
       "title_id": "010057D00B612000",
       "name": "Into the Breach",
@@ -8964,52 +9075,7 @@
         "49ce4697ba11ade93f45d1f23fb8ab3b"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/JoJosBizarreAdventureAllStarBattleR_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/jojo-asbr_cover.jpg"
-    },
-    {
-      "id": "keywe",
-      "title_id": "0100E2B012056000",
-      "name": "KeyWe",
-      "mod_version": "v1",
-      "game_version": "Update v3.0.0",
-      "tagline": "Giải đố co-op với hai chú chim kiwi Jeff và Debra điều hành bưu điện: nhảy lên bàn...",
-      "developer": "",
-      "release": "",
-      "translator": "DinhTuan",
-      "tags": [
-        "Việt hoá"
-      ],
-      "description": [
-        "Giải đố co-op với hai chú chim kiwi Jeff và Debra điều hành bưu điện: nhảy lên bàn phím điện tín, đóng dấu và phân loại thư."
-      ],
-      "highlights": [
-        {
-          "text": "Update v3.0.0",
-          "title": "Dùng cho bản"
-        }
-      ],
-      "done": [],
-      "kept": [],
-      "changelog": "Tương thích Update v3.0.0.",
-      "credit": "Việt hoá bởi DinhTuan.",
-      "cover_focus": 0.5,
-      "sha256": "09b0c3e153b4579e5b1352c63a286fa0a9adf2903c4203848fed3e751c6b1cfd",
-      "size": 784758508,
-      "cd": "790ffc622343802ad065bca0ee28c1105295a49bd39a0a836daf2a81467eabb0",
-      "fh": [
-        "1fe9f3e893d0fa0dfdc3e2adb49189cd",
-        "61d446dc241c120d588a4decde5a2ff7",
-        "e2b324113885612aa42bec404d95a03f",
-        "9067b41c3f89022b31999f376a07c0f2",
-        "b1c2c955d0fa932977860881793bdd68",
-        "a8754f8581f2e98282aec61a7739b61e",
-        "9971720cfa32e992fc1ab3e88a4ae685",
-        "82cab59bd40e67cf2fc9c17f2ac69f23"
-      ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/KeyWe_VietHoa.zip",
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/keywe_cover.45ac5223.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/keywe_bg.jpg",
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/jojo-asbr_cover.jpg",
       "mirrors": []
     },
     {
@@ -9313,8 +9379,50 @@
         "4ad6e54fdcd1e9847d37253ba428d248"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/LaikaAgedThroughBlood_VietHoa.zip",
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/laika-aged-through-blood_cover.jpg",
+      "mirrors": []
+    },
+    {
+      "id": "layers-of-fear-2",
+      "title_id": "01001730144DA000",
+      "name": "Layers of Fear 2",
+      "mod_version": "v1",
+      "game_version": "Xem bài gốc trên Discord",
+      "tagline": "Kinh dị tâm lý góc nhìn thứ nhất: một diễn viên lạc trong con tàu ma ám, thực tại và ảo giác hoà vào nhau.",
+      "developer": "Bloober Team",
+      "release": "",
+      "translator": "Cộng đồng",
+      "tags": [
+        "Việt hoá",
+        "Kinh dị",
+        "Phiêu lưu"
+      ],
+      "description": [
+        "Kinh dị tâm lý góc nhìn thứ nhất: một diễn viên lạc trong con tàu ma ám, thực tại và ảo giác hoà vào nhau."
+      ],
+      "highlights": [],
+      "done": [],
+      "kept": [],
+      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-game trên Discord Làng Mắm Muối. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi cộng đồng Làng Mắm Muối.",
+      "cover_focus": 0.5,
+      "sha256": "ef1fa5ae2e94d123b255da09ef15e77c0ea311c18170be327e581478f524535a",
+      "size": 1453039,
+      "cd": "ee623916b8bbba2d9f2abf35a7ad7b76137abc457523d1aced718750feeee2b0",
+      "fh": [
+        "fa0794591adf0de7f708f920ef95ad82",
+        "3772b3994ebf4cec44dbd38fbe921a3f",
+        "2451e27fee9ce093a03167486e51a3db",
+        "b126a8bddab56522270120168ca33d6f",
+        "45956ff3febc8df0b0c00ea77ec5ce1a",
+        "3b6d6e782ce372f2f48cc41498b1fd59",
+        "1fa0f3481b4a999f7fede444c018cb4a",
+        "1927c75f078ee72527ec50740ab3ee96",
+        "d3a22c9c62d22e287023f0eb1f93daae"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/LayersOfFear2_VietHoa.zip",
       "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/laika-aged-through-blood_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/layers-of-fear-2_cover.jpg"
     },
     {
       "id": "lego-party",
@@ -9390,9 +9498,9 @@
         "3fa338364a361ac430a34c039d4a4dab"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/LemonCake_VietHoa_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/lemon-cake_cover.2241a2d9.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/lemon-cake_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/lemon-cake_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "little-witch-in-the-woods",
@@ -9487,8 +9595,8 @@
         "a3b7e38f2cf84cdbf0ce065454da6227"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/LuigisMansion2HD_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/luigis-mansion-2-hd_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/luigis-mansion-2-hd_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "mario-kart-8-deluxe",
@@ -9593,8 +9701,8 @@
         "ef8475badd09c819d7958393982c847c"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/MarioRabbidsKingdomBattle_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-rabbids-kingdom-battle_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-rabbids-kingdom-battle_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "mario-rabbids-sparks-of-hope",
@@ -9634,8 +9742,8 @@
         "e37bc4db34bc5a3e880e724549842895"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/MarioRabbidsSparksofHope_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-rabbids-sparks-of-hope_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-rabbids-sparks-of-hope_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "mario-sonic-olympic",
@@ -10229,8 +10337,8 @@
         "e0f6a0708b397671006f176f33968cee"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/MetroidDread_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/metroid-dread_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/metroid-dread_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "midnight-fight-express",
@@ -10267,8 +10375,8 @@
         "6163990dbd3c16e0d2d211b048dcb92d"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/MidnightFightExpress_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/midnight-fight-express_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/midnight-fight-express_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "mighty-morphin",
@@ -10384,49 +10492,6 @@
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/MONOPOLYforNintendoSwitch_VietHoa.zip",
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/monopoly-for-nintendo-switch_cover.3829459b.jpg",
       "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/monopoly-for-nintendo-switch_bg.jpg",
-      "mirrors": []
-    },
-    {
-      "id": "monopoly-madness",
-      "title_id": "01005FF013DC2000",
-      "name": "Monopoly Madness",
-      "mod_version": "v1",
-      "game_version": "v1.0.5",
-      "tagline": "Monopoly hỗn loạn của Ubisoft: ván chơi ngắn, đua qua các con phố, thu thập tài nguyên,...",
-      "developer": "",
-      "release": "",
-      "translator": "Dã Cả Man",
-      "tags": [
-        "Việt hoá"
-      ],
-      "description": [
-        "Monopoly hỗn loạn của Ubisoft: ván chơi ngắn, đua qua các con phố, thu thập tài nguyên, nâng cấp tài sản và chọc phá đối thủ."
-      ],
-      "highlights": [
-        {
-          "text": "v1.0.5",
-          "title": "Dùng cho bản"
-        }
-      ],
-      "done": [],
-      "kept": [],
-      "changelog": "Tương thích bản cập nhật v1.0.5.",
-      "credit": "Việt hoá bởi Dã Cả Man.",
-      "cover_focus": 0.5,
-      "sha256": "130db6c32421137a2f681fe126b1317ab833d8ac6de35aa88042680ec0d74cbb",
-      "size": 834037920,
-      "cd": "9db8dd6c3bafc3efee1fc45373d96bc1344c9a73d4f7c5ae90d9bf4046b6af1c",
-      "fh": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "cb99613bb3f5dd68ee6b8f917d2e4ce4"
-      ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/MonopolyMadness_VietHoa.zip",
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/monopoly-madness_cover.7acfaf5e.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/monopoly-madness_bg.jpg",
       "mirrors": []
     },
     {
@@ -10724,8 +10789,8 @@
         "872f33475a5b5452228d2a7db8c08b45"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/NARUTOSHIPPUDENUltimateNinjaSTORM3FullBurst_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/naruto-s3-full-burst_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/naruto-s3-full-burst_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "naruto-s4-road-to-boruto",
@@ -10764,8 +10829,8 @@
         "9d24e4bf287a4d399752d62cc938c210"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/NARUTOSHIPPUDENUltimateNinjaSTORM4ROADTOBORUTO_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/naruto-s4-road-to-boruto_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/naruto-s4-road-to-boruto_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "neon-blood",
@@ -10928,8 +10993,8 @@
         "e64ed18cf7bb70e4d89fc0eb6333b14c"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/NinjaGaiden3RazorsEdge_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ninja-gaiden-3_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ninja-gaiden-3_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "nintendo-switch-sports",
@@ -11138,8 +11203,8 @@
         "73f0bff3f9fdffce6862bff6232b7497"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/OriandtheBlindForestDefinitiveEdition_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ori-blind-forest_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ori-blind-forest_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "ot0",
@@ -18636,8 +18701,8 @@
         "c81eebe045152820b8c7499ed972fff9"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PokmonLegendsArceus_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pokemon-legends-arceus_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pokemon-legends-arceus_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "pokemon-mystery-dungeon-rescue-team-dx",
@@ -18793,47 +18858,6 @@
       "mirrors": []
     },
     {
-      "id": "postal-brain-damaged",
-      "title_id": "010089201B7EC000",
-      "name": "POSTAL: Brain Damaged",
-      "mod_version": "v1",
-      "game_version": "Update 1.1.1",
-      "tagline": "FPS nhịp nhanh hài đen thuộc thương hiệu POSTAL, phiêu lưu trong tâm trí rối loạn của...",
-      "developer": "",
-      "release": "",
-      "translator": "Bonano",
-      "tags": [
-        "Việt hoá"
-      ],
-      "description": [
-        "FPS nhịp nhanh hài đen thuộc thương hiệu POSTAL, phiêu lưu trong tâm trí rối loạn của POSTAL Dude."
-      ],
-      "highlights": [
-        {
-          "text": "Update 1.1.1",
-          "title": "Dùng cho bản"
-        }
-      ],
-      "done": [],
-      "kept": [],
-      "changelog": "Tương thích Update 1.1.1.",
-      "credit": "Việt hoá bởi Bonano.",
-      "cover_focus": 0.5,
-      "sha256": "9768b7e127d5380283a16594d6ec935186fec2c48af828eb3d82a68940c2a084",
-      "size": 609852089,
-      "cd": "ca0f9d8343380bf18e748c277f76284ab27aa2196620c56f9c24923088a2d740",
-      "fh": [
-        "b47754e84a627480fcf6b55aa8d2dc77",
-        "0db92915a89637815f6257fa6dfc9e9d",
-        "bd438bbb1847271f2fe62080183a4e0c",
-        "a0d6ef2d26d219398fd448c046a87614"
-      ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PostalBrainDamaged_VietHoa.zip",
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/postal-brain-damaged_cover.1a89a556.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/postal-brain-damaged_bg.jpg",
-      "mirrors": []
-    },
-    {
       "id": "potionomics-masterwork-edition",
       "title_id": "01000A801D4C2000",
       "name": "Potionomics: Masterwork Edition",
@@ -18907,71 +18931,7 @@
         "63267b1a9f23741c2fddd537f7116591"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PrinnyPartyGoingOverboard_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/prinny-party_cover.jpg"
-    },
-    {
-      "id": "rabbids-vh-long-tieng",
-      "title_id": "01008970149B0000",
-      "name": "Rabbids: Party of Legends (Việt hoá + lồng tiếng)",
-      "mod_version": "v1",
-      "game_version": "v1.0.1",
-      "tagline": "Hơn 50 minigame lấy cảm hứng Tây Du Ký, chơi đối kháng hoặc hợp tác tối đa 4 người.",
-      "developer": "",
-      "release": "",
-      "translator": "DinhTuan",
-      "tags": [
-        "Việt hoá"
-      ],
-      "description": [
-        "Hơn 50 minigame lấy cảm hứng Tây Du Ký, chơi đối kháng hoặc hợp tác tối đa 4 người. Có 2 bản: chỉ việt hoá, và việt hoá + lồng tiếng."
-      ],
-      "highlights": [
-        {
-          "text": "v1.0.1",
-          "title": "Dùng cho bản"
-        }
-      ],
-      "done": [],
-      "kept": [],
-      "changelog": "Tương thích bản cập nhật v1.0.1.",
-      "credit": "Việt hoá bởi DinhTuan.",
-      "cover_focus": 0.5,
-      "sha256": "3ef6c8b244e6ccfe355c12a3c1305e4aa40396547c54f30cfac1d3795ae62957",
-      "size": 707600889,
-      "cd": "b5d004dc6535ac97aaaa5df0224060557e5e1d55213738255d6c8775efac33bf",
-      "fh": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "0258dc41f6903757d3f6576aace9acda",
-        "7713197f7b5e6af3152af3b005bc9374",
-        "bfa61f11cb7d2cf73cb11a86cdb4d0e2",
-        "75b0097ae5d005444e7b0df7c12056c3",
-        "ee4649e33c32b1f69e00da9ecaa1ce64",
-        "6f7f4bea1416d75a6e7f444c169406bf",
-        "24542cad09163747629c62114b4b44e4",
-        "",
-        "",
-        "",
-        "1bb57d30e1247bc689b38d69654fb401",
-        "f6acf35adf297019a213088780faa58b",
-        "32f9762a2c0c26cf5d4bf5700e93b4ec",
-        "10b496c33672d6b2c15bc28b140b3c83",
-        "e1a112d72599c3986e19fe2669f35654",
-        "a5cc3ea9d2493d9124ba1a9b1bf084f7"
-      ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/RabbidsPartyofLegends_VH_LongTieng_VietHoa.zip",
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/rabbids-vh-long-tieng_cover.387a92df.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/rabbids-vh-long-tieng_bg.jpg",
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/prinny-party_cover.jpg",
       "mirrors": []
     },
     {
@@ -19026,63 +18986,6 @@
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/RabbidsPartyofLegends_VH_Only_VietHoa.zip",
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/rabbids-vh-only_cover.387a92df.jpg",
       "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/rabbids-vh-only_bg.jpg",
-      "mirrors": []
-    },
-    {
-      "id": "rdr1",
-      "title_id": "01007820196A6000",
-      "name": "Red Dead Redemption",
-      "mod_version": "v1",
-      "game_version": "1.0.7",
-      "tagline": "Miền Viễn Tây năm 1911 và hành trình chuộc lỗi của John Marston.",
-      "developer": "Rockstar Games",
-      "release": "",
-      "translator": "Bonano",
-      "tags": [
-        "Hành động",
-        "Thế giới mở",
-        "Viễn Tây"
-      ],
-      "description": [
-        "Red Dead Redemption là tựa game hành động thế giới mở của Rockstar, bối cảnh miền Viễn Tây năm 1911. Người chơi hóa thân thành cựu tội phạm John Marston, kẻ bị chính phủ ép phải săn lùng đồng bọn cũ để cứu lấy vợ con. Trò chơi gây ấn tượng mạnh nhờ cốt truyện bi tráng về sự cứu rỗi, cơ chế đấu súng mãn nhãn và thế giới hoang dã chân thực.",
-        "Bản Việt hoá full dấu của nhóm Bonano dịch cốt truyện chính, nhiệm vụ phụ, giao diện, nhật ký, 104 thành tựu và DLC Undead Nightmare, kèm bộ font mới. Tiếng Việt đã tích hợp vào mọi ngôn ngữ nên không cần đổi ngôn ngữ máy."
-      ],
-      "highlights": [
-        {
-          "title": "Có cả Undead Nightmare",
-          "text": "DLC Cơn ác mộng xác sống được Việt hoá đầy đủ cùng game chính."
-        }
-      ],
-      "done": [
-        "Cốt truyện chính và nhiệm vụ phụ",
-        "Giao diện, menu, bản đồ, nhật ký",
-        "104 thành tựu",
-        "DLC Undead Nightmare",
-        "Font tiếng Việt có dấu"
-      ],
-      "kept": [],
-      "changelog": "Tương thích bản cập nhật 1.0.7.",
-      "credit": "Việt hoá bởi nhóm Bonano, tài trợ bởi Topo Shop.",
-      "cover_focus": 0.5,
-      "sha256": "67a250790f8163bf03fd849b7bb1efe46ce6826b7c17848feb36e904ac552446",
-      "size": 628202713,
-      "cd": "27fa60894678ea89eda07dabb91ae12193d18940bb70cd63e8b16d6a4815deea",
-      "fh": [
-        "17dee6673168a33ebd83674bd55424a7",
-        "10f6bd64beb23640989fe96e49d2addd",
-        "89534aed0e92d9c996896d67f92ad9b4",
-        "35f79312032310c1981f2daa0546b561",
-        "2431e98be4ba1d9beb1e614b350eaa51",
-        "32a786f8569eb844dcf49f412ff16d96",
-        "10f6bd64beb23640989fe96e49d2addd",
-        "89534aed0e92d9c996896d67f92ad9b4",
-        "35f79312032310c1981f2daa0546b561",
-        "2431e98be4ba1d9beb1e614b350eaa51",
-        "32a786f8569eb844dcf49f412ff16d96"
-      ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/RDR1_VietHoa_FullDau_Switch_Bonano.zip",
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/rdr1_cover.a5a833c4.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/rdr1_bg.jpg",
       "mirrors": []
     },
     {
@@ -19421,8 +19324,8 @@
         "7364b6237adf1a8b2941cee3f8dfdff8"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ScottPilgrimvsTheWorldTheGame_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/scott-pilgrim_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/scott-pilgrim_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "sesame-street-friends-and-fun",
@@ -20058,8 +19961,8 @@
         "dcbfb468d93429766192eba7784bf4fe"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Storyteller_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/storyteller_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/storyteller_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "stretchers",
@@ -20180,9 +20083,9 @@
         "3420d34f6762b734a5748451a64339e5"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SuperBunnyMan_VietHoa_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-bunny-man_cover.0ed3dc52.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-bunny-man_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-bunny-man_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "survivalists",
@@ -20246,6 +20149,599 @@
       "mirrors": []
     },
     {
+      "id": "taiko-rhythmic-adventure-park",
+      "title_id": "0100DD6012644000",
+      "name": "Taiko no Tatsujin: Rhythmic Adventure Park",
+      "mod_version": "v1",
+      "game_version": "Xem bài gốc trên Discord",
+      "tagline": "Game nhịp điệu trống Taiko kết hợp phiêu lưu: đánh trống theo nhạc, khám phá thế giới và cứu lấy những giai điệu bị mất.",
+      "developer": "Bandai Namco",
+      "release": "",
+      "translator": "Cộng đồng",
+      "tags": [
+        "Việt hoá",
+        "Nhịp điệu",
+        "Phiêu lưu"
+      ],
+      "description": [
+        "Game nhịp điệu trống Taiko kết hợp phiêu lưu: đánh trống theo nhạc, khám phá thế giới và cứu lấy những giai điệu bị mất."
+      ],
+      "highlights": [],
+      "done": [],
+      "kept": [],
+      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-game trên Discord Làng Mắm Muối. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi cộng đồng Làng Mắm Muối.",
+      "cover_focus": 0.5,
+      "sha256": "3ff50d08c8b18c9cbb5601b65085b15336511c53ee23bb3f6b74092d3eb7734a",
+      "size": 17208209,
+      "cd": "15778c90fcfe7e5ea94851f316c5a1cff61efc76f4b15a312bed59240064fd3f",
+      "fh": [
+        "55ca45447c6e30a8975a02ad98d0f375",
+        "d8882647b8e379ab19923d94c8b9b790",
+        "410483c62ece854436eb491e28498211",
+        "3e0a98de56c295568b04e840dd6c7073",
+        "555ceec77d7808216ccfed8ff624d75c",
+        "6e7838efc23b116bf726382fb213771a",
+        "e163cdfaa8b1537ace362542b515c949",
+        "d7939495b294a8b4119d89dbc09871e8",
+        "76835a0ace175f50d590b00ff9bdc0af",
+        "bed80fb227c65c41865c05934fde04d4",
+        "43b1a395fa1b69c7ce36fe78ee10f458",
+        "1d7c2649d4968f3cde25dff77a320736",
+        "824f0e9d03168e2cb494ce1ca01589cc",
+        "b76471c9018df1d82839bdc2e9d165ed",
+        "c3d26172cbcee89cd2f43a06c53deddf",
+        "4153cc599d05d843e35d446104c78496",
+        "092b21f097b22f9098414b56e784abaa",
+        "7b85d4de579d2f51309ab05ce1ab3856",
+        "ec45d824edb2202fbf34759f2a7f1422",
+        "cfd40afe6745af7aaa7689f960322370",
+        "fd77c89f53c3c1af4964f10c118ab352",
+        "219197a904c55c8587cd6d40efc77465",
+        "e243c78bf303b57a4eede9ff81163b13",
+        "f9fe60a0a2ac80c9825af5a4b0478464",
+        "547835081adee9fb4bb46655b9fd284f",
+        "2c6cce937cd2ad21a7c6c13792ed4f46",
+        "e13179900f19be22b7a9a4fb52120a30",
+        "e87976237d8cf577b953b0e7552d0fa0",
+        "ef95f5ef930bffa8eba6acdd9c2a6ed4",
+        "ef815099b36749626094d082ecca902e",
+        "837c3ab40ffacc6e219feb89dbfe00b0",
+        "3cb2f8e8ec7b8832b5b59182803bd88a",
+        "3640a618323ffbaf4f1d1ac67bd12be4",
+        "449d52619023b063200c68a800418b19",
+        "2c50e1b559f1fb41b7a562649cd569ab",
+        "bceb1e779d32c77c056b3c98be74734b",
+        "bafb3f91005d17426c93308aed80209d",
+        "3b63b27ea2e70a011ea67b2370366c3d",
+        "56dc2597d40c457015df77b28564c45f",
+        "1bae2a06868a411ed8c12c3a810c3843",
+        "c4f721cd10fd7df1cd0e5da5764e03b4",
+        "5826746e893d467d65f27f5303ed00c6",
+        "0e3bbf7f705b601212d3a767204a2d12",
+        "cb8d3755311e94ae411cb27bd3406952",
+        "2392bf8dc9f95ddf03ae8116e5df1485",
+        "23df52378b939820ed66e4eb175b690c",
+        "d817be77524e218e55b60f30e543bc40",
+        "6cb04e6528c54cf269bbbf7e87650afe",
+        "3ccdfb6f6c3a32a998615813128b907e",
+        "88f608a31591761dd4c056796bfbb651",
+        "23ed65cb8663725d14e4f33c40e1f56d",
+        "551a708d218d9195665347edba902801",
+        "7e6793790e37332fdbff620643e9dad6",
+        "f8d5ad3700d500654560400dc9c387bb",
+        "6797fb18d6ec6034eb8755e61402f5a6",
+        "ffb3e81a14a5e0eaf0481eac597a6fea",
+        "10f72477b7b9bf4f6657c0f67e32d270",
+        "686add5e6370a1293961ba212e6115d5",
+        "53a81a809ec8e669f63092a761479927",
+        "29e256ec78c756db3864f99ad6d61a0c",
+        "4a629dbd308eeeb8f93264ef670f69cc",
+        "46b987aefe550f378c7bf09bd0f8ef8d",
+        "2ca9323f50648014cc964ebf5ab734e0",
+        "050111fcdebfee6f09bcd2cdf16b0b54",
+        "bc02cb5f161affc3f83b0cfbf790795f",
+        "5267f497bf618a9c4a2b0460237b2504",
+        "9a8ecf9c8451a3c3912c1783319d4c10",
+        "1b39b3fff9028ec2c40b5d14fc10c1f0",
+        "bb26d06711ac1fb41d466e1931dd27e6",
+        "4f768a23aac6003aab8a8e304a2b08d9",
+        "dc009ffc2e8c50545a8c8d967268c74d",
+        "26df1d78ac54b12dd865dbaa337c032a",
+        "87f6648df16df48dcf21590c801a7717",
+        "d19968d6aee14266d553594d9e52a34d",
+        "c0e352c72ec9647a20f431a88b1068d3",
+        "0d71c11d7106b642f6940953501c8422",
+        "74be86ed84ccde6f05c2e9727faf3fec",
+        "d865eed017ec4ad25561f609f52f1906",
+        "0017127a37fe5648b73426b6d2ac30d2",
+        "3d8ce558e840c8514b1cf8f2730b86ad",
+        "c1b290ba48bf8173719ecb2c1ae684c8",
+        "3ce6b3a3560f82918234b0e6b1eae6e3",
+        "7285db43d5b1d43e1e333862d10ca70d",
+        "8f3d16c3c4ae7232249aadf7558b2290",
+        "ad15e2d9f012c5d03c413ed72e04f315",
+        "19f1e87a2316f14bc9db940f9adde81e",
+        "9dad4463c56514dad2c8c782ec17fabb",
+        "0429ca28f3d6059f2aa0c5b5f3b65659",
+        "2fd3af343ec175c2dbde1510694af2cd",
+        "2973e3d6c592b8a1a45f0c3f50db7e4b",
+        "2a7b85da4069c56a01a747dfac7b664e",
+        "7ba3b53acdfa8927b77b05f8a9359dce",
+        "c2bc8d254b270bc09761a0ce9a176de2",
+        "e876d1d737b6da3be46a969946f30461",
+        "ef9b4e9de8925f306e7cb3382e452066",
+        "b9e8a6c7d07611cb961867d4e2efc1e5",
+        "9a46f72231befbe8d9265ed3b128e9cd",
+        "aff28f4194fdccccee701d7eda912527",
+        "b04a7a65a5331457f61f5af938593d8d",
+        "06403f80af1b56b5c7e3ddb055de3082",
+        "17226420f894122aaa5f7d15b5f490e0",
+        "b0a3d717547b247e0e10c01a2a077ca8",
+        "3ccc917da44c77a7a91ab49c15ea1ed7",
+        "a550adedac93d8c61c4abc223ac17a1d",
+        "f95de54fcd4478d4268e16bd1429c0ef",
+        "5650f36194157356463fa96f4afa91e8",
+        "c80bb4ae947346c5c4413a0a24d4e500",
+        "232180f591f109766166549bce1a9452",
+        "3626eb9571e919ff77b616eda5ca94db",
+        "5cfa37a988819cdf785475af7182caf4",
+        "bbf06b65f131b76212c0d5f6960cab68",
+        "fdbc2736d12fda0c6642cae239fe6693",
+        "f4992c49f433384b351ea1ad7fffcdbc",
+        "c2cb65eac70efc17e5e0690227b986e5",
+        "3fd7f6d1ffc8b753cbfeaad4c76eef6c",
+        "188a29f82c15682b38bb64bda330983f",
+        "cb86c598809f1aedf4a9a834fe123960",
+        "567adb7c05f154b163c11104ed4b6faf",
+        "0ac3869591e293745fa56992c0ef9020",
+        "0e51dbe2cfe9120050f00a97f6cf4a31",
+        "ca222e55f9bb4db5b6d97a29efd7d6dc",
+        "cc747f0f471d36bf270d18fd76310ba2",
+        "afaf96be25c4a05fd5636d4de903dde8",
+        "0ec6deffaaa3ac33625e3cab360b78e8",
+        "cd1f44913b4396f992f79fb3ccd1aa4a",
+        "3525786030a7cbc97f21a416c5c7d470",
+        "289863b7825b07a2b4e6b7b8aa41ca3d",
+        "ce80837e402427ecbb4d9dd47d0035fa",
+        "521f6238cbc747a6cf731e4bea7b68dd",
+        "b315556e9d36729de32dffbab67429e9",
+        "eba44577c69eab5eb0be07cd62544cd5",
+        "3a48f8a43500411abd701a999e3748f6",
+        "8274451c97aa2eeb44a097bf40d70727",
+        "83630858937670931fdbeb3fb1c4a258",
+        "6836bf62544c87e30fbe3336cae48dda",
+        "2b8132250e9d993bf07abb20a507d639",
+        "c114ec3ece01cafceab487e6f1099f6d",
+        "defd6dd8db4da2b0edf8da87b59ae5c5",
+        "7d20ed753cebbfc568ae9380e42367be",
+        "84663e60fcb61e4c233ae1e24e793750",
+        "82139647a6a21434d9b724d39a72399a",
+        "81a5105f45926c798e58519434e0360c",
+        "62dadeae66b2d6868e0789e1121d653a",
+        "529afb1d76b79847adc7635489f53e7e",
+        "1e956a0c21df4715dc6cd72b9be21b58",
+        "aaf21bc17a49a540880505490a99ee38",
+        "b1816fc45d25344164f7e2ccf689c215",
+        "458bcccbdcaf9c158517728456811f9d",
+        "cec63084c6c818579e954281c9eb3c45",
+        "6afcf229c4ba5b2bda659959b7fd47b8",
+        "5e8126888aa5cfde7723e171ac5cd75f",
+        "7a2ef210fb046d66d0fbba0d05326477",
+        "9cffa9104cfd0f613acf00eb42b2472e",
+        "a3c05759bd468c9f81ffc6268d86cc12",
+        "b476139c97ce70fbae6e636d5428bec1",
+        "c20ce3ed1f05064e9ebde39646969fe5",
+        "403c5cc5ad732a38e5ee923e74a0266d",
+        "c46bbfa81b03e1d43db652364d279764",
+        "1f37c056d595d311c0d8335af9370747",
+        "a7dca5e65f558deee5a036960b5e467e",
+        "5d69005a0b32bddf93aabb74fa7834ea",
+        "e4abcc16a901ebabefd57522c05c39be",
+        "39b94ee7bb66d26a027d8f09954e0298",
+        "dd96d019928919336a85b997674d169a",
+        "59ebc773191f638cc83c3b36a98e9654",
+        "e9d78195292978cea7fb3858c08597ed",
+        "b9b4ea6d02382da204ad74487ae9f890",
+        "6fed1f376ad00d461bcd8c534021986b",
+        "dfbbd62bbb636129febdafaa01cb6f8b",
+        "d8be052dd5389eb2104b387940d77ec1",
+        "ccc8c730724ee41fe4d782f7ac708fd9",
+        "1b5f6bc881e3177f2f3f88900b0121b8",
+        "c042bdf29d5fbc72146677e83c0e76bd",
+        "d58254c5f2d10d542a026e70a5607d4d",
+        "59e6201f7c7e1c92d59b5545071f83bf",
+        "d5e07ba1dbc3561181e03aca1f0511c0",
+        "2495ddbe60956e85d9092f3082ed1b8a",
+        "7f6252d98723599e2d2d9ac6b28f6caa",
+        "9d2a844827ed33ad924bf2569ed9df57",
+        "6c54e9c39eb7e8428dbd670c8ad74d3f",
+        "07934df3a53155c242d26719d884e978",
+        "35c9414836d5c2a5621025d68ee098ca",
+        "c5ed8ae0d09ffb5c386b58e7bca5b27a",
+        "75958f37c9cb4c118efc17682fefb00b",
+        "ea946ede245a98eda30dc991f7162dd3",
+        "517b6a1942bd4fa94f10c891bff54e7a",
+        "8e3acc79569515eb9ebb8d48fba05275",
+        "fc6519058c3deb0e7d13161b5c2d26c1",
+        "7b7930f1ccd25a5ddb4dde340db5a339",
+        "d3e46c9193d0e89a7e647439831acfcf",
+        "a1a9275deeeb3c8c75ef69461b553e3b",
+        "3f0a253e61a8b17080ad7bb9853930ff",
+        "16d990b2c8cc7f3ca5bb967e5cfded1b",
+        "098ab6947d31a2cf0e71f9378c1a074b",
+        "acaa7d47a66baca15dda6d2df5211a20",
+        "5f04bbb8a64abe0e7d64ad1f7ef8bc78",
+        "81067c3b650344feaf80cbf022f3ba63",
+        "f4677d99ce750564b98e590ecec862c9",
+        "c1509c4a358dcd696c1a8551dfcfc437",
+        "84db8a137010e1a967a14666daa34e6c",
+        "975feb2b0d8acf727c51d1d1cdbc542e",
+        "73616c9bc0b99795e21b2a25d9225f89",
+        "156e1e81bbd8729c444fda515894abcd",
+        "0c88a6f9da08c1ad7aae09a172771795",
+        "83c44359306ff795954b8a642a813540",
+        "c764a6fc0247b0318d775daa4de412a3",
+        "0785381c30fc38ce6be2fa968437a4b9",
+        "14df3f7c8778c7a0c78307df6c76a536",
+        "551b912aa16fca7fecdacd932cb73f6a",
+        "df519fd1553cec21d174d73968f9f1ea",
+        "01444178f658bc860ef7550cce9c34ea",
+        "bb2ab7a9fb774b2373056d5325fc8811",
+        "a8bff3cc1094d55b398df246d6daa3ed",
+        "473cb5ceb32437b702c3a079c8e53332",
+        "faaa35ebe69585ea19eab7380a7b85f3",
+        "ac943be6b9f5fb50a0c01c976ed28b6c",
+        "6152a111ebfed847c9a2ddf069c31c11",
+        "a086fa6730ced3dd42187d9c9a80c314",
+        "2a3b8ca5ad49d0c4cb40d7d9e9d75a23",
+        "3945441c4d70483124938b42e5d0db31",
+        "4133cd944c76c6e9f8548822d17d2d5b",
+        "984f04b0529b9bc10c6b2a6ef730f713",
+        "5e2d59cf1e40f2215887eae08f554c4a",
+        "73225edcf0b3aaedf9044656f82bf201",
+        "0e44e187ab4e7e1cd81cc6dbaf3d24fe",
+        "b93ae1633da6aaa3bc758c7bd846db46",
+        "149a31332ffba4698044b5ace73f3273",
+        "63ff9d79ecaf7ade3fe049db34c24f55",
+        "d8a81b97ab1a9a6c765bdf1d8bbe56c9",
+        "7cdaf5a9a324dcec19bdf99201d3aa2a",
+        "1e22b5c168a59e7cf4cf4ea152b5f0d4",
+        "4183d0d67a1adb302678505cdee99460",
+        "8812a69e97bfcf3c73367e2609d88a46",
+        "bb24783a3d853a3f6b4d1fa8c7eb73d5",
+        "ffc5acb986403f730fde49c492edeec2",
+        "e73a5a9fcd2f8c4cc98f26e7193293fe",
+        "2a637c55e92ad07db79f59b84d643e3c",
+        "ca9cde6adcc62261759e9942466b7133",
+        "29cf3a94999f82ee900ed41cc3e33881",
+        "20fb564d03e7a6f7e424e746074c544d",
+        "0fe6861c45987067a759279f0e115cb4",
+        "78c952a3e9584a8b243496a43fcb5b2f",
+        "7d12cd4d05e3f384f587f3bea6029b14",
+        "3e0a44d41f8df790607f5c7eec3838ae",
+        "f85b424db5d0bcf4d981c75a23de2166",
+        "b60d45ead79261c5d0c3b5750fe05f08",
+        "168bdb000a0d13271c7a8d4ba7123284",
+        "2a84f1c92911cee220e1f6b3ec2bf5ee",
+        "b5e424195535bf29ad0649714a9a3f24",
+        "76a625d8e101e32e4e0592b8df155911",
+        "3564c1fc4d2b9153d6f455a2eb3bd4de",
+        "d796f48842f7289b76a525b7a8370d2a",
+        "0087f13d02b28f7da8716447476f763a",
+        "020b4d325b4d820b1f52e8865387dc90",
+        "3a6169293f7e7818a9056d3ad263962b",
+        "ba8175548fe3a2281ef7956fc84084ee",
+        "8ffe8b5fcba0a356fb838b0bb226c22e",
+        "c8f39d7f4028000234212787c0b55bf6",
+        "3ee070fb66e7e39206dfdf803f872df4",
+        "9052eff93cd7048749718c7fab520165",
+        "dd96c92cec7226a2d07adb3947cb213c",
+        "9e81fbfccbc7f1c588e961675f87c474",
+        "21c61bd977a7c15bb4e66fc7d7d730de",
+        "437d21359cdbdf12b8c4af3b2df2233f",
+        "0ec90c09c37b73b8d67039f6c82c99d2",
+        "af24affde7c158abcd295d904f3e37e2",
+        "0d24ec8af11c9da250533aa926efd1d1",
+        "1492272bac275674a77c79154de27096",
+        "d8a83b37b62703c09adb1cf8857e6036",
+        "68de4cb473394a967b26d74667b7c173",
+        "0a1e0edca4b46436fc66c241229ae6df",
+        "4fe5c5ac60691639c230ed1b00a8581a",
+        "fb9c3bee8fbecff03953b4690d211def",
+        "6f2fc5dc7ed7803e624b3e5c86e73820",
+        "84384077aa7bc894704ae7a74c6728dd",
+        "9f944d7fa17b8671ae2a572fad072b40",
+        "0e5009afaef53750b54ea332134ed1d8",
+        "4c90496d958240007d89ba47b294c662",
+        "a3d19f98341f3cce27304baae33e89cb",
+        "f010039139cdf226c39aa536bad866f5",
+        "325bf9c15c9baf18e92f385e5ee883ca",
+        "6828c1e72c1ac928d911a8599a3c29a6",
+        "ead06633745fe7444fc950757bb29cec",
+        "c70eb59ec31765c11111f24fef7c9847",
+        "b967951c51feb2d8422700d5876135d4",
+        "db5621577c64519977f568edc6dd8cd7",
+        "119553bdf8faaafadc77d06dd5d4d4cc",
+        "6313186e40e322dcaf16b72ec5f64f1d",
+        "4123d2f54cdc36db7cc103e1bab12df3",
+        "381f80671dc02892344ab278ebb177c1",
+        "6730c79603016db0686bef5b3d0220a0",
+        "6b2cebe2d2d482523dab42858fd6e4e3",
+        "8edc142aa6796e81b8ed1cea65153ea9",
+        "5671eed2a24a0b12282fc953bbbcfde5",
+        "8798624f5a05a355954693f7fcfef709",
+        "d011c6386dc3755d65fca5146c6b6e8e",
+        "c2a6a179c5c42763616875da3d3f1b81",
+        "2664e7fb5d2e2c7f39e9ae07f28a47d8",
+        "63961c3813df2f3d4fa9ce6a28e7d3fb",
+        "3efa3409a9ac9214ca05e2c2378f83ee",
+        "fbf31fdecebe4475e506b357bce74380",
+        "1365d9bee9b2ae8fbc9fe674f2eca78d",
+        "95a40096380ffa522ab257bcefdee2b7",
+        "437a302bb02b6af2a577eea126f88764",
+        "c01aa4a7afefcc0c6a7e4d95408a8178",
+        "987883699a99a2ad5ee8e68462ca4bd5",
+        "4fef9ad7b2a4a289b1d902321944831b",
+        "3f8fca833c32507a05f247c0aee2b5bb",
+        "a12ee84451ea5cfa40b64bbcbff644c5",
+        "c9f042c448e5fb8f772b3a7a3cbf31a6",
+        "aba80289c1fb681cd707d6550676b8fb",
+        "7de84aadd9dde8dae53cd7ca48ee7c9e",
+        "3c22c87f3981e37e9a2f5bef739df1dc",
+        "f222e3e7e3a4e765372abe29c2b69fe5",
+        "4426a5e2dd62e8d8adee9b0995057551",
+        "065a9c4358f572a7d281b105f26949ba",
+        "207f7d7276f4a1834bc83b23cfb15e75",
+        "9dba26d181a1f8d6be2814cd3838a1d3",
+        "78adeb35ef846cd2050a26bbc960a112",
+        "f51b7845c82f49206d8af3edcb4853ac",
+        "07fb9108806c03643f72e5c92b5e9bee",
+        "edd0f622ae55e76e26ea1badd2c8e802",
+        "7596ea76160d46dda5eb828a3b710ca1",
+        "26ca848d5120355a76e12511d9943152",
+        "22b26341722355afd143bd30bc228768",
+        "a0a9651915cbcedf9dc470d508ced2de",
+        "11037baedf4523eb6d3f25df5f453dba",
+        "277ff5eb70892a9fc50c6974ab292b79",
+        "bda6a8de4afce82c2e9661bf99f6ccb2",
+        "21ace08a1f11b9db2388399d51f855d9",
+        "3cbf6805aa153679c2d171a49dd6b182",
+        "a027740bba59a6e50a07c9a7bfdd0033",
+        "7f48852318df41b42e84b91005269506",
+        "6018a5a487e629ee1c9b4750d674fe3d",
+        "7b582ada96c74a558f8e4cc0dc26479c",
+        "788229fb5ede5aab61f391b32e74e279",
+        "24ac89857086263347086d2bc9d34bfd",
+        "c155fe9050241117383ee89d4fdb7dd5",
+        "5e16b22a68c36a194f3a06d43d2388df",
+        "07d79fe9748367d6cb39c5d3dc9a8eea",
+        "f6513c33ec9bbb3883ac365b01c2f833",
+        "fbd85050c99af2dc7fc549c44b936fc3",
+        "7bb2248c8bf556c39681f2b0f724d090",
+        "0775d30f37c64a37b169cc9d065ea53e",
+        "2fb923b9861aa10b4bf4483eed089c71",
+        "93b1e630df881c6484224b720fe23499",
+        "19ee311734f5a1227947fc51173352a2",
+        "937a05b80f09f1431de326d5c66b327c",
+        "52d790f53b6391d4aeb9c670a33d3c14",
+        "107d2c8e148aed968c66ba9e10a7e7eb",
+        "8a58c09f30137316916a55f5176c836d",
+        "4359a9225f7c2b8c6098bbddb97b5df9",
+        "c689a39c3bd7e9a74101d4bc3c6e0c88",
+        "57897e69f24f044c8c0ccb424fe3ab92",
+        "dde98662fc502bc469c3d3dfe53f6002",
+        "cd08e71c068b4829578cee67bbf7de0d",
+        "fa5dbc87d005b0e73b6f64bd90abe144",
+        "1ffd87f9147eea77ca0a6f5346839ce0",
+        "57ef004eb23737925947045c88a2c6a6",
+        "4c54694f2d14cb3af8c3f56c72e6a247",
+        "b86781a7a3298928300cff01eeab1366",
+        "3aae2c1be10d9fa20e9886941660ad04",
+        "4217024dc414e0afa2c0b7d14da6ccc4",
+        "9424d3383b48d79179732080180776d3",
+        "2f5d3047a0418459c758fa21c73dfc0a",
+        "3e7f2361954392252bd3bc3e1cf26b14",
+        "01290364ce8fc671003d43c8a2640130",
+        "cb4f86512398ea31e5f8f033e19da135",
+        "48d70295f1f61d1e9050de88886e161b",
+        "1d7d92ff3740fdff97607f782ac4f4cf",
+        "c0ecbfb112f5591cb5cec608fc847736",
+        "6a126cf7f087872e1fe8f87cade5fa5c",
+        "fdc937a9a68cecddb6317dc9501d2316",
+        "ca2f155b312a92e43d2eb0e34376db30",
+        "63aab36a3055f2bb1e0045e43ceaac58",
+        "bc98b16e684d2784a38d5d63ba450b10",
+        "de1717f20423ff06f07f3421520a5e14",
+        "63d4395b258f7941190d06f6ed6af45a",
+        "e2a13a9bddc8d976eb09e5b54509bb15",
+        "959fac5c8c285b369d2b1996797f6ff9",
+        "867e9362ff8d15ec1ae911fc8e4c5b95",
+        "313fa9e08b25fa9ba4ec5fca45ad0836",
+        "376709db6faecbcac68975fcca99e241",
+        "5162fe5dfa9cf681ddea3d55361ed911",
+        "a4a10c4679bac9cd07d21b19726e21fe",
+        "6b20b3274fccec3a8c7f41adbbca1b08",
+        "c2453e4782f85e9c149e9eb4ce613436",
+        "033753ae44706b2d8a82d9fc996cb1e9",
+        "3e7fe1a4cdef199a34a38161e66b6df0",
+        "162dc48f7df722c593c38f350e58fcb3",
+        "2b3eac307350e2393bf075e70f9edb19",
+        "5de8791fe0e299a7e80229368d41053b",
+        "5b26c496995247aae10f19b776b0ff2e",
+        "5289466a787ff76ecbe0a7ac537a7430",
+        "a127a71c8001b7b7ea51b671380cdce1",
+        "628e5980d226783c78ed56a0eb230613",
+        "f95ad9e285913b4df76b45e32fccb3ec",
+        "247da3ff5d31cf5b42a0839997cbfc7f",
+        "936cb4e39648508070ca1f8dde26beea",
+        "cb83674b61502381e390ac4ac2c902ff",
+        "c26c772c04e1db0db443b3882d0f8a08",
+        "c93a5fc6f0e1c008e3495099bd9d5ca1",
+        "b5c419a1036f8510f1d62a5a5d363628",
+        "5c640d78751065c1704471290a539dd8",
+        "f81d2573c5cada2aca31771799c8368f",
+        "8ad242360acdf335840e858409e8360d",
+        "1972a0cc2a7049840f0ad41725d1e7de",
+        "f70a904610c7aeb71abcb0837737871c",
+        "9ded43d947ec0020fe63f90729866694",
+        "571045d1f05ff0b9a3bab2e6491cd2e7",
+        "2b5a53d12155b8e45c928e8f9d817de5",
+        "31d6138513330971979f73801e57946b",
+        "290e4e2d296e485762464197a81d97ae",
+        "29b6c555aa42c7c32afbae1025917eff",
+        "2ca4a285cbb0da0fd7409fed96bc89b3",
+        "bf92de34c7b85ba7b4cfbfc568daa66c",
+        "d06b0dadc3b477a72409e49d23087095",
+        "55021ccaeb92db47fb1c620ad2bc65c9",
+        "6f8dc46c773c5da3a364ff820dde0a95",
+        "46e2ce9efe13b8e0959ddf73035227e2",
+        "980fe8c6a1acf61a5d493bf3c9e4eb19",
+        "88dc4a4c355757bc916b427fd45c9e7c",
+        "ced2949adbf8ceddc6a7b014aeba93e3",
+        "20f43c54034524de53080c6e7138def8",
+        "021431edded2fb2505f567a8958c9450",
+        "041050fadfa60d776598a4dacacd39ef",
+        "97eefe0ed622db06b47baf3e56373a3b",
+        "0770354b90dad49ad98c8bf962a7e16a",
+        "c7b0147678f9c60f7a9edc4a1aa1d5ca",
+        "af7c0861b9e76ac16ae3ec99593c798e",
+        "b0cf2a1a5fc26988c715174718089236",
+        "15a5a22b5c7b32d28799ac75fee33fa9",
+        "f00c094dbae9fe17fbd7197be1e009df",
+        "e369b29e508f35bf8d2b3eabcdcf0ae0",
+        "ef1dfd1db15151108c691bd5780de962",
+        "9936ade8ecf599bb88d79d0365aba0bf",
+        "b631fa702b23c58ddd1c129b3f6f9143",
+        "a3b35e7a60133efecbab444038d097ab",
+        "93545a22552dd9474f825a691e2b7120",
+        "9f75a03390aad1a7d8bb3c688ea54666",
+        "f634e98392c24be95bcac8afe1a89cb8",
+        "72e5e31e7bb2452d5528bd99ca31f2cf",
+        "98b48f980b2d7e57d5e9bd4aad52b25a",
+        "78580b8a6278cb99c22471ad5a16e9ae",
+        "ccceeafcf4870c2e9c7323cee68d2b4b",
+        "c289201782397e76b1c3343a88cea300",
+        "4ac7069ac4f9b9c77db36d72616b6dbf",
+        "44b99dd25c8da940b623ae98dc03bee2",
+        "55a4a12c3943420f743bcc95a4a046ee",
+        "2d00390ccc20223226bf74c9dc305fd3",
+        "0df03915ea0b2b30a1417ebde7537d96",
+        "e73e024a89947fcd4d9f49793e30220b",
+        "80ba262824679aa52f3d3aa09144204c",
+        "8de6df1f114039224ed21bb28d1d0341",
+        "05cef43eb7c1fba2dfc5b973f279c8b9",
+        "ae6276248e890f001254c40e6d981b10",
+        "d12bc903a1a8eca3c813b729a5121549",
+        "cf60e2ed8fbeae53fb7ad9fad1bc3e07",
+        "7bfca238a74d7d9a16ffbe9a6258c11a",
+        "e18752d325369a30c9a0e9526d60bf9c",
+        "ea9b767202009b7050b6562eb194b16c",
+        "f102499fafea528655d7faddd8e41f0b",
+        "35d8bd8ced7829d9f609f1f7517d042b",
+        "43f6aeacdf12b6f9b06da7dac7d15c16",
+        "7125b5bdc74d68608c5f458692068cd2",
+        "e5ee352c3e9770affffcba507ae21c05",
+        "83bd284cb865c1b664e5abac5db07a9b",
+        "a6a318dd07a2347463279056fa7888b3",
+        "d0ab5c73f0c8d98db08f819f9ab01928",
+        "ed7b80a0ae1a139e9a03942ad767e5ed",
+        "40f01ad79e056655a4da4050f4cdcfea",
+        "8d622639cbe6c8df2efc645fde4c5e48",
+        "abd50682cd397a89975d2b3f5fa258ac",
+        "6d6d0886faea42f62ababe5f77144eb8",
+        "e23ce4de99b84d69b1a23868881205c6",
+        "7749457e053a6cb9aae22892e05a7fd3",
+        "7ba93e996476fd3c5d6fea9bd335d26f",
+        "76e860e3ad81f4cde2d330c212da2762",
+        "986429e709ff42854b8289f327f58e7e",
+        "4cacea2aefcaf061b9d02e426c85a5b2",
+        "442208a396d6a56681cb631c0c239831",
+        "136058a653f33adaa1167a8f97a7b818",
+        "4bd27b637af7d61ac3a78d130f6a6e4e",
+        "8ad20ff03f735e73e69dc74531fef60b",
+        "901d785637f0db9d0acfaacf3d76c92d",
+        "36fd232bf8996d87937d3a18c4ade160",
+        "17d37365382ec5168eba832b8ee88677",
+        "82203b55f65ddad5c30b54f988328b21",
+        "ea2e7befcb80728c2208fc77d897a1ee",
+        "8511d2d7078efed9a3deec3817df66b4",
+        "d2447084c48dbcdf0830eaac7ac1a9e7",
+        "a457c8d57aba89aed793c3b6d80b76fb",
+        "b8e32d150662331a28faa1b47790fe5b",
+        "f5272cbe6d84bb860bead3e0c583ee05",
+        "18943315009aec36a2f5b2a46c9fcde8",
+        "f045fda550c1238d47611802d93593d8",
+        "101b65d7e32a708c29c53487f61df97e",
+        "8caa2783f47d8a1f71aa4bebe99a15ea",
+        "d7da8d8f60e7717ee748e54bbf9eae05",
+        "0397005c5f280202f1fdc1168d3a4fd3",
+        "fe573068b5a7c759ba1d3ef605cd7f84",
+        "6d55d906a5731d9b35821b958090e60f",
+        "4ce974a59f86a77c1c89d3092b972584",
+        "e631bd70ff3005b3909ae603e38cf81f",
+        "d30253b0d42c93065685638184e3ffbd",
+        "35f153b0709a0765c09600126f00a20f",
+        "746e2cfd1db718b18aeb2be2ec00d2a6",
+        "bac4494508b582185542cf47701c112a",
+        "7445462bee9a3bb0322b002725944bd2",
+        "43c5c278a279bbeea68f26a3b54bbea1",
+        "fa11aafb5f3300a2233dace02936b954",
+        "4c2e32f05941d4f303f226e45e9704a4",
+        "32902fb03fefd0c46154c906f768ca35",
+        "3d5a60e95187d494ba0521425e6819ea",
+        "a4cf53270c5853a74aea044f44cc4837",
+        "7c8c56dffa275d5237f5aee4060ea7a4",
+        "0ed401b6604fad20daa81e8a8624a59a",
+        "45843b90f005ee7a083ce12a239cddea",
+        "c242b75aeb93c5dba225770899a35901",
+        "dc7670e28c211ec979a14ff5285f0600",
+        "44468e8a90e81c37bf111eba740d7a2d",
+        "9da3620ce329271c9a18e73b1644448d",
+        "e02f4da3f1eb3523546f87ccea9795d9",
+        "52a1ac9f2ba7f9bc3ad404847b216da5",
+        "b07c2b7f9228d41575d55a1858e02494",
+        "f28bc0f01d0a561765e831e521f91be2",
+        "6abb0b6c748ded3fc44e633f85a3fa91",
+        "9cf14393d4041616b8d4540fdb14ca52",
+        "7f865d1040f8d19d00e80002d9c0e227",
+        "67238c15281e57016615f1ccaed7ba61",
+        "6575af80a8c2bbfe7a6e4ff92fb9890b",
+        "733abd97298f7a9c665c9f0241b61c26",
+        "b342e665fb4bda9fdecd783a924ac8c9",
+        "c976b1ef31d9e8e31669e3fe8fa87fef",
+        "8cdb6d5fbf8a9b3c947b8d0dde7fa9aa",
+        "598b04c9bead6fe73b5c5703743ba7bc",
+        "6e280f63f778564eda464d355122a3f2",
+        "382aff3504c20c2bb07fbfd7a4e45855",
+        "2bfb9971725ac3da75a909fe8687e89e",
+        "ffa87901cfe58924f2ba8d1baf3498f1",
+        "fa5aa6674a2de817ef7a4dfd3fdb535e",
+        "e4f0767b9eb52df8ab1ca6efe3c90be4",
+        "00a56bd6ccb92724b1f8502970e7df83",
+        "80db59efbd7dbe66d5e2b615bdb685e1",
+        "886314fd525b12bb7aab1beae835dac0",
+        "93a2a41a324a814836698b941be1b456",
+        "d947c8070bd7700fc82c684b3d9d6450",
+        "051dbb110c3374f4c14bbe90f9e6e5e1",
+        "f77ab98b65c064e15a59f7b8aa58398d",
+        "832bb72480ed42953ef301f9e07659b2",
+        "04c6259fbccbf0a8fb8211bdae597f63",
+        "9b53dc91452d00f10a2050501a8c7842",
+        "56da14c46b2e5a1f9021cdf0144422e9",
+        "5d77ecfec1f3539d11f7b5c2bdb9415b",
+        "8f6115a8eca6b8c0eb8bc6ea23b6b174",
+        "7cae963f11217eb40c6b4111375125c8",
+        "f3bf8b2498d7e22029fd196ff93297e8",
+        "4df634b88f62168077f0020dc33ef12f",
+        "e10a9eeef5dd1e3b663610659eb5fccb",
+        "2630bf00ff6f94a64324cedb2d2a0bc8"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TaikoRhythmicAdventurePark_VietHoa.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/taiko-rhythmic-adventure-park_cover.jpg"
+    },
+    {
       "id": "tails-of-iron-2",
       "title_id": "01002A701DB9E000",
       "name": "Tails of Iron 2: Whiskers of Winter",
@@ -20282,8 +20778,8 @@
         "3ad0e81a885c3c21fe8eff5bdee266a4"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TailsofIron2WhiskersofWinter_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/tails-of-iron-2_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/tails-of-iron-2_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "tanks-but-no-tanks",
@@ -20326,8 +20822,8 @@
         "10bc034ed93a2f5a4393f6ef38180088"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TanksButNoTanks_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/tanks-but-no-tanks_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/tanks-but-no-tanks_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "taxi-chaos-2",
@@ -20367,8 +20863,8 @@
         "6e95e47e4936ef60b58be602d4a560ac"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TaxiChaos2_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/taxi-chaos-2_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/taxi-chaos-2_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "tcgcardshop",
@@ -20449,8 +20945,8 @@
         "872bb12ac63eded1bb249445e901335d"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TheRewinder_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-rewinder_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-rewinder_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "the-smurfs-village-party",
@@ -20527,8 +21023,8 @@
         "c496fbfc2787f9f494f40de6663ce320"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TinyAutoKnights_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/tiny-auto-knights_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/tiny-auto-knights_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "toem-2",
@@ -20572,8 +21068,8 @@
         "86f2fc1ca9f14a8b6dba9db1451d0aca"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TOEM2_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/toem-2_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/toem-2_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "tombraider",
@@ -20804,8 +21300,8 @@
         "be4f06dcb5880ee9c89104e0d9df2d4c"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TorchlightII_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/torchlight-2_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/torchlight-2_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "touryst",
@@ -20964,8 +21460,8 @@
         "a1119e3c1acb66c43a4e62c382d0b101"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/UnderTheIsland_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/under-the-island_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/under-the-island_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "unicorn",
@@ -21494,8 +21990,8 @@
         "9953faf0cf8f34cfec3bf45737b854d7"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/WallWorld2_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/wall-world-2_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/wall-world-2_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "wargroove-2",
@@ -21841,6 +22337,41 @@
       "mirrors": []
     },
     {
+      "id": "wolf-among-us-remastered",
+      "title_id": "0100E000276F6000",
+      "name": "The Wolf Among Us Remastered",
+      "mod_version": "v1",
+      "game_version": "Xem bài gốc trên Discord",
+      "tagline": "Phiêu lưu tương tác của Telltale: cảnh sát trưởng Bigby Wolf điều tra các vụ án giữa cộng đồng truyện cổ tích sống ẩn ở New York.",
+      "developer": "Telltale Games",
+      "release": "",
+      "translator": "Cộng đồng",
+      "tags": [
+        "Việt hoá",
+        "Phiêu lưu",
+        "Cốt truyện"
+      ],
+      "description": [
+        "Phiêu lưu tương tác của Telltale: cảnh sát trưởng Bigby Wolf điều tra các vụ án giữa cộng đồng truyện cổ tích sống ẩn ở New York."
+      ],
+      "highlights": [],
+      "done": [],
+      "kept": [],
+      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-game trên Discord Làng Mắm Muối. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi cộng đồng Làng Mắm Muối.",
+      "cover_focus": 0.5,
+      "sha256": "81669bbe640d5d840578f3a7afc548acbaaf977302b0e832886c0aa00237345b",
+      "size": 4999507,
+      "cd": "b4c25d294eaa6915e84e1f469d95cfc55de85786623d17f7c63814c62795e293",
+      "fh": [
+        "cb6a4eacd9e5002cffaed6de5c164543",
+        "664df38ea2925608889e61bc4dd4ce7b"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TheWolfAmongUsRemastered_VietHoa.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/wolf-among-us-remastered_cover.jpg"
+    },
+    {
       "id": "world-of-kungfu",
       "title_id": "010056202072A000",
       "name": "The World of Kungfu: Dragon and Eagle",
@@ -22081,8 +22612,8 @@
         "306431a9cf61cc9e988833c5e6c9b21d"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TheLegendofZeldaLinksAwakening_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/zelda-links-awakening_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/zelda-links-awakening_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "zenonia",
@@ -22124,8 +22655,8 @@
         "ad5fa6ce76aa127ff3996bc187c23611"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Zenonia_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/zenonia_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/zenonia_cover.jpg",
+      "mirrors": []
     }
   ],
   "themes": [
@@ -22459,7 +22990,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1796561780,
+  "seq": 1796562395,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
