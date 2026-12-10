@@ -1755,8 +1755,8 @@
         "6513d7810466c614edf087abcdd93a13"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/AstreaSixSidedOracles_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/astrea-six-sided-oracles_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/astrea-six-sided-oracles_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "backpack-hero",
@@ -5261,8 +5261,8 @@
         "5d61150c2db602e4c979422354961f74"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DevilMayCry3SpecialEdition_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dmc3-special-edition_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dmc3-special-edition_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "dq7r",
@@ -5346,8 +5346,8 @@
         "1f5589925851c4337a774dcae6caec0d"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DQMWitheredWorld_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dqm-withered-world_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/dqm-withered-world_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "dr-kawashima-brain-training",
@@ -8904,8 +8904,8 @@
         "7f436c6b3fd60c7d72f1283712ad4063"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Inmost_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inmost_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inmost_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "into-the-breach",
@@ -9421,8 +9421,8 @@
         "d3a22c9c62d22e287023f0eb1f93daae"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/LayersOfFear2_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/layers-of-fear-2_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/layers-of-fear-2_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "lego-party",
@@ -11040,6 +11040,67 @@
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/nintendo-switch-sports_cover.c7c5feb5.jpg",
       "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/nintendo-switch-sports_bg.bd23cff1.jpg",
       "mirrors": []
+    },
+    {
+      "id": "no-mans-sky",
+      "title_id": "0100853015E86000",
+      "name": "No Man's Sky",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật v7.15.0",
+      "tagline": "Khám phá vũ trụ gần như vô tận của Hello Games: hành tinh, sinh vật, phi thuyền và bí ẩn Atlas.",
+      "developer": "Hello Games",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Phiêu lưu",
+        "Sinh tồn",
+        "Khám phá",
+        "Thế giới mở"
+      ],
+      "description": [
+        "No Man's Sky đưa bạn vào một vũ trụ được tạo theo thuật toán với hàng tỉ hành tinh. Tỉnh dậy bên phi thuyền hỏng, Lữ Khách thu thập tài nguyên để sống sót, sửa tàu, giao thương với các chủng tộc Gek, Korvax, Vy'keen, xây căn cứ, chỉ huy hạm đội và lần theo con đường Atlas để tìm ra sự thật về vũ trụ.",
+        "Bản Việt hoá dịch toàn bộ cốt truyện Atlas và Artemis, hội thoại NPC, nhiệm vụ, giao diện, menu, hướng dẫn, mô tả vật phẩm và công nghệ. Font chữ thay bằng bộ có đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật v7.15.0",
+          "text": "Bản Việt hoá làm trên bản cập nhật v7.15.0 của game. Bản khác có thể giữ tiếng Anh hoặc lỗi chữ."
+        }
+      ],
+      "done": [
+        "Toàn bộ cốt truyện Atlas, Artemis và các cuộc thám hiểm",
+        "Hội thoại NPC, chủng tộc, nhiệm vụ, nhật ký",
+        "Giao diện, menu, hướng dẫn, cài đặt, mô tả vật phẩm và công nghệ"
+      ],
+      "kept": [
+        "Tên vật phẩm, công nghệ, công trình, tài nguyên, sinh vật (giữ tiếng Anh để dễ tra cứu)",
+        "Tiêu đề nhiệm vụ, hợp đồng, bản cập nhật",
+        "Chữ nằm trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100% bản cập nhật v7.15.0.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 67439,
+        "kept": 14920,
+        "total": 0,
+        "chars": 5176159
+      },
+      "sha256": "c22e3fefc6bf9a55ec569ca9fd202bca7dbeb5a337ae5f13332383d64a046873",
+      "size": 5275599,
+      "cd": "40a27f940eae2b08d10c435a78ad8542dfa53a91883a0099453dd78516bc99cc",
+      "fh": [
+        "7e23f41f5d39838c339e734b9859de33",
+        "640c23c1c5f22488adab646579ab58bd",
+        "aec0ce7bc666d91eb8b1f78e9895135e",
+        "a3ec38bc892bdd8cd5a13e342ab0cd72"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/NMS_VietHoa_full_v4.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/no-mans-sky_cover.jpg"
     },
     {
       "id": "octopath-traveler-ii",
@@ -20738,8 +20799,8 @@
         "2630bf00ff6f94a64324cedb2d2a0bc8"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TaikoRhythmicAdventurePark_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/taiko-rhythmic-adventure-park_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/taiko-rhythmic-adventure-park_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "tails-of-iron-2",
@@ -22368,8 +22429,8 @@
         "664df38ea2925608889e61bc4dd4ce7b"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/TheWolfAmongUsRemastered_VietHoa.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/wolf-among-us-remastered_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/wolf-among-us-remastered_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "world-of-kungfu",
@@ -22990,7 +23051,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1796562395,
+  "seq": 1796905345,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
