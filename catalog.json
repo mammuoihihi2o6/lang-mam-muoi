@@ -1783,8 +1783,8 @@
         "f873e45664cf03866b7535773ce0feca"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ARMS_VietHoa_full_v1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/arms_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/arms_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "astrea-six-sided-oracles",
@@ -19891,7 +19891,7 @@
       "id": "sonic-racing-crossworlds",
       "title_id": "01006E001823C000",
       "name": "Sonic Racing: CrossWorlds",
-      "mod_version": "v2",
+      "mod_version": "v3",
       "game_version": "2.00",
       "tagline": "Sonic và hội bạn đua xe xuyên qua các thế giới, đổi đường đua giữa chừng qua Vòng Du Hành.",
       "developer": "SEGA / Sonic Team",
@@ -19904,7 +19904,7 @@
       ],
       "description": [
         "Sonic Racing: CrossWorlds là game đua xe tốc độ cao: hơn 20 tay đua từ thế giới Sonic lái xe, thuyền, máy bay, xuyên qua Vòng Du Hành sang những CrossWorld khác nhau ngay giữa cuộc đua, dùng vật phẩm và tiện ích để giành hạng nhất trong Giải đua lớn, Đua tính giờ, Công viên đua và Lễ hội trực tuyến.",
-        "Bản Việt hoá dịch toàn bộ giao diện, hướng dẫn, mô tả vật phẩm và tiện ích, danh hiệu, cùng phụ đề lời thoại của mọi tay đua với xưng hô riêng cho từng nhân vật; 4 font DIN của game đã được thêm đủ dấu tiếng Việt."
+        "Bản Việt hoá dịch toàn bộ giao diện, hướng dẫn, mô tả vật phẩm và tiện ích, danh hiệu, cùng phụ đề lời thoại của mọi tay đua với xưng hô riêng cho từng nhân vật; chữ của game được thay trọn bộ bằng font Roboto có sẵn tiếng Việt. Tên gadget, vật phẩm, giải đấu, danh hiệu giữ tiếng Anh để dễ tra cứu."
       ],
       "highlights": [
         {
@@ -19914,34 +19914,34 @@
       ],
       "done": [
         "Giao diện, menu, tùy chọn, mẹo chơi",
-        "Vật phẩm, tiện ích, luật đua, thành tích, danh hiệu",
+        "Mô tả vật phẩm, tiện ích, luật đua, thử thách",
         "Phụ đề thoại của mọi tay đua và bình luận viên"
       ],
       "kept": [
-        "Tên nhân vật, tên đường đua, tên xe (giữ tiếng Anh)",
+        "Tên nhân vật, đường đua, giải đấu, xe, gadget, vật phẩm, danh hiệu, lễ hội (giữ tiếng Anh)",
         "Tên thương hiệu trên hình dán, tên bài hát",
         "Chữ vẽ trong ảnh"
       ],
-      "changelog": "v2: cập nhật cho game 2.00 (Season 2): dịch chế độ Đấu tay đôi, Thách đấu đối thủ, Nhiệm vụ, Cửa hàng, tiện ích và danh hiệu mới, nội dung DLC mới (Bayonetta, Aigis, EVANGELION, Godzilla, Máy SEGA, McLaren); thêm dấu tiếng Việt cho 2 font mới. Chỉ dùng cho game 2.00. Chưa thử trên máy thật.",
+      "changelog": "v3: thay trọn bộ font bằng Roboto (đủ tiếng Việt, đều nét hơn); trả tên gadget, vật phẩm, giải đấu, danh hiệu, xe, lễ hội về tiếng Anh. Dùng cho game 2.0.0. Lưu ý: khi chơi online, một số mô tả gadget và thoại đối thủ do máy chủ gửi về có thể hiện tiếng Anh.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
       "stats": {
-        "lines": 9749,
-        "kept": 1843,
+        "lines": 8221,
+        "kept": 3371,
         "total": 11592,
-        "chars": 281931
+        "chars": 255092
       },
-      "sha256": "171ea7b6f0a43b2a6c6d9cf952dfc97a496d74abae0a2aa13c7e778ae5b609d8",
-      "size": 664165,
-      "cd": "61c6f96609522b56059c63a4d5e6f8ca778cb314bacead379b009b1180b985ab",
+      "sha256": "1a1a7b2812dc580fa43fc7ff3ce4f73e6de64023f30279e44dc1880f63a90a52",
+      "size": 712740,
+      "cd": "b5e4b7d97e1a0e0b09b7a1ac4245126e7bf7abf6603b1305b9c5da96fffff50c",
       "fh": [
         "26eadf18b71ffae4c66958140d38af9c",
-        "50eddc77455b3aa1de7b305de00f9eb8"
+        "1da74681c2cc5d23d1942efbe1570873"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SonicRacingCrossWorlds_VietHoa_full_v3.zip",
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SonicRacingCrossWorlds_VietHoa_full_v5.zip",
+      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_cover.2bfaacb7.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_bg.jpg",
-      "mirrors": []
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_bg.jpg"
     },
     {
       "id": "splatoon-3",
@@ -23117,7 +23117,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797221857,
+  "seq": 1797223352,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
