@@ -1722,6 +1722,71 @@
       "mirrors": []
     },
     {
+      "id": "arms",
+      "title_id": "01009B500007C000",
+      "name": "ARMS",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật 5.5.1",
+      "tagline": "Đối kháng tay lò xo của Nintendo: vung nắm đấm từ xa, bẻ hướng cú đấm và hạ đối thủ trong ARMS Grand Prix.",
+      "developer": "Nintendo",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Đối kháng",
+        "Nhiều người chơi",
+        "Gia đình"
+      ],
+      "description": [
+        "ARMS là game đối kháng của Nintendo với các võ sĩ có cánh tay lò xo: chọn võ sĩ, gắn bộ ARMS cho từng tay rồi tung cú đấm vòng cung, chụp, né, đỡ để hạ gục đối thủ. Chơi Grand Prix, Party Match, Ranked Match hay các chế độ V-Ball, Hoops, Skillshot, 1-on-100, Hedlok Scramble, một mình hoặc cùng bạn bè.",
+        "Bản Việt hoá dịch toàn bộ menu, hướng dẫn, mẹo, lời bình của Biff theo giọng bình luận viên, hồ sơ võ sĩ, mô tả ARMS và huy hiệu. Font chữ thay trọn bộ để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh (cả máy vùng Mỹ lẫn châu Âu): để ngôn ngữ hệ thống là English."
+        },
+        {
+          "title": "Cần bản cập nhật 5.5.1",
+          "text": "Bản Việt hoá làm trên bản cập nhật 5.5.1. Bản khác có thể giữ tiếng Anh hoặc lỗi chữ."
+        }
+      ],
+      "done": [
+        "Toàn bộ menu, tuỳ chọn, hướng dẫn, mẹo, thông báo",
+        "Lời bình của Biff trong Grand Prix và Party Crash",
+        "Hồ sơ võ sĩ, mô tả ARMS, mô tả huy hiệu",
+        "Font tiếng Việt cho chữ menu, chữ tiêu đề lớn và chữ nhỏ"
+      ],
+      "kept": [
+        "Tên võ sĩ, tên ARMS, tên sân (giữ tiếng Anh)",
+        "Tên chế độ chơi, tiêu đề sự kiện Party Crash, tên huy hiệu (giữ tiếng Anh)",
+        "Chữ nằm trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 2395,
+        "kept": 668,
+        "total": 0,
+        "chars": 236755
+      },
+      "sha256": "02923089231e910d03d68a9cc9eb23fff9c5d21111ad00ad45f7e44c96bfc800",
+      "size": 27153206,
+      "cd": "1ae2bcb380550959fcf6a096435dcb68864b29f6a6ae9d4efb1b7573df8ebfed",
+      "fh": [
+        "1aa6e47cf750b54b8e11d82c1f70fd6b",
+        "9ec178206971e097f160bc6a92989521",
+        "9ec178206971e097f160bc6a92989521",
+        "11b325eafd3dcf99fe837863826b7ca3",
+        "583fc6e7851f715f5ebc097bffad418e",
+        "2d6f8b8744d95725af526e3bd3613bb5",
+        "5875a2c7e03f9f14ccc4df8299445e57",
+        "f873e45664cf03866b7535773ce0feca"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ARMS_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/arms_cover.jpg"
+    },
+    {
       "id": "astrea-six-sided-oracles",
       "title_id": "010071401A274000",
       "name": "Astrea: Six-Sided Oracles",
@@ -9659,9 +9724,9 @@
         "43779dd3730e9eced6087cb5b9de5c96"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/MK8D_VietHoa_full_v4.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-kart-8-deluxe_cover.a50034f2.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-kart-8-deluxe_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-kart-8-deluxe_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "mario-rabbids-kingdom-battle",
@@ -23052,7 +23117,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797049440,
+  "seq": 1797221857,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
