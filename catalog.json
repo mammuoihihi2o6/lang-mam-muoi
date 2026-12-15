@@ -231,6 +231,87 @@
       "mirrors": []
     },
     {
+      "id": "animal-crossing-new-horizons",
+      "title_id": "01006F8002326000",
+      "name": "Animal Crossing: New Horizons",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật 3.0.3",
+      "tagline": "Dọn ra hoang đảo, dựng làng theo ý mình cùng Tom Nook và dân làng thú.",
+      "developer": "Nintendo",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Mô phỏng",
+        "Đời sống",
+        "Thư giãn"
+      ],
+      "description": [
+        "Animal Crossing: New Horizons đưa bạn tới một hòn đảo hoang theo gói Nomad Services của Tom Nook. Câu cá, bắt bọ, chế đồ, trang trí nhà cửa, mời dân làng thú tới ở và biến hòn đảo thành nơi của riêng mình theo nhịp ngày đêm và bốn mùa thật.",
+        "Bản Việt hoá dịch toàn bộ hội thoại dân làng và NPC, thư từ, giao diện, menu, NookPhone, hướng dẫn và nội dung Happy Home Paradise. Font chữ vá thêm dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật 3.0.3",
+          "text": "Bản Việt hoá làm trên bản cập nhật 3.0.3 của game. Bản khác có thể treo hoặc văng game."
+        }
+      ],
+      "done": [
+        "Hội thoại dân làng, NPC, sự kiện và lễ hội",
+        "Thư từ, giao diện, menu, NookPhone, hướng dẫn",
+        "Nội dung DLC Happy Home Paradise"
+      ],
+      "kept": [
+        "Tên vật phẩm, công thức chế đồ và một số tên hệ thống (giữ tiếng Anh để dễ tra cứu)",
+        "Chữ nằm trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 102170,
+        "kept": 11334,
+        "total": 113504,
+        "chars": 11086679
+      },
+      "sha256": "bc34582ba3d5300bdc0b65a977c05eda56bd33df631402df988e14b8531e102f",
+      "size": 21308626,
+      "cd": "96f2660d9677cdb1cb2214359f08bee35f3b04d42b6b06dc3233c389391b517f",
+      "fh": [
+        "a0f0195ad9220b47e40dc01fcbfb40d1",
+        "25b16d7751c3edfda5002c63d671141d",
+        "c50acf6a6c2b698e006b1f73dd99a28d",
+        "aba658c6a021f8c7b5d7e07357f26d0e",
+        "d1d24070b1e70ce5d417873ef7d5ac94",
+        "1c0bca6b11de53bb8407d122d0010ac9",
+        "be9d92c83f082b140588fc395b7cfdbe",
+        "44079109d4fce4aa355ad98f77eef991",
+        "44079109d4fce4aa355ad98f77eef991",
+        "79e62904d4313b9be6b6ac3d93c30783",
+        "f0f367401727e179574e50bf74282e1f",
+        "1f668a69bec2b72203d3da05847ab304",
+        "1f668a69bec2b72203d3da05847ab304",
+        "aa54888d813b647c050bb90be1e586a1",
+        "aa54888d813b647c050bb90be1e586a1",
+        "b19ff47cf81ba96dfd14dc0f2e38302f",
+        "7bf5f3e3728ee574c6bb4f82501857e6",
+        "30cdbb4c2889e6ecef4ef5d751e6eade",
+        "30cdbb4c2889e6ecef4ef5d751e6eade",
+        "cb87907ade4dd88a8165e187fa4a3f41",
+        "6d300e5a72d4effc4e8d134df1e17f44",
+        "a7d11c066ff9178a3678bb5829157b4d",
+        "a7d11c066ff9178a3678bb5829157b4d",
+        "dcbc3f152212bc2a6ecbd4c319eb2a17",
+        "dcbc3f152212bc2a6ecbd4c319eb2a17",
+        "9153ae0c21fe4f7139a59e09a3a11b27"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ACNH_VietHoa_full_v2.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/animal-crossing-new-horizons_cover.jpg"
+    },
+    {
       "id": "another-eden",
       "title_id": "0100F3E024DFC000",
       "name": "Another Eden Begins",
@@ -4234,43 +4315,53 @@
       "id": "contra-operation-galuga",
       "title_id": "0100CF401A98E000",
       "name": "Contra: Operation Galuga",
-      "mod_version": "v1",
-      "game_version": "Update v1.0.882291",
+      "mod_version": "v2",
+      "game_version": "bản cập nhật v131072",
       "tagline": "Bản làm lại hiện đại của tựa game bắn súng hành động cổ điển.",
       "developer": "WayForward",
       "release": "",
       "translator": "Mammuoihihi",
       "tags": [
-        "Việt hoá",
         "Hành động",
         "Bắn súng"
       ],
       "description": [
-        "Bản làm lại hiện đại của tựa game bắn súng hành động cổ điển."
+        "Bản làm lại hiện đại của Contra: Bill Rizer và Lance Bean đổ bộ quần đảo Galuga chặn đứng Red Falcon, chơi một mình hoặc tới 4 người.",
+        "Bản Việt hoá dịch cốt truyện, hội thoại, giao diện, menu, hướng dẫn và mô tả. Chữ có dấu ghép theo kiểu font Orbitron gốc."
       ],
       "highlights": [
         {
-          "title": "Dùng cho bản",
-          "text": "Update v1.0.882291"
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật v131072",
+          "text": "Bản Việt hoá làm trên bản cập nhật v131072 của game. Bản khác có thể giữ tiếng Anh."
         }
       ],
-      "done": [],
-      "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-game trên Discord Làng Mắm Muối. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "done": [
+        "Cốt truyện, hội thoại nhân vật",
+        "Giao diện, menu, hướng dẫn, cài đặt"
+      ],
+      "kept": [
+        "Tên vũ khí, Overload, kỹ năng, Perk (giữ tiếng Anh)",
+        "Chữ nằm trong ảnh"
+      ],
+      "changelog": "v2: bản Việt hoá mới của Mammuoihihi, dịch 100%, chữ có dấu theo font gốc.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
-      "sha256": "9cf0af6ff382c38773344bde0b2863a548123bc02e8669297f16812d3ad80bef",
-      "size": 807178,
-      "cd": "19213f777c216efb5761744291b9770b15af488c2e5587feae6ab4b8eed71256",
+      "sha256": "da7261358cafb248554498cf1c620c5c39b0ab945ec0ada6526371dac018d134",
+      "size": 740419,
+      "cd": "eca4c8b561435cf7edcda596e057767cf621fa2da3d476f4f9f79572ba2bd17f",
       "fh": [
         "71ff985c08862465290aad6f9112a033",
         "c68fb5642992a9da6293af44b98956b7",
         "e1e4748476872851f69060aa4ac5abf9",
         "5fc78dc2b241a4a4cde5c5417d5b85c1"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ContraOperationGaluga_VietHoa.zip",
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/contra-operation-galuga_cover.jpg",
-      "mirrors": []
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ContraGaluga_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/contra-operation-galuga_cover.jpg"
     },
     {
       "id": "cooking-mama-cookstar",
@@ -10561,6 +10652,56 @@
       "mirrors": []
     },
     {
+      "id": "monster-hunter-rise",
+      "title_id": "0100B04011742000",
+      "name": "Monster Hunter Rise",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật v2228224",
+      "tagline": "Săn quái vật khổng lồ cùng Palico, Palamute và dây Wirebug để bảo vệ làng Kamura.",
+      "developer": "Capcom",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Hành động",
+        "Nhập vai",
+        "Săn quái"
+      ],
+      "description": [
+        "Monster Hunter Rise đưa bạn về làng Kamura, nơi đang bị đe doạ bởi Rampage - cơn bạo loạn của hàng trăm quái vật. Dùng Wirebug bay lượn, cưỡi Palamute, chế vũ khí và giáp từ chiến lợi phẩm để săn những quái vật ngày càng hung dữ, một mình hoặc cùng bạn bè.",
+        "Bản Việt hoá dịch cốt truyện, hội thoại NPC, nhiệm vụ, giao diện, menu, hướng dẫn và mô tả. Font chữ thay trọn bộ để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật mới nhất",
+          "text": "Bản Việt hoá làm trên bản cập nhật v2228224 của game. Bản khác có thể giữ tiếng Anh hoặc lỗi chữ."
+        }
+      ],
+      "done": [
+        "Cốt truyện, hội thoại NPC, nhiệm vụ",
+        "Giao diện, menu, hướng dẫn, cài đặt",
+        "Mô tả vũ khí, giáp, kỹ năng và vật phẩm"
+      ],
+      "kept": [
+        "Tên quái vật, vũ khí, giáp, kỹ năng và vật phẩm (giữ tiếng Anh để dễ tra cứu)",
+        "Chữ nằm trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "sha256": "7be3b5213164a6ac7b255566837c8fa8aa99a4cb02e17149bf54e83082950b72",
+      "size": 11244256,
+      "cd": "7eeb784ebe0764eece0389e6dc5f39a73d76f0dcf7e795887206dea5f495950b",
+      "fh": [
+        "1315f9d90aaddccab90bdf940b429552"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/MHR_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/monster-hunter-rise_cover.jpg"
+    },
+    {
       "id": "montabi",
       "title_id": "010025F0249CE000",
       "name": "Montabi",
@@ -11295,43 +11436,60 @@
       "id": "ori-blind-forest",
       "title_id": "010061D00DB74000",
       "name": "Ori and the Blind Forest: Definitive Edition",
-      "mod_version": "v1",
-      "game_version": "Update v1.0.2",
+      "mod_version": "v2",
+      "game_version": "bản cập nhật 1.0.2",
       "tagline": "Metroidvania tuyệt đẹp: Ori cứu khu rừng Nibel đang héo úa.",
       "developer": "Moon Studios",
       "release": "",
       "translator": "Mammuoihihi",
       "tags": [
-        "Việt hoá",
         "Phiêu lưu",
         "Nền tảng"
       ],
       "description": [
-        "Metroidvania tuyệt đẹp: Ori cứu khu rừng Nibel đang héo úa."
+        "Metroidvania tuyệt đẹp: Ori, linh hồn nhỏ của Cây Tinh Linh, cùng Sein khôi phục ánh sáng cho khu rừng Nibel đang héo úa.",
+        "Bản Việt hoá dịch toàn bộ cốt truyện, lời kể, hội thoại, giao diện, menu, hướng dẫn và mô tả kỹ năng. Font chữ vá thêm dấu tiếng Việt."
       ],
       "highlights": [
         {
-          "title": "Dùng cho bản",
-          "text": "Update v1.0.2"
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật 1.0.2",
+          "text": "Bản Việt hoá làm trên bản cập nhật 1.0.2 (v131072) của game. Bản khác có thể giữ tiếng Anh."
         }
       ],
-      "done": [],
-      "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-game trên Discord Làng Mắm Muối. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "done": [
+        "Cốt truyện, lời kể, hội thoại",
+        "Giao diện, menu, hướng dẫn, mô tả"
+      ],
+      "kept": [
+        "Tên vùng, kỹ năng, vật phẩm, thành tựu (giữ tiếng Anh)",
+        "Chữ nằm trong ảnh"
+      ],
+      "changelog": "v2: bản Việt hoá mới của Mammuoihihi, dịch 100%, font có dấu.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
-      "sha256": "fe7907cd35251bb63e24acdf95262e948e5577589c0a707da2d564c730b5f25d",
-      "size": 5412031,
-      "cd": "83705f694815c97d6926367103a39df854523d569aa700f314f34db8fabea159",
+      "stats": {
+        "lines": 515,
+        "kept": 181,
+        "total": 696,
+        "chars": 24483
+      },
+      "sha256": "6fb798a7aa1e03e9bd3036af59320eb47b321d67b1ddaf84476751e262ce57f2",
+      "size": 5274381,
+      "cd": "72dcb9c930b3a84cc6cf8d5d4e910043a6b7c382d0ddfa0804a7905dd008e471",
       "fh": [
+        "c84a4432b38ee47534fe5a903faa5724",
         "bfca12a27ffd853c53ae68dbe8171a73",
         "c68fb5642992a9da6293af44b98956b7",
         "98f74c1eb6ebf89310d93868762055e8",
         "73f0bff3f9fdffce6862bff6232b7497"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/OriandtheBlindForestDefinitiveEdition_VietHoa.zip",
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ori-blind-forest_cover.jpg",
-      "mirrors": []
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ORIDE_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ori-blind-forest_cover.jpg"
     },
     {
       "id": "ot0",
@@ -19939,65 +20097,70 @@
         "1da74681c2cc5d23d1942efbe1570873"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SonicRacingCrossWorlds_VietHoa_full_v5.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_cover.2bfaacb7.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "splatoon-3",
       "title_id": "0100C2500FC20000",
       "name": "Splatoon 3",
-      "mod_version": "v1",
-      "game_version": "v11.3.0",
+      "mod_version": "v2",
+      "game_version": "bản cập nhật 12.0.1",
       "tagline": "Bắn súng mực góc nhìn thứ ba: Turf War 4v4, Salmon Run Next Wave và chế độ cốt truyện.",
-      "developer": "",
+      "developer": "Nintendo",
       "release": "",
-      "translator": "DinhTuan",
+      "translator": "Mammuoihihi",
       "tags": [
-        "Việt hoá"
+        "Bắn súng",
+        "Hành động",
+        "Nhiều người chơi"
       ],
       "description": [
-        "Bắn súng mực góc nhìn thứ ba: Turf War 4v4, Salmon Run Next Wave và chế độ cốt truyện. Việt hoá cả thông số trang bị và lời thoại Deep Cut."
+        "Bắn súng mực góc nhìn thứ ba: Turf War 4v4, Salmon Run Next Wave, Tableturf Battle và chế độ cốt truyện Return of the Mammalians cùng DLC Side Order.",
+        "Bản Việt hoá làm lại từ đầu cho bản 12.0.1: dịch toàn bộ cốt truyện, lời thoại Deep Cut, Off the Hook, Squid Sisters, nhật ký Alterna, giao diện, menu, hướng dẫn, mô tả trang bị và Side Order. Font chữ vá thêm dấu tiếng Việt."
       ],
       "highlights": [
         {
-          "text": "v11.3.0",
-          "title": "Dùng cho bản"
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật 12.0.1",
+          "text": "Bản Việt hoá làm trên bản cập nhật 12.0.1 của game. Bản khác có thể giữ tiếng Anh hoặc lỗi chữ."
         }
       ],
-      "done": [],
-      "kept": [],
-      "changelog": "Tương thích bản cập nhật v11.3.0.",
-      "credit": "Việt hoá bởi DinhTuan.",
+      "done": [
+        "Cốt truyện Return of the Mammalians và DLC Side Order",
+        "Lời thoại Deep Cut, Off the Hook, Squid Sisters, nhật ký Alterna",
+        "Giao diện, menu, hướng dẫn, mô tả trang bị và kỹ năng"
+      ],
+      "kept": [
+        "Tên vũ khí, trang bị, kỹ năng, danh hiệu, màn chơi, bài nhạc (giữ tiếng Anh)",
+        "Chữ nằm trong ảnh"
+      ],
+      "changelog": "v2: bản Việt hoá mới của Mammuoihihi cho bản cập nhật 12.0.1, dịch lại toàn bộ, font có dấu.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
       "stats": {
-        "lines": 11698,
-        "kept": 7161,
+        "lines": 11697,
+        "kept": 7162,
         "total": 18859,
-        "chars": 883516
+        "chars": 886860
       },
-      "sha256": "91104b8f452f1ff920fcc3d13475358a5f0db2298197fd517d85db1aa8384e74",
-      "size": 2720881,
-      "cd": "d431a31dae8fda3387a5d5f574642cb96dd6ee43d820eb587a6c5eb61858725e",
+      "sha256": "be568ec8ec592120bba064014edb09c7ece3310f4c0cc53765b468e3ea5b9720",
+      "size": 6299740,
+      "cd": "2076ffe608d77da695a64494b7abffa0445afe098d4a5ba1b415fbf0400c36cb",
       "fh": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "1b059786cfca19a62003a4c028aa405e",
-        "1b059786cfca19a62003a4c028aa405e",
-        "b66d6e68acd30c7d338adb50c5af33cd",
-        "b66d6e68acd30c7d338adb50c5af33cd",
-        "99e08abbd905bcff12b4eff13711ac56"
+        "9e7f4b957c55a30879f74bf30445eb9b",
+        "b3c4560e40a80c9e1e37d123f5b75731",
+        "092f948a7e822c1fd20472a472a7fd74",
+        "24f0e30da417743c52f033e2a2e76a3f"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Splatoon3_VietHoa.zip",
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Splatoon3_VietHoa_full_v2.zip",
+      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/splatoon-3_cover.e86fe035.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/splatoon-3_bg.jpg",
-      "mirrors": []
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/splatoon-3_bg.jpg"
     },
     {
       "id": "sports-camp",
@@ -20213,6 +20376,157 @@
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-bunny-man_cover.0ed3dc52.jpg",
       "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-bunny-man_bg.jpg",
       "mirrors": []
+    },
+    {
+      "id": "super-mario-maker-2",
+      "title_id": "01009B90006DC000",
+      "name": "Super Mario Maker 2",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật 3.0.3",
+      "tagline": "Tự thiết kế màn chơi Mario, chơi Story Mode và thử màn của người chơi khắp thế giới.",
+      "developer": "Nintendo",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Đi cảnh",
+        "Sáng tạo"
+      ],
+      "description": [
+        "Super Mario Maker 2 cho bạn tự dựng màn chơi Mario với đủ kiểu phong cách, kẻ địch và vật cản. Story Mode giúp Mario xây lại lâu đài của Peach, còn Course World mở ra hàng triệu màn do người chơi khắp nơi tạo.",
+        "Bản Việt hoá dịch toàn bộ Story Mode, hội thoại, bài học thiết kế của Yamamura, giao diện, menu và hướng dẫn. Font chữ vá thêm dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật 3.0.3",
+          "text": "Bản Việt hoá làm trên bản cập nhật 3.0.3 của game. Bản khác có thể giữ tiếng Anh hoặc lỗi chữ."
+        }
+      ],
+      "done": [
+        "Story Mode, hội thoại nhân vật",
+        "Bài học thiết kế màn chơi",
+        "Giao diện, menu, hướng dẫn, cài đặt"
+      ],
+      "kept": [
+        "Một số tên riêng và tên vật phẩm",
+        "Chữ nằm trong ảnh (logo, tem bình luận)"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 4500,
+        "kept": 1058,
+        "total": 5558,
+        "chars": 199995
+      },
+      "sha256": "5b330d0d382de821e2c4190e43d21d1b8769acb64a8029c145807e323f3e61e6",
+      "size": 23738958,
+      "cd": "5f871d85bbc31723d460e4a5f4902aa4ed5a185e83d6aca3ad386aaa210b5057",
+      "fh": [
+        "361d2ea85c2038bb32b06365fb64dde8",
+        "e724d7282600120fd08b643a5b8efa21",
+        "e724d7282600120fd08b643a5b8efa21",
+        "0e4eee0a10f832c95583ca28e3034606",
+        "f8232f5a939b9119edb8ac6d78cf494a",
+        "fbc693364fc86fd318388bfd036f8f2a",
+        "31e16818ab0cb98e7e8b9c8058c08d88"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SMM2_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-mario-maker-2_cover.jpg"
+    },
+    {
+      "id": "super-smash-bros-ultimate",
+      "title_id": "01006A800016E000",
+      "name": "Super Smash Bros. Ultimate",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật 13.0.5",
+      "tagline": "Game đối kháng hội tụ hơn 80 đấu sĩ từ khắp các series game, cùng chế độ World of Light.",
+      "developer": "Bandai Namco Studios / Sora Ltd.",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Đối kháng",
+        "Nhiều người chơi"
+      ],
+      "description": [
+        "Super Smash Bros. Ultimate tập hợp mọi đấu sĩ từng xuất hiện trong series cùng hàng trăm màn đấu và bài nhạc. Hất văng đối thủ khỏi sàn đấu, chơi World of Light để giải cứu các Spirit, hoặc đấu cùng bạn bè tới 8 người.",
+        "Bản Việt hoá dịch giao diện, menu, hướng dẫn, World of Light, mô tả Spirit và mẹo chơi. Gói kèm ARCropolis (đã chỉnh để nạp mod từ thư mục atmosphere) và font hệ thống có dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật 13.0.5",
+          "text": "Bản Việt hoá làm trên bản cập nhật 13.0.5 của game. Bản khác có thể không vào được game."
+        },
+        {
+          "title": "Đã kèm ARCropolis",
+          "text": "Gói tự mang ARCropolis + Skyline. Nếu máy đã cài ARCropolis hoặc mod Smash khác trong atmosphere, gói này sẽ ghi đè exefs của game."
+        }
+      ],
+      "done": [
+        "Giao diện, menu, hướng dẫn, cài đặt",
+        "World of Light, mô tả Spirit, mẹo chơi"
+      ],
+      "kept": [
+        "Tên đấu sĩ, Spirit, màn đấu, bài nhạc và vật phẩm (giữ tiếng Anh)",
+        "Chữ nằm trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 10103,
+        "kept": 11104,
+        "total": 21207,
+        "chars": 626043
+      },
+      "sha256": "eb448b43fe5ff39d7f0a4664d0f16fa577bdd278edd0865151977a95024fb34c",
+      "size": 8343599,
+      "cd": "d9899ce15d079f3ea3e1e76fe76d12c71dff5707b4e5214f9e39402d4141ae90",
+      "fh": [
+        "12c2b9d72fe14d01bc99761274de2c71",
+        "09538851176328215eb5fd959fb88751",
+        "e71a00bd056d160d36a0fe748089eb76",
+        "9959ecb13eab6db81a07cee04a789b19",
+        "484a7b3d17f60915ff077d57f92b4b47",
+        "5e71c7126a045152c3c60f22d9ca22ea",
+        "a7c318d839b295ee8ab571ffaf344f93",
+        "ae431ce0809bf5b9c6727c276e53641f",
+        "d436d8c1fc3f1e4875f468d7d181dc06",
+        "7e024aa258b44dfc0aa7afe93633794e",
+        "6480e27827eff1efbebb8e5e6ff38fc5",
+        "6480e27827eff1efbebb8e5e6ff38fc5",
+        "1edfa04dd6b8f89abe9687c102667468",
+        "1edfa04dd6b8f89abe9687c102667468",
+        "5c112498dba8d1ae2b081ecace9605b5",
+        "5c112498dba8d1ae2b081ecace9605b5",
+        "af0e2bc3617540d233cbd679b66ac249",
+        "af0e2bc3617540d233cbd679b66ac249",
+        "f8c182a46309a31bcf43a8efa6d98a92",
+        "f8c182a46309a31bcf43a8efa6d98a92",
+        "6ccdee16262dac0ef9ae229f4c8177e7",
+        "6ccdee16262dac0ef9ae229f4c8177e7",
+        "7857e726e7ebfb195940d3d150d20a60",
+        "7857e726e7ebfb195940d3d150d20a60",
+        "2855c8160f93abe0b894a20dbee708f5",
+        "2855c8160f93abe0b894a20dbee708f5",
+        "ae66ebe0056df1a5ee20f06e63aba9a9",
+        "ae66ebe0056df1a5ee20f06e63aba9a9",
+        "45b0a5d2d743322c950317de1c22ee5e",
+        "45b0a5d2d743322c950317de1c22ee5e",
+        "34912342ab9a44879482681aa5d530e5",
+        "34912342ab9a44879482681aa5d530e5",
+        "4ff3bd6e627a70c6d13705a94309c0b3"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SSBU_VietHoa_full_v8.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-smash-bros-ultimate_cover.jpg"
     },
     {
       "id": "survivalists",
@@ -23117,7 +23431,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797223352,
+  "seq": 1797304748,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
