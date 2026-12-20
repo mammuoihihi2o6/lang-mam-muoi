@@ -308,8 +308,8 @@
         "9153ae0c21fe4f7139a59e09a3a11b27"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ACNH_VietHoa_full_v2.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/animal-crossing-new-horizons_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/animal-crossing-new-horizons_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "another-eden",
@@ -4360,8 +4360,8 @@
         "5fc78dc2b241a4a4cde5c5417d5b85c1"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ContraGaluga_VietHoa_full_v1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/contra-operation-galuga_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/contra-operation-galuga_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "cooking-mama-cookstar",
@@ -10698,8 +10698,8 @@
         "1315f9d90aaddccab90bdf940b429552"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/MHR_VietHoa_full_v1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/monster-hunter-rise_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/monster-hunter-rise_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "montabi",
@@ -11488,8 +11488,8 @@
         "73f0bff3f9fdffce6862bff6232b7497"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ORIDE_VietHoa_full_v1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ori-blind-forest_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ori-blind-forest_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "ot0",
@@ -20158,9 +20158,9 @@
         "24f0e30da417743c52f033e2a2e76a3f"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Splatoon3_VietHoa_full_v2.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/splatoon-3_cover.e86fe035.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/splatoon-3_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/splatoon-3_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "sports-camp",
@@ -20435,8 +20435,8 @@
         "31e16818ab0cb98e7e8b9c8058c08d88"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SMM2_VietHoa_full_v1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-mario-maker-2_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-mario-maker-2_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "super-smash-bros-ultimate",
@@ -20525,8 +20525,8 @@
         "4ff3bd6e627a70c6d13705a94309c0b3"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SSBU_VietHoa_full_v8.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-smash-bros-ultimate_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/super-smash-bros-ultimate_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "survivalists",
@@ -23426,12 +23426,141 @@
       ]
     }
   ],
+  "ports": [
+    {
+      "id": "dkb-port",
+      "title_id": "01001CD475D56000",
+      "name": "Donkey Kong Bananza",
+      "translator": "mammuoihihi",
+      "mod_version": "1.0",
+      "tags": [
+        "Game port"
+      ],
+      "description": [
+        "Bản Việt hoá cho Donkey Kong Bananza chạy bằng Ounce2NX. Chữ Việt nằm ở ngôn ngữ English (US)."
+      ],
+      "done": [
+        "Lời thoại",
+        "Nhiệm vụ",
+        "Menu"
+      ],
+      "kept": [
+        "Tên riêng",
+        "Tên vật phẩm, kỹ năng",
+        "Tên màn, thử thách",
+        "Lồng tiếng"
+      ],
+      "stats": {
+        "lines": 14696
+      },
+      "builds": [
+        {
+          "build": "e25c90c1c136638885659fd55bf8a03b",
+          "game_version": "3.2.0",
+          "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/dkb-port_1.0_e25c90c1.goi",
+          "size": 4379464,
+          "sha256": "d1db32c9e287df2bb3badab75dfe55c19116756b6e928303fc6ac1f4be7e3e9b",
+          "kind": "goi",
+          "files": [
+            {
+              "duong": "Font/Font.Nin_Ounce_NVN2.bfarc.zs",
+              "goc_cd": 3160606,
+              "goc_sha": "97b2dd740822477b1311b605cb2eceb3136d5a387deccefed697ff9077998ac8",
+              "moi_cd": 3134672,
+              "moi_sha": "939bbb05f53a3904aba8bb7218a908a32961fc6faf132cbedc1c778ecb7dc323"
+            },
+            {
+              "duong": "Mals/USen.Product.300.sarc.zs",
+              "goc_cd": 483352,
+              "goc_sha": "77ba58bcfea69bea525b0a772409ba667e82f576aaf1710b48a4e8ca8e0d6eef",
+              "moi_cd": 447844,
+              "moi_sha": "d9d632235cbd6357786145b2e2124e7caccf3b424ccd5cad1761cdaeea1ece88"
+            },
+            {
+              "duong": "System/Resource/ResourceSizeTable.Product.rsizetable.zs",
+              "goc_cd": 788516,
+              "goc_sha": "e2b5c82572564ee9c11e5f541c7f6fbfc0b377ed1b6cd56eb08a0b4cf1c2b229",
+              "moi_cd": 795752,
+              "moi_sha": "afb1d4dd6cbf5428fd8e5057641288ce0d3ad34b563b9b8826b203bdf4cb7128"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pokopia-port",
+      "title_id": "0100289584648000",
+      "name": "Pokémon Pokopia",
+      "translator": "mammuoihihi",
+      "mod_version": "1.0",
+      "tags": [
+        "Game port"
+      ],
+      "description": [
+        "Bản Việt hoá cho Pokémon Pokopia chạy bằng Ounce2NX. Chữ Việt nằm ở ngôn ngữ tiếng Anh."
+      ],
+      "done": [
+        "Lời thoại",
+        "Nhiệm vụ",
+        "Menu"
+      ],
+      "kept": [
+        "Tên Pokémon, chiêu",
+        "Tên vật phẩm, quần áo",
+        "Địa danh",
+        "Tên thử thách, yêu cầu"
+      ],
+      "stats": {
+        "lines": 28359
+      },
+      "builds": [
+        {
+          "build": "24b7f2793553d9d274609fdd0db4b90f",
+          "game_version": "3.0.0",
+          "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/pokopia-port_1.0_24b7f279.goi",
+          "size": 1567920,
+          "sha256": "42f27c759237946aa3544445d6a1c68f0d522ff181f20baa51700e6f3e26e297",
+          "kind": "roi",
+          "files": [
+            {
+              "duong": "romfs/LD_C0_R.BIN",
+              "goc_cd": 281570304,
+              "goc_sha": "",
+              "moi_cd": 282893568,
+              "moi_sha": ""
+            },
+            {
+              "duong": "romfs/LI_C0_R.IDX",
+              "goc_cd": 412704,
+              "goc_sha": "eca718fc01ded049d49aee399ce21fa3df8b5f9f77fed9040da9132d6817f4ce",
+              "moi_cd": 412704,
+              "moi_sha": "bab6ac4a5aeff508064c3546814b0d308401c9fc1d0debd3e38f48c0e99beaf1"
+            },
+            {
+              "duong": "romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x4b13d561.fdata",
+              "goc_cd": 264309,
+              "goc_sha": "",
+              "moi_cd": 491680,
+              "moi_sha": ""
+            },
+            {
+              "duong": "romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb",
+              "goc_cd": 6156592,
+              "goc_sha": "5001a50d6c5eb8275a2a131e97d787898087badadce2df2c7bb277625d05a960",
+              "moi_cd": 6156592,
+              "moi_sha": "b84e466921386ae8cdadeb619ef7612735dfe8c5d5d438c8ea9651f2474fd5b3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "notice": {
     "id": "tb-2026-11-10-acrc-va11",
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797304748,
+  "seq": 1797730640,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
