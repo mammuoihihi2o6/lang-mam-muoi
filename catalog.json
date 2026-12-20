@@ -308,8 +308,8 @@
         "9153ae0c21fe4f7139a59e09a3a11b27"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/ACNH_VietHoa_full_v3.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/animal-crossing-new-horizons_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/animal-crossing-new-horizons_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "another-eden",
@@ -11930,7 +11930,7 @@
       "id": "plza",
       "title_id": "0100F43008C44000",
       "name": "Pokémon Legends: Z-A",
-      "mod_version": "v2",
+      "mod_version": "v3",
       "game_version": "2.0.2",
       "tagline": "Thành phố Lumiose đang đổi thay: bắt Pokémon, thăng hạng ở Z-A Royale và khám phá Kalos.",
       "developer": "Game Freak",
@@ -11965,7 +11965,7 @@
         "Địa danh, tên nhân vật, tổ chức (giữ tiếng Anh)",
         "Chữ vẽ trong ảnh"
       ],
-      "changelog": "v2: sửa xưng hô cho hợp game trẻ em: bỏ tao – mày, Andi, Andre và nhóm côn đồ xưng tui – cậu.",
+      "changelog": "v3: sửa nốt câu còn sót tao – mày của người chặn Holovator. Từ v2: xưng hô đã đổi cho hợp game trẻ em, Andi, Andre và nhóm côn đồ xưng tui – cậu.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
       "stats": {
@@ -11974,9 +11974,9 @@
         "total": 63155,
         "chars": 2358297
       },
-      "sha256": "330588ba75d3da93cc200e2f13a954e96915abe83ecc84d15d513b2ad7001da2",
+      "sha256": "58b3f665bacd74ff01982e288f5d61834e2b0b43e1360abc6082805ac31f065d",
       "size": 8545769,
-      "cd": "6bcc081ff8bfc594e16cbf2d8572695e370cad6fce696fe3daea75ec1c24e3ee",
+      "cd": "b95d05f20680d7d0221fc828a53e344f91a4eca9e1ff5cfb631aa188dc629633",
       "fh": [
         "b8c6d47f06b58263f811a96f61a91acb",
         "7c27aee3a14a7ec3bbba56eb1f9d50e0",
@@ -12157,7 +12157,7 @@
         "efc52e4b002944e41030c0ab3e9e63ad",
         "1d34e27754f9ae3430735103166d9180",
         "2e3f38db4884a32b34a32c783438201f",
-        "2843ea78b3f1660ac0cd0abe1d5341a7",
+        "43d1a57138e961716a8d6f2a629fd829",
         "cbe8ab1873e228d6667fce4cbe93b2af",
         "6963b3162e440d014cf8b46f5082b449",
         "8f93951b2e9eaf538ff33776a8fc914b",
@@ -12378,7 +12378,7 @@
         "91b45f41a036d9f4e814094d563c1c99",
         "ec7e4c454a984410bbc75073538959f9"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PokemonLegendsZA_VietHoa_full_v4.zip",
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PokemonLegendsZA_VietHoa_full_v5.zip",
       "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/plza_cover.46af0f7e.jpg",
       "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/plza_bg.jpg"
@@ -20049,7 +20049,7 @@
       "id": "sonic-racing-crossworlds",
       "title_id": "01006E001823C000",
       "name": "Sonic Racing: CrossWorlds",
-      "mod_version": "v4",
+      "mod_version": "v5",
       "game_version": "2.00",
       "tagline": "Sonic và hội bạn đua xe xuyên qua các thế giới, đổi đường đua giữa chừng qua Vòng Du Hành.",
       "developer": "SEGA / Sonic Team",
@@ -20080,7 +20080,7 @@
         "Tên thương hiệu trên hình dán, tên bài hát",
         "Chữ vẽ trong ảnh"
       ],
-      "changelog": "v4: sửa xưng hô cho hợp game trẻ em: bỏ tao – mày, mỗi nhân vật giữ một cặp xưng hô (Eggman, Zavok: ta – ngươi; Sonic, Amy…: tớ – cậu). Dùng cho game 2.0.0.",
+      "changelog": "v5: sửa nốt hai câu còn sót tao – mày của Zazz và Storm. Từ v4: mỗi nhân vật giữ một cặp xưng hô cho hợp game trẻ em (Eggman, Zavok: ta – ngươi; Sonic, Amy…: tớ – cậu). Dùng cho game 2.0.0.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
       "stats": {
@@ -20089,14 +20089,14 @@
         "total": 11592,
         "chars": 255294
       },
-      "sha256": "b6e5f215a77cfa8e8c8b8dfe2265d954ccf1470ac71cc001e3a11e1a9baaca48",
-      "size": 712709,
-      "cd": "ca3500f238c53ba83dc69c9f8b621745c3df45441cd1d47a5a80b6ee38fe7203",
+      "sha256": "edb4d8818c93b8bb39d18911f50abbcb8fdc172f8d7a141b931d8573756a38ba",
+      "size": 712699,
+      "cd": "685fafbf7968ea3628154ab90b3c558edc8c3fb4ebc7675a08ee76bea53c0c37",
       "fh": [
         "26eadf18b71ffae4c66958140d38af9c",
-        "31a42c3723ddbd86b4d4b222d35b9fd5"
+        "ceee430c1c1580299a49e869145cb6ea"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SonicRacingCrossWorlds_VietHoa_full_v6.zip",
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SonicRacingCrossWorlds_VietHoa_full_v7.zip",
       "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_cover.2bfaacb7.jpg",
       "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_bg.jpg"
@@ -20158,9 +20158,9 @@
         "24f0e30da417743c52f033e2a2e76a3f"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Splatoon3_VietHoa_full_v3.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/splatoon-3_cover.e86fe035.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/splatoon-3_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/splatoon-3_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "sports-camp",
@@ -23560,7 +23560,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797751665,
+  "seq": 1797780808,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
