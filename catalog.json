@@ -7570,7 +7570,7 @@
       "id": "fli",
       "title_id": "0100755017EE0000",
       "name": "Fantasy Life i: The Girl Who Steals Time",
-      "mod_version": "v1",
+      "mod_version": "v2",
       "game_version": "2.2.0",
       "tagline": "Chọn nghề, dựng cuộc sống mới và đuổi theo cô gái trộm thời gian.",
       "developer": "Level-5",
@@ -7599,25 +7599,25 @@
       "kept": [
         "Tên riêng"
       ],
-      "changelog": "Tương thích bản cập nhật 2.2.0.",
+      "changelog": "v2: Sửa xưng hô cho thống nhất trong từng đoạn thoại, bỏ hẳn tao – mày, không gọi nhân vật chính là anh/chị. Tương thích bản 2.2.0.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
-      "sha256": "9bbd722a893b1fbc8fd771221eb2106003c4e88cef55c527bb7de05c8e88c090",
-      "size": 42381707,
-      "cd": "51aa15dc830b04c031b86a4bf82b35f017fa64d096db035e949003bd5e265489",
+      "sha256": "5558ab754065450e54841c56d9ced473b99559be43297395ad864f5731272b97",
+      "size": 47995365,
+      "cd": "d786460e3bc4018ab84b9dec249b57eebd288b088325b349ca88893388ad8786",
       "fh": [
         "db009b5ebc0a7748a383236116d91842",
         "2f95dbbfc1d293a42aea33b81e39a706",
         "f08e0e205a8a0e590131791c058d714c",
         "db009b5ebc0a7748a383236116d91842",
-        "429a52aa9601bcaab1eb9aeb8d3e1fd1",
-        "e4fa2b05ba0c5d0438be2a287c49575d",
-        "01fd57d810c33d4be8d3a2a0feff983b"
+        "97d639f5bd175275f9704214fb284b9f",
+        "b4b75d3ca8d4b1a11fceb6669d239947",
+        "317a9b2ce3a79b962ae9c4da4b08b697"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/FLi_VietHoa_lite.zip",
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/FLi_VietHoa_full_v2.zip",
+      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/fli_cover.a1dbf6a1.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/fli_bg.jpg",
-      "mirrors": []
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/fli_bg.jpg"
     },
     {
       "id": "fling-to-the-finish",
@@ -23560,7 +23560,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797730640,
+  "seq": 1797745422,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
