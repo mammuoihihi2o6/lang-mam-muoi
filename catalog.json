@@ -14,11 +14,11 @@
       "title_id": "010059B017F9E000",
       "name": "30XX",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.3.6",
       "tagline": "Hậu bản của 20XX, kiểu Mega Man X kết hợp roguelike",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Quốc9xPro",
       "tags": [
         "Việt hoá",
         "Hành động",
@@ -27,11 +27,16 @@
       "description": [
         "Hậu bản của 20XX, kiểu Mega Man X kết hợp roguelike: Nina bắn xa, Ace cận chiến, co-op 2 người và trình tạo màn."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.3.6"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Quốc9xPro đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Quốc9xPro.",
       "cover_focus": 0.5,
       "sha256": "4acdac3e8e5d12c5ab6a0801024a9be22ce2c53e55b307a63937e2c858366857",
       "size": 1578283,
@@ -100,20 +105,20 @@
         "ac4d8c7a96839667a73b32f77d11a4e4"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/30XX_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/30xx_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/30xx_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/30xx_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "a-maiden-astrologer-divines-the-future",
       "title_id": "01003BA0197A6000",
       "name": "A Maiden Astrologer Divines the Future",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Bản gốc (không cần update)",
       "tagline": "Kinetic visual novel không nhánh rẽ",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Visual Novel",
@@ -122,11 +127,16 @@
       "description": [
         "Kinetic visual novel không nhánh rẽ: cô nàng chiêm tinh Izumi xem bói ở góc quán cà phê và cuộc sống đảo lộn khi gặp Maki."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Bản gốc (không cần update)"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "b0a6b668e976b4ab48d1966a5d787a1f531864a77a17b6f085257773cb090f74",
       "size": 3708266,
@@ -167,9 +177,9 @@
         "032dc33c7b5caf8d006c9c07fba6767b"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/A_Maiden_Astrologer_Divines_the_Future_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/a-maiden-astrologer-divines-the-future_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/a-maiden-astrologer-divines-the-future_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/a-maiden-astrologer-divines-the-future_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "absolum",
@@ -238,11 +248,11 @@
       "title_id": "010005501E68C000",
       "name": "Ace Attorney Investigations Collection",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.0.2 + 1 DLC",
       "tagline": "Hai phần ngoại truyện Miles Edgeworth và Prosecutor's Gambit",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Phiêu lưu",
@@ -251,11 +261,16 @@
       "description": [
         "Hai phần ngoại truyện Miles Edgeworth và Prosecutor's Gambit: công tố viên trực tiếp điều tra hiện trường và suy luận lật tẩy chân tướng."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.0.2 + 1 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "316f08bd49acb6cf6787ef5615f499c4030d9a33e23b98470c24f19234522e04",
       "size": 10572929,
@@ -271,9 +286,9 @@
         "52acdba2dd80bcbab30c49d7cdcaf556"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Ace_Attorney_Investigations_Collection_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ace-attorney-investigations-collection_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ace-attorney-investigations-collection_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ace-attorney-investigations-collection_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "acrc",
@@ -346,11 +361,11 @@
       "title_id": "010095E01A12A000",
       "name": "Afterimage",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Base + 1 DLC",
       "tagline": "Metroidvania đồ hoạ vẽ tay",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Metroidvania",
@@ -359,11 +374,16 @@
       "description": [
         "Metroidvania đồ hoạ vẽ tay: cô gái mất trí nhớ Renee tìm ký ức và cứu người thầy giữa vùng đất rộng lớn Engardin."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Base + 1 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "c7f1fdef712e304700d3b8ee8269c0d47caa37c66b86756183f74735cb4950b5",
       "size": 338584,
@@ -372,9 +392,9 @@
         "c7f77529513e0416e86a17c94e4af4bd"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Afterimage_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/afterimage_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/afterimage_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/afterimage_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "airoheart",
@@ -1960,11 +1980,11 @@
       "title_id": "010020D01B890000",
       "name": "Apollo Justice: Ace Attorney Trilogy",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.1",
       "tagline": "Ba phần Ace Attorney",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Phiêu lưu",
@@ -1973,11 +1993,16 @@
       "description": [
         "Ba phần Ace Attorney: Apollo Justice, Dual Destinies và Spirit of Justice với 16 vụ án, điều tra hiện trường và tranh tụng tại toà."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.1"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "b06251e3efb5de5b03a56e19b869c6cfdfc6dfffe67b77dffa182b3d01f12ed9",
       "size": 14864500,
@@ -1986,9 +2011,9 @@
         "f32845e57bf486f48c3c7c9393fc7ea1"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Apollo_Justice_Ace_Attorney_Trilogy_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/apollo-justice-ace-attorney-trilogy_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/apollo-justice-ace-attorney-trilogy_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/apollo-justice-ace-attorney-trilogy_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "arisen-force",
@@ -3939,11 +3964,11 @@
       "title_id": "0100E0601DC2A000",
       "name": "Bō: Path of the Teal Lotus",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.1.2",
       "tagline": "Metroidvania 2.5D vẽ tay lấy cảm hứng thần thoại Nhật",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Metroidvania",
@@ -3952,11 +3977,16 @@
       "description": [
         "Metroidvania 2.5D vẽ tay lấy cảm hứng thần thoại Nhật: chú cáo hoa sen Bō dùng gậy và nhào lộn khám phá thế giới yokai."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.1.2"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "4d5dcc2c30c9f4d33abb91253b8192e01e41d40825b1bf069c43f7184c998303",
       "size": 109166919,
@@ -3965,9 +3995,9 @@
         "d60347edbb66750055b2bf2ff4d56da6"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Bo_Path_of_the_Teal_Lotus_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/bo-path-of-the-teal-lotus_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/bo-path-of-the-teal-lotus_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/bo-path-of-the-teal-lotus_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "boomerang-fu",
@@ -4355,11 +4385,11 @@
       "title_id": "01008BE00E968000",
       "name": "Cat Quest II",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.7.7",
       "tagline": "Action RPG thế giới mở dễ thương",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Nhập vai",
@@ -4368,11 +4398,16 @@
       "description": [
         "Action RPG thế giới mở dễ thương: mèo và chó cùng giành lại ngai vàng cho hai vương quốc, chơi đơn hoặc co-op 2 người."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.7.7"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "c72557556aa47df86bb41bc9bbfb26372fbbffbe9b92f254b2c0f9191ad914ef",
       "size": 3061698,
@@ -4381,9 +4416,9 @@
         "b9f7a2b1ff9533adc537fc7991cf8616"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Cat_Quest_2_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cat-quest-2_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cat-quest-2_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cat-quest-2_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "cat-quest-3",
@@ -4432,11 +4467,11 @@
       "title_id": "0100A2F006FBE000",
       "name": "Cat Quest",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.01",
       "tagline": "Action RPG thế giới mở dễ thương",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Nhập vai",
@@ -4445,11 +4480,16 @@
       "description": [
         "Action RPG thế giới mở dễ thương: chiến binh mèo mang dòng máu Dragonblood cứu em gái khỏi rồng ác Drakoth."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.01"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "0d4576830f89085c6fac9068451c4609820a89b68ab9fd2c582db9aad8268fe9",
       "size": 2242635,
@@ -4459,9 +4499,9 @@
         "0fb25a892a22134ecbe407ab3bc0c24f"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Cat_Quest_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cat-quest_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cat-quest_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cat-quest_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "cbc",
@@ -4586,11 +4626,11 @@
       "title_id": "0100D8800B87C000",
       "name": "Cities: Skylines",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.3.37670",
       "tagline": "Mô phỏng quy hoạch đô thị",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Mô phỏng",
@@ -4599,11 +4639,16 @@
       "description": [
         "Mô phỏng quy hoạch đô thị: thiết kế giao thông, điện nước, dịch vụ công cộng để biến đất trống thành thành phố hiện đại."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.3.37670"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "5b097fe220c0f4ed1810ed3617f236c1006d56c53773d1885e626a9c980e10fa",
       "size": 77377804,
@@ -4614,9 +4659,9 @@
         "f202ea766641b7feb97ba1d5f5f319ae"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Cities_Skylines_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cities-skylines_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cities-skylines_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cities-skylines_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "civ7",
@@ -4871,11 +4916,11 @@
       "title_id": "010016400B1FE000",
       "name": "Corpse Party: Blood Drive",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Bản gốc (không cần update)",
       "tagline": "Kinh dị sinh tồn nối tiếp Book of Shadows",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Kinh dị",
@@ -4884,11 +4929,16 @@
       "description": [
         "Kinh dị sinh tồn nối tiếp Book of Shadows: Ayumi quay lại ngôi trường Heavenly Host bị nguyền rủa. Có cảnh đáng sợ."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Bản gốc (không cần update)"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "bae9e2a1a1177d16159d3bca3fabcf0f4ebb9260128c2785fa32783abe7b6cc8",
       "size": 17091608,
@@ -4899,20 +4949,20 @@
         "537b192ea992ac5c085aa97e336d02d0"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Corpse_Party_Blood_Drive_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/corpse-party-blood-drive_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/corpse-party-blood-drive_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/corpse-party-blood-drive_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "cozy-grove",
       "title_id": "01003370136EA000",
       "name": "Cozy Grove",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 5.2.4 + 2 DLC",
       "tagline": "Mô phỏng cuộc sống ấm áp",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "KawaiiT1",
       "tags": [
         "Việt hoá",
         "Mô phỏng",
@@ -4921,11 +4971,16 @@
       "description": [
         "Mô phỏng cuộc sống ấm áp: làm Hướng đạo sinh Linh hồn cắm trại trên hòn đảo ma ám và giúp các hồn ma tìm lại sự bình yên."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 5.2.4 + 2 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do KawaiiT1 đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi KawaiiT1.",
       "cover_focus": 0.5,
       "sha256": "4c08889bff2fcbed79c86a971edf8c0645dd97d3e94248a244c2444bef9f865d",
       "size": 42536987,
@@ -4934,9 +4989,9 @@
         "ed8797ec46b2fe0aeb29229a0acec520"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Cozy_Grove_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cozy-grove_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cozy-grove_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/cozy-grove_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "creepy-tale-snow-child",
@@ -6300,11 +6355,11 @@
       "title_id": "0100600020CA4000",
       "name": "Echoes of the Plum Grove",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.7.09",
       "tagline": "Nông trại kết hợp sinh tồn",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "KawaiiT1",
       "tags": [
         "Việt hoá",
         "Mô phỏng",
@@ -6313,11 +6368,16 @@
       "description": [
         "Nông trại kết hợp sinh tồn: người sống sót duy nhất sau vụ đắm tàu trôi dạt vào thị trấn Honeywood, lập nông trại và đóng thuế hằng tuần."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.7.09"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do KawaiiT1 đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi KawaiiT1.",
       "cover_focus": 0.5,
       "sha256": "88d76a3450c5f11b843b145fe4e35539d9eb559f16f4304716a1ecbe6c54be90",
       "size": 35835149,
@@ -6328,20 +6388,20 @@
         "be9b087a5cc7492323ce75b6b2eb8749"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Echoes_of_the_Plum_Grove_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/echoes-of-the-plum-grove_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/echoes-of-the-plum-grove_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/echoes-of-the-plum-grove_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "elderand",
       "title_id": "0100239015C0E000",
       "name": "Elderand",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.3.4.1",
       "tagline": "Metroidvania dark fantasy lấy cảm hứng Castlevania",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Quốc9xPro",
       "tags": [
         "Việt hoá",
         "Metroidvania",
@@ -6350,11 +6410,16 @@
       "description": [
         "Metroidvania dark fantasy lấy cảm hứng Castlevania: chiến đấu nặng tay, nhiều loại vũ khí, hơn 60 quái vật và khoảng 12 trùm."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.3.4.1"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Quốc9xPro đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Quốc9xPro.",
       "cover_focus": 0.5,
       "sha256": "887dfc3caab6acb7bd117842f1375eb3c89899efadd3b3ec43f9bbc88352564f",
       "size": 90620115,
@@ -6366,20 +6431,20 @@
         "fd0d3d00e34a89539d0a86687e28b28a"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Elderand_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/elderand_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/elderand_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/elderand_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "ember-knights",
       "title_id": "010017A01AAB8000",
       "name": "Ember Knights",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "1.14 + DLC Wrath of the Architect",
       "tagline": "Hack-and-slash roguelite nhịp độ nhanh, co-op nội bộ tối đa 4 người",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "meobeopoker",
       "tags": [
         "Việt hoá",
         "Hành động",
@@ -6388,11 +6453,16 @@
       "description": [
         "Hack-and-slash roguelite nhịp độ nhanh, co-op nội bộ tối đa 4 người: Hiệp sĩ Lửa chống lại phù thủy Praxis."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "1.14 + DLC Wrath of the Architect"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do meobeopoker đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi meobeopoker.",
       "cover_focus": 0.5,
       "sha256": "80b12fc91affdc644d18d82c07b3a96aba2aaa47d8d9d4ff3dbb2c96a34a85de",
       "size": 31141324,
@@ -6401,9 +6471,9 @@
         "77caf14a5d310acc0b0e14cb3e29b099"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Ember_Knights_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ember-knights_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ember-knights_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ember-knights_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "everybody-1-2-switch-long-tieng",
@@ -8003,11 +8073,11 @@
       "title_id": "0100AA001415E000",
       "name": "FINAL FANTASY VI Pixel Remaster",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.2.1 (v458752)",
       "tagline": "Bản làm lại pixel HD của JRPG kinh điển 1994",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Nhập vai",
@@ -8016,11 +8086,16 @@
       "description": [
         "Bản làm lại pixel HD của JRPG kinh điển 1994: nhóm kháng chiến chống Đế chế Gestahl dùng sức mạnh Esper, nhạc của Nobuo Uematsu."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.2.1 (v458752)"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "69f2a01844132179f975b1430eeb2aaad5bc975815d3025d3ca85233b3ca992b",
       "size": 4252091,
@@ -8035,9 +8110,9 @@
         "606595d12e07a792424bfca3386dc6bb"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Final_Fantasy_VI_Pixel_Remaster_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/final-fantasy-vi-pixel-remaster_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/final-fantasy-vi-pixel-remaster_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/final-fantasy-vi-pixel-remaster_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "final-fantasy-vii",
@@ -8637,11 +8712,11 @@
       "title_id": "01008D9019128000",
       "name": "Gravity Circuit",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.2.1",
       "tagline": "Hành động nền tảng 2D hoài cổ kiểu Mega Man",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Platform",
@@ -8650,11 +8725,16 @@
       "description": [
         "Hành động nền tảng 2D hoài cổ kiểu Mega Man: đặc vụ Kai dùng sức mạnh Gravity Circuit ngăn Đội quân Virus."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.2.1"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "e4d2d48fc626844283a975ffea037eea4e4d07a1fa8b1f50f9603209c5e4ea36",
       "size": 192134,
@@ -8706,9 +8786,9 @@
         "6217e32fb239419f00a3b2b4d53ce71f"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Gravity_Circuit_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/gravity-circuit_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/gravity-circuit_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/gravity-circuit_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "grime-ii",
@@ -9300,11 +9380,11 @@
       "title_id": "0100FAA00B168000",
       "name": "Hello Neighbor",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0",
       "tagline": "Lẻn vào nhà ông hàng xóm Peterson để khám phá bí mật dưới tầng hầm, trong khi AI",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Kinh dị",
@@ -9313,11 +9393,16 @@
       "description": [
         "Lẻn vào nhà ông hàng xóm Peterson để khám phá bí mật dưới tầng hầm, trong khi AI của ông ta học theo thói quen của bạn."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "dfda46bebdbcc687bee901fba69d70a10a0cbb300ab01faa06e530d54ee8a82b",
       "size": 256913,
@@ -9326,20 +9411,20 @@
         "35544f0d19f0511329b3a82e9e343daa"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Hello_Neighbor_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hello-neighbor_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hello-neighbor_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hello-neighbor_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "hitman-absolution",
       "title_id": "010037C022390000",
       "name": "Hitman: Absolution",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.4 (107768)",
       "tagline": "Đặc vụ 47 bị chính tổ chức phản bội",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Hành động",
@@ -9348,11 +9433,16 @@
       "description": [
         "Đặc vụ 47 bị chính tổ chức phản bội: ám sát lén lút, cải trang, cơ chế Instinct và chiến dịch 20 màn đậm chất điện ảnh."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.4 (107768)"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "bc1d85eef87adad8cc6539bdfd52a5b8568ad005de912254b82fd5d248f6e273",
       "size": 28426218,
@@ -9506,20 +9596,20 @@
         "838ee5620d45264f322ecc3d52cfa52c"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Hitman_Absolution_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hitman-absolution_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hitman-absolution_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hitman-absolution_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "hitman-blood-money-reprisal",
       "title_id": "010083A018262000",
       "name": "Hitman: Blood Money — Reprisal",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.2 (71586)",
       "tagline": "Bản làm lại tựa game kinh điển 2006",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Hành động",
@@ -9528,11 +9618,16 @@
       "description": [
         "Bản làm lại tựa game kinh điển 2006: Agent 47 thực hiện hàng loạt hợp đồng ám sát khắp nước Mỹ, thêm chế độ Instinct và minimap."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.2 (71586)"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "dde67560ab09cb5c5391ebc7b9e964eb0e7349dbc6183d8afbdcad9be7cb4e88",
       "size": 304208707,
@@ -9595,20 +9690,20 @@
         "8801d6e1b0f3654061a9dc8099b1dceb"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Hitman_Blood_Money_Reprisal_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hitman-blood-money-reprisal_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hitman-blood-money-reprisal_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hitman-blood-money-reprisal_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "hollow-knight-silksong",
       "title_id": "010013C00E930000",
       "name": "Hollow Knight: Silksong",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "1.1.33182 (v786432)",
       "tagline": "Metroidvania được mong chờ nhất",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Mon Mon",
       "tags": [
         "Việt hoá",
         "Metroidvania",
@@ -9617,11 +9712,16 @@
       "description": [
         "Metroidvania được mong chờ nhất: nhập vai Hornet khám phá vương quốc Pharloom đầy hiểm nguy."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "1.1.33182 (v786432)"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Mon Mon đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Mon Mon.",
       "cover_focus": 0.5,
       "sha256": "d9507ece5bb8d3eb4cb2270d6448e8fbb9276c2144cc0a091a8e28da23f027c4",
       "size": 6948285,
@@ -9631,20 +9731,20 @@
         "0560fca63a089f9b831a88c7d1b0b6ea"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Hollow_Knight_Silksong_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hollow-knight-silksong_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hollow-knight-silksong_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hollow-knight-silksong_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "hotline-miami-collection",
       "title_id": "0100D0E00E51E001",
       "name": "Hotline Miami Collection",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 2.03",
       "tagline": "Gói hai siêu phẩm hành động góc nhìn từ trên xuống",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Hành động",
@@ -9653,11 +9753,16 @@
       "description": [
         "Gói hai siêu phẩm hành động góc nhìn từ trên xuống: Hotline Miami và Wrong Number, nhịp độ cực nhanh, nhạc synthwave."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 2.03"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "610b69bb8f3552648b1a1513e5833c005d11e94a012cf438815159892f3e2d19",
       "size": 249709301,
@@ -9669,20 +9774,20 @@
         "38743759283f94e66cd7b2be9c5251d8"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Hotline_Miami_Collection_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hotline-miami-collection_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hotline-miami-collection_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hotline-miami-collection_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "human-fall-flat",
       "title_id": "01000CA004DCA000",
       "name": "Human: Fall Flat",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.6.4 + DLC",
       "tagline": "Giải đố vật lý hài hước",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Quốc9xPro",
       "tags": [
         "Việt hoá",
         "Giải đố",
@@ -9691,11 +9796,16 @@
       "description": [
         "Giải đố vật lý hài hước: điều khiển anh chàng người dẻo leo trèo, kéo đẩy qua những giấc mơ lơ lửng. Chơi cùng bạn bè rất vui."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.6.4 + DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Quốc9xPro đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Quốc9xPro.",
       "cover_focus": 0.5,
       "sha256": "a3eb81df8524c9722f1033b7aef22a40ed47a981a746c117ac536edcbfb01959",
       "size": 32254430,
@@ -9706,20 +9816,20 @@
         "3abda84fee0f35e6f9fe0dd554d7dfd4"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Human_Fall_Flat_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/human-fall-flat_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/human-fall-flat_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/human-fall-flat_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "hunt-the-night",
       "title_id": "01009440164AE000",
       "name": "Hunt the Night",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.4.3.4",
       "tagline": "Action-RPG pixel-art 16-bit dark fantasy",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Nhập vai",
@@ -9728,11 +9838,16 @@
       "description": [
         "Action-RPG pixel-art 16-bit dark fantasy: Vesper thu thập các mảnh ấn ký để giành lại màn đêm cho nhân loại."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.4.3.4"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "18cb282726193edf7bbe66f934cd9623c4a4f36c3ad11c33fd076f6463d1e4dc",
       "size": 18537143,
@@ -9743,9 +9858,9 @@
         "38dcd083ba43b4409e06addbd427d97a"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Hunt_the_Night_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hunt-the-night_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hunt-the-night_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/hunt-the-night_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "hwaoc",
@@ -10192,11 +10307,11 @@
       "title_id": "010037D02742E000",
       "name": "Idle Immortal",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.4 + 2 DLC",
       "tagline": "Idle RPG chủ đề tu tiên",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Nhập vai",
@@ -10205,11 +10320,16 @@
       "description": [
         "Idle RPG chủ đề tu tiên: làm Tông chủ phát triển môn phái, chiêu mộ đệ tử, luyện đan và tu luyện tới phi thăng."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.4 + 2 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "9d6c23e4cecbe0062a259a236c0db20ea02a461b3df9f9090e9b542420d52afe",
       "size": 83196517,
@@ -10221,20 +10341,20 @@
         "42a03dceaa153115f7bd44d51bb4610a"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Idle_Immortal_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/idle-immortal_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/idle-immortal_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/idle-immortal_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "inkonbini",
       "title_id": "0100DFD026430000",
       "name": "inKONBINI: One Store. Many Stories",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.208.0 + 2 DLC",
       "tagline": "Làm thêm mùa hè ở cửa hàng tiện lợi tại thị trấn Nhật đầu thập niên 1990: sắp xế",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Mô phỏng",
@@ -10243,11 +10363,16 @@
       "description": [
         "Làm thêm mùa hè ở cửa hàng tiện lợi tại thị trấn Nhật đầu thập niên 1990: sắp xếp kệ hàng, thanh toán và lắng nghe câu chuyện của từng vị khách."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.208.0 + 2 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "2f49f65c3ab88c0634a19926248737b9fcd0c846a9d0c98213fa05b984372247",
       "size": 309845479,
@@ -10266,9 +10391,9 @@
         "647461f41765a30f4e903304e6b07f48"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/inKONBINI_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inkonbini_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inkonbini_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inkonbini_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "inmost",
@@ -10970,11 +11095,11 @@
       "title_id": "0100D2C024D06000",
       "name": "Love is All Around 2",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.16.0.223",
       "tagline": "Bối cảnh cổ trang Trung Hoa",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Phiêu lưu",
@@ -10983,11 +11108,16 @@
       "description": [
         "Bối cảnh cổ trang Trung Hoa: bạn vào vai Trình Diệp, người sống sót duy nhất sau thảm án diệt môn, ẩn danh trong Tạ phủ để truy tìm chân tướng."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.16.0.223"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "aa14a877b873c4dd05a8b32cb654c75304d0490564d1c0f8c2ecfb7e39c72b89",
       "size": 1761568,
@@ -11891,9 +12021,9 @@
         "91fd72fff93b291b6bbdd7cc4329321a"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Love_is_All_Around_2_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/love-is-all-around-2_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/love-is-all-around-2_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/love-is-all-around-2_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "luigis-mansion-2-hd",
@@ -12128,11 +12258,11 @@
       "title_id": "01006FE013472000",
       "name": "Mario Party Superstars",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.1.1",
       "tagline": "Tiệc tùng cờ tỷ phú với 5 bàn chơi cổ điển từ Nintendo 64 và 100 minigame nổi ti",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Quốc9xPro",
       "tags": [
         "Việt hoá",
         "Party",
@@ -12141,11 +12271,16 @@
       "description": [
         "Tiệc tùng cờ tỷ phú với 5 bàn chơi cổ điển từ Nintendo 64 và 100 minigame nổi tiếng nhất của cả series."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.1.1"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Quốc9xPro đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Quốc9xPro.",
       "cover_focus": 0.5,
       "sha256": "eded315fee65e5304b9bc2f4bd620ecc1d9f6291854cd4ad971ad18c46702c0b",
       "size": 7233699,
@@ -12156,9 +12291,9 @@
         "1b890e1faa7384937ee8d1a02665fb5c"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Mario_Party_Superstars_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-party-superstars_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-party-superstars_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/mario-party-superstars_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "mario-rabbids-kingdom-battle",
@@ -13210,11 +13345,11 @@
       "title_id": "0100787017A88000",
       "name": "Moonscars",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.6.009",
       "tagline": "Metroidvania dark fantasy",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Metroidvania",
@@ -13223,11 +13358,16 @@
       "description": [
         "Metroidvania dark fantasy: chiến binh đất sét Grey Irma chiến đấu, đỡ đòn và dùng phép Witchery để tìm Sculptor."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.6.009"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "733307074262e3fe9804459592424dadfcc825df48156fae36f6b2242941dbb2",
       "size": 14646049,
@@ -13236,9 +13376,9 @@
         "ef2ca335b0c4aa641e454269cf7181c1"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Moonscars_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/moonscars_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/moonscars_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/moonscars_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "moving-out-2",
@@ -13420,11 +13560,11 @@
       "title_id": "0100D2D0190A4000",
       "name": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Base + Update 1.6.0",
       "tagline": "Đối kháng 3D tốc độ cao của Bandai Namco với hơn 130 nhẫn giả từ hai thế hệ Naru",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "TuDepTrai",
       "tags": [
         "Việt hoá",
         "Đối kháng",
@@ -13433,11 +13573,16 @@
       "description": [
         "Đối kháng 3D tốc độ cao của Bandai Namco với hơn 130 nhẫn giả từ hai thế hệ Naruto và Boruto."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Base + Update 1.6.0"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do TuDepTrai đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi TuDepTrai.",
       "cover_focus": 0.5,
       "sha256": "5ace661d54119f4abd4c3b2e494e2654cf1ff06e1480773dce3b69f600c88b28",
       "size": 23507896,
@@ -13447,9 +13592,9 @@
         "243c9ad291461f965240773bc4dc3111"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Naruto_x_Boruto_UNS_Connections_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/naruto-x-boruto-ultimate-ninja-storm-connections_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/naruto-x-boruto-ultimate-ninja-storm-connections_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/naruto-x-boruto-ultimate-ninja-storm-connections_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "neon-blood",
@@ -13582,11 +13727,11 @@
       "title_id": "0100E5600D446000",
       "name": "Ni no Kuni: Wrath of the White Witch",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.2",
       "tagline": "JRPG của Level-5 và Studio Ghibli",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Nhập vai",
@@ -13595,11 +13740,16 @@
       "description": [
         "JRPG của Level-5 và Studio Ghibli: cậu bé Oliver lạc sang thế giới phép thuật song song để cứu mẹ, nhạc của Joe Hisaishi."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.2"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "11877f8f56e2cb678badbcc88a8316848ba7703b3b9bfca67c95c1240694e676",
       "size": 42637419,
@@ -13608,9 +13758,9 @@
         "96037672bfc9cf0df6a1156dec047373"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Ni_no_Kuni_Wrath_of_the_White_Witch_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ni-no-kuni-wrath-of-the-white-witch_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ni-no-kuni-wrath-of-the-white-witch_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ni-no-kuni-wrath-of-the-white-witch_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "ninja-gaiden-3",
@@ -13700,11 +13850,11 @@
       "title_id": "01002BF01F97C000",
       "name": "No Case Should Remain Unsolved",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.2",
       "tagline": "Trinh thám phiêu lưu",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Trinh thám",
@@ -13713,11 +13863,16 @@
       "description": [
         "Trinh thám phiêu lưu: lật lại vụ mất tích của bé Seowon, đối chiếu lời khai và ghép các mảnh ký ức để vạch trần sự thật."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.2"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "0eb8189c98a21d2194093612fdaa7e1cbfcc26325b662dcc08556ddf47c2d517",
       "size": 5292311,
@@ -13726,9 +13881,9 @@
         "73cf241702c1a50fbae0a0d735ff8a3b"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/No_Case_Should_Remain_Unsolved_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/no-case-should-remain-unsolved_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/no-case-should-remain-unsolved_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/no-case-should-remain-unsolved_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "no-mans-sky",
@@ -13882,11 +14037,11 @@
       "title_id": "0100774009CF6000",
       "name": "One Piece: Pirate Warriors 3",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Bản gốc (không cần update)",
       "tagline": "Hành động chặt chém kiểu Dynasty Warriors với dàn nhân vật One Piece, từ làng Fo",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Hành động",
@@ -13895,11 +14050,16 @@
       "description": [
         "Hành động chặt chém kiểu Dynasty Warriors với dàn nhân vật One Piece, từ làng Foosha đến đảo Dressrosa."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Bản gốc (không cần update)"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "dff8c3382ff222b370b43b7684d727c38f678accbfbbc6db40c9e79b8fc7ce1c",
       "size": 1636576,
@@ -13912,9 +14072,9 @@
         "240f4aff153fd9a57f1ae4cc02780bc6"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/One_Piece_Pirate_Warriors_3_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/one-piece-pirate-warriors-3_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/one-piece-pirate-warriors-3_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/one-piece-pirate-warriors-3_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "onepiece",
@@ -14396,11 +14556,11 @@
       "title_id": "0100D1E01FB56000",
       "name": "Pipistrello and the Cursed Yoyo",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 2.2",
       "tagline": "Phiêu lưu platform 2D nhìn từ trên xuống",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "NAK1109",
       "tags": [
         "Việt hoá",
         "Phiêu lưu",
@@ -14409,11 +14569,16 @@
       "description": [
         "Phiêu lưu platform 2D nhìn từ trên xuống: cậu bé dơi Pippit dùng chiếc yoyo bị nguyền để chiến đấu, giải đố và giành lại ảnh hưởng cho gia tộc."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 2.2"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do NAK1109 đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi NAK1109.",
       "cover_focus": 0.5,
       "sha256": "54561bdd1756ae3b87ecb98f7c4fff46a844956ab38337d788657d7ec7356bd3",
       "size": 3364777,
@@ -14423,9 +14588,9 @@
         "f58047aa83f0fce1c63ebcd5a50b1f50"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Pipistrello_and_the_Cursed_Yoyo_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pipistrello-and-the-cursed-yoyo_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pipistrello-and-the-cursed-yoyo_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pipistrello-and-the-cursed-yoyo_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "pizza-possum",
@@ -21887,11 +22052,11 @@
       "title_id": "01009FA010848000",
       "name": "Rogue Heroes: Ruins of Tasos",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.8",
       "tagline": "Hành động phiêu lưu roguelite đậm chất Zelda, chơi đơn hoặc co-op 4 người để cứu",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "NAK1109",
       "tags": [
         "Việt hoá",
         "Phiêu lưu",
@@ -21900,11 +22065,16 @@
       "description": [
         "Hành động phiêu lưu roguelite đậm chất Zelda, chơi đơn hoặc co-op 4 người để cứu vùng đất Tasos khỏi các Titan hắc ám."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.8"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do NAK1109 đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi NAK1109.",
       "cover_focus": 0.5,
       "sha256": "8e565217cb9129f45f2d32e7768315226b8fd406de427cbbe9f3d49c7a3484ec",
       "size": 2441102,
@@ -21951,9 +22121,9 @@
         "2496fe189a261f875a8285f4b8488262"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Rogue_Heroes_Ruins_of_Tasos_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/rogue-heroes-ruins-of-tasos_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/rogue-heroes-ruins-of-tasos_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/rogue-heroes-ruins-of-tasos_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "roi",
@@ -22010,11 +22180,11 @@
       "title_id": "010091801BF70000",
       "name": "Roots of Pacha",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.3.1.1 (v1245184)",
       "tagline": "Nông trại thời đồ đá",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "KawaiiT1",
       "tags": [
         "Việt hoá",
         "Mô phỏng",
@@ -22023,11 +22193,16 @@
       "description": [
         "Nông trại thời đồ đá: thuần hoá cây trồng, nuôi thú, đóng góp cho bộ lạc, kết bạn và kết hôn với dân làng."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.3.1.1 (v1245184)"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do KawaiiT1 đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi KawaiiT1.",
       "cover_focus": 0.5,
       "sha256": "75ceedf6118b60701625da0a43f8d36ad42c4d51ce71129240df7260fb8f4901",
       "size": 886398,
@@ -22036,9 +22211,9 @@
         "9373a98ff888eb1f2c2a337711326211"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Roots_of_Pacha_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/roots-of-pacha_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/roots-of-pacha_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/roots-of-pacha_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "rose-and-camellia-collection",
@@ -22282,11 +22457,11 @@
       "title_id": "0100D1800D902000",
       "name": "SENRAN KAGURA Peach Ball",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.2 + 11 DLC",
       "tagline": "Game pinball vui nhộn",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Pinball",
@@ -22295,11 +22470,16 @@
       "description": [
         "Game pinball vui nhộn: các nữ ninja hoá thú đáng yêu, điều khiển bóng ghi điểm để giúp họ trở lại hình dạng người. Phù hợp người chơi trưởng thành."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.2 + 11 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "f177412a1d5bf948c3046b82928f5f0e9ac74326ecfdeed71ebeaf864bf67abd",
       "size": 2550329,
@@ -22323,20 +22503,20 @@
         "2854a1adc2cc8ae1135d2652ee317793"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SENRAN_KAGURA_Peach_Ball_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/senran-kagura-peach-ball_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/senran-kagura-peach-ball_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/senran-kagura-peach-ball_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "senran-kagura-reflexions",
       "title_id": "0100E0C00ADAC000",
       "name": "SENRAN KAGURA Reflexions",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.2 + 21 DLC",
       "tagline": "Game phiêu lưu tình cảm dùng rung HD Rumble của Joy-Con. Nội dung dành cho người",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Phiêu lưu",
@@ -22345,11 +22525,16 @@
       "description": [
         "Game phiêu lưu tình cảm dùng rung HD Rumble của Joy-Con. Nội dung dành cho người chơi trưởng thành."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.2 + 21 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "4ac65ad77bed280b480815535fe86163732bd41f200f4cc4d18ec3d7633eb505",
       "size": 60547590,
@@ -22386,20 +22571,20 @@
         "4cf16bde23229477c4162ffa341a1208"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SENRAN_KAGURA_Reflexions_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/senran-kagura-reflexions_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/senran-kagura-reflexions_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/senran-kagura-reflexions_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "senren-banka",
       "title_id": "01005F80166FA000",
       "name": "Senren＊Banka",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.06",
       "tagline": "Visual novel lãng mạn – huyền bí",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Visual Novel",
@@ -22408,11 +22593,16 @@
       "description": [
         "Visual novel lãng mạn – huyền bí: bạn vào vai Masara đến ngôi làng Hanafuridani điều tra sự biến mất của cha và gắn bó với các cô gái nơi đây."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.06"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "6ec1fa4fe07067a63ae77164b03822b07c0f6ce1fe823505b8d73927ce985be6",
       "size": 211141873,
@@ -22422,9 +22612,9 @@
         "411f649227faa79ec77d39e44ab3de66"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Senren_Banka_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/senren-banka_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/senren-banka_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/senren-banka_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "sesame-street-friends-and-fun",
@@ -22473,11 +22663,11 @@
       "title_id": "0100CA800F9B2000",
       "name": "Sherlock Holmes The Awakened",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.1 + 2 DLC",
       "tagline": "Phiêu lưu trinh thám pha kinh dị Lovecraft",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Trinh thám",
@@ -22486,11 +22676,16 @@
       "description": [
         "Phiêu lưu trinh thám pha kinh dị Lovecraft: Sherlock và Watson điều tra chuỗi vụ mất tích liên quan đến giáo phái tà đạo."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.1 + 2 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "8f556ea10d02b55febcab9ad23c0fef1dfda617c250271a94c997a14a00c4416",
       "size": 1170120,
@@ -22499,9 +22694,9 @@
         "0ef3d01f557cb795b497862bf9dabe23"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Sherlock_Holmes_The_Awakened_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/sherlock-holmes-the-awakened_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/sherlock-holmes-the-awakened_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/sherlock-holmes-the-awakened_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "ship-of-fools",
@@ -23069,11 +23264,11 @@
       "title_id": "0100F57028F40000",
       "name": "StarVaders",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.3 + 2 DLC",
       "tagline": "Roguelike deckbuilder lái mech",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Totoro",
       "tags": [
         "Việt hoá",
         "Thẻ bài",
@@ -23082,11 +23277,16 @@
       "description": [
         "Roguelike deckbuilder lái mech: dùng lá bài di chuyển, bắn và tua ngược thời gian để chặn lũ quái vật ngoài hành tinh."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.3 + 2 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Totoro đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Totoro.",
       "cover_focus": 0.5,
       "sha256": "e116e534f7a68f93cae0a84c6fea167e620e0c7e7cb002389445fb5912e0aaa9",
       "size": 68615429,
@@ -23098,20 +23298,20 @@
         "94562d75e0f7d8b38b91c1fceb78b9be"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/StarVaders_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/starvaders_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/starvaders_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/starvaders_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "steamworld-dig-2",
       "title_id": "0100CA9002322000",
       "name": "SteamWorld Dig 2",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 4.1.1",
       "tagline": "Điều khiển người máy hơi nước Dorothy đào sâu dưới thị trấn El Machino, tìm Rust",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Mon Mon",
       "tags": [
         "Việt hoá",
         "Phiêu lưu",
@@ -23120,11 +23320,16 @@
       "description": [
         "Điều khiển người máy hơi nước Dorothy đào sâu dưới thị trấn El Machino, tìm Rusty và điều tra những trận động đất bí ẩn."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 4.1.1"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Mon Mon đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Mon Mon.",
       "cover_focus": 0.5,
       "sha256": "d4780fa3c8c33ea0330780f0197940f67061fc4465b07c22f990e65fe178b920",
       "size": 10458711,
@@ -23167,9 +23372,9 @@
         "0ab9b1f5e9391189de1df2c3b0b7265c"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SteamWorld_Dig_2_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/steamworld-dig-2_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/steamworld-dig-2_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/steamworld-dig-2_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "storyteller",
@@ -24306,11 +24511,11 @@
       "title_id": "0100FCF0280DA000",
       "name": "Tearscape",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.2",
       "tagline": "Nhập vai hành động 2D nhìn từ trên xuống phong cách Gothic, chiến đấu nhanh kiểu",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "NAK1109",
       "tags": [
         "Việt hoá",
         "Nhập vai",
@@ -24319,11 +24524,16 @@
       "description": [
         "Nhập vai hành động 2D nhìn từ trên xuống phong cách Gothic, chiến đấu nhanh kiểu Soulslike và khám phá phi tuyến tính như Zelda."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.2"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do NAK1109 đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi NAK1109.",
       "cover_focus": 0.5,
       "sha256": "dd5760af0846548eda04b32b999d7c4f5b4cbc82a60e170fd2690a42d9b3482c",
       "size": 78651836,
@@ -24332,20 +24542,20 @@
         "3c5d5232a8bb173d68dd4a7d41bd5e7e"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Tearscape_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/tearscape_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/tearscape_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/tearscape_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "the-escapists-2",
       "title_id": "0100CA100489C000",
       "name": "The Escapists 2",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.3.0 + 4 DLC",
       "tagline": "Mô phỏng vượt ngục hài hước",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Chiến thuật",
@@ -24354,11 +24564,16 @@
       "description": [
         "Mô phỏng vượt ngục hài hước: tuân thủ lịch sinh hoạt trong trại, chế đồ lặt vặt thành dụng cụ tẩu thoát, hỗ trợ co-op tối đa 4 người."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.3.0 + 4 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "b77935c73b17cdf90526a67b095baf93bee7feb0497f9cad8e25e8f6c96d6e70",
       "size": 2894002,
@@ -24373,9 +24588,9 @@
         "5886e875d0aa84e6c961b8158544bec7"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/The_Escapists_2_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-escapists-2_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-escapists-2_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-escapists-2_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "the-rewinder",
@@ -24426,11 +24641,11 @@
       "title_id": "0100F3200E7CA000",
       "name": "The Settlers: New Allies",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.7",
       "tagline": "Xây dựng khu định cư và giao tranh thời gian thực với 3 phe Elari, Maru, Jorn, c",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Chiến thuật",
@@ -24439,11 +24654,16 @@
       "description": [
         "Xây dựng khu định cư và giao tranh thời gian thực với 3 phe Elari, Maru, Jorn, có chiến dịch, Hardcore và skirmish tối đa 8 người."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.7"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "7ba8219938e64119060d702539268d97adbd1951fc29aa43f5a09177baab4876",
       "size": 2718328,
@@ -24453,9 +24673,9 @@
         "467a09b58775f3a01c1e1fd28c786a8d"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/The_Settlers_New_Allies_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-settlers-new-allies_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-settlers-new-allies_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-settlers-new-allies_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "the-smurfs-village-party",
@@ -24934,11 +25154,11 @@
       "title_id": "0100D7C021496000",
       "name": "Twilight Monk",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.5.1",
       "tagline": "Nhập vai hành động 2.5D pha Metroidvania và JRPG",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Nhập vai",
@@ -24947,11 +25167,16 @@
       "description": [
         "Nhập vai hành động 2.5D pha Metroidvania và JRPG: Raziel Tenza tìm ba chiếc nhẫn Triskelion ngăn kẻ phản bội đánh thức World Eater."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.5.1"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "918d3dc68bce6633817eb2fdede9666c34285ee3285affd6be5764fd98251e73",
       "size": 2830495,
@@ -24960,20 +25185,20 @@
         "f2c399fffae2781d445106489e69eb8c"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Twilight_Monk_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/twilight-monk_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/twilight-monk_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/twilight-monk_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "two-point-campus",
       "title_id": "0100D4A012FF2000",
       "name": "Two Point Campus",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 10.2.144623 + 5 DLC",
       "tagline": "Xây và vận hành khuôn viên đại học trong mơ",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Mô phỏng",
@@ -24982,11 +25207,16 @@
       "description": [
         "Xây và vận hành khuôn viên đại học trong mơ: mở lớp học kỳ quặc, ký túc xá, câu lạc bộ và giữ cho sinh viên vui vẻ."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 10.2.144623 + 5 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "319b1e4048eb67769f9e05faedcb57872f22f59f54a53fbaf16c977e2fb8f980",
       "size": 41372811,
@@ -24997,20 +25227,20 @@
         "55c52cd89b8fa96709515d943f8c1fe7"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Two_Point_Campus_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/two-point-campus_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/two-point-campus_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/two-point-campus_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "two-point-hospital",
       "title_id": "010031200E044000",
       "name": "Two Point Hospital",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.0.14 + 5 DLC",
       "tagline": "Mô phỏng quản lý bệnh viện hài hước",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Mô phỏng",
@@ -25019,11 +25249,16 @@
       "description": [
         "Mô phỏng quản lý bệnh viện hài hước: xây phòng khám, tuyển nhân viên và chữa những căn bệnh dở khóc dở cười khắp hạt Two Point."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.0.14 + 5 DLC"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "873321983804b0a268df9233e4ab5d1a10b16cb015e369bbb1d49381e1ef0578",
       "size": 109127478,
@@ -25037,9 +25272,9 @@
         "89f9d20e39cd2f778a6f4eefe3c88eee"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Two_Point_Hospital_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/two-point-hospital_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/two-point-hospital_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/two-point-hospital_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "under-the-island",
@@ -25356,11 +25591,11 @@
       "title_id": "0100F9D023176000",
       "name": "Viewfinder",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.1.8",
       "tagline": "Giải đố góc nhìn thứ nhất",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Giải đố",
@@ -25369,11 +25604,16 @@
       "description": [
         "Giải đố góc nhìn thứ nhất: biến ảnh chụp, tranh vẽ 2D thành không gian 3D để mở lối đi và khám phá bí mật của thế giới."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.1.8"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "b3bdbed4e0e4979453a6f0b5d9f2ced5066adaecc0f5c27aaaf4c7248c6b9097",
       "size": 28441528,
@@ -25386,9 +25626,9 @@
         "1510469c8a878dd667ba630ebc6d2edd"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Viewfinder_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/viewfinder_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/viewfinder_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/viewfinder_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "vis",
@@ -25495,11 +25735,11 @@
       "title_id": "0100DAE01E9C6000",
       "name": "Voidwrought",
       "mod_version": "v1",
-      "game_version": "",
+      "game_version": "Update 1.1.90",
       "tagline": "Metroidvania cosmic horror",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "Bonano",
       "tags": [
         "Việt hoá",
         "Metroidvania",
@@ -25508,11 +25748,16 @@
       "description": [
         "Metroidvania cosmic horror: tỉnh dậy từ kén, khám phá tàn tích Nền Văn Minh Đầu Tiên, thu thập Ichor và mở rộng đền thờ."
       ],
-      "highlights": [],
+      "highlights": [
+        {
+          "title": "Dùng cho bản",
+          "text": "Update 1.1.90"
+        }
+      ],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do Bonano đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi Bonano.",
       "cover_focus": 0.5,
       "sha256": "fe6790fd6ff9701c3d2aa3da52a7ff5663d403324a3444629ebedc09f918e1f2",
       "size": 1758775,
@@ -25521,9 +25766,9 @@
         "4022f6741ba3f56090356d6c5b59f6c2"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Voidwrought_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/voidwrought_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/voidwrought_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/voidwrought_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "w3",
@@ -26211,7 +26456,7 @@
       "tagline": "Bullet heaven góc nhìn từ trên xuống",
       "developer": "",
       "release": "",
-      "translator": "",
+      "translator": "meobeopoker",
       "tags": [
         "Việt hoá",
         "Hành động",
@@ -26223,8 +26468,8 @@
       "highlights": [],
       "done": [],
       "kept": [],
-      "changelog": "Bản việt hoá cộng đồng, nhập từ kênh list-vh-offline trên Discord. Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
-      "credit": "Bản Việt hoá cộng đồng (Discord Làng Switch VN).",
+      "changelog": "Bản việt hoá cộng đồng do meobeopoker đăng trên kênh list-vh-offline (Discord Làng Switch VN). Chưa thử trên máy thật; nếu gặp lỗi chữ, hãy báo lại cho nhóm.",
+      "credit": "Việt hoá bởi meobeopoker.",
       "cover_focus": 0.5,
       "sha256": "f624dace073b87644210baf429a5b24dcbc7925d72541e94388670d6977f7b78",
       "size": 15414960,
@@ -26235,9 +26480,9 @@
         "2c9821132aa2a6a41d9cd4c71eceb358"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Yet_Another_Zombie_Survivors_VietHoa.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/yet-another-zombie-survivors_cover.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/yet-another-zombie-survivors_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/yet-another-zombie-survivors_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "yomawari",
@@ -26851,7 +27096,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797861294,
+  "seq": 1797861987,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
