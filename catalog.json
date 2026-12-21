@@ -9755,6 +9755,127 @@
       "mirrors": []
     },
     {
+      "id": "maneater-chui-the",
+      "title_id": "010093D00CB22000",
+      "name": "Maneater (Chửi thề)",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật v1.0.2",
+      "tagline": "Bản dịch sử dụng từ ngữ chửi thề thô tục, cân nhắc trước khi sử dụng. ShaRkPG thế giới mở của Tripwire: làm cá mập bò mồ côi lớn lên, trả thù gã thợ săn Scaly Pete.",
+      "developer": "Tripwire Interactive / Blindside Interactive",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Hành động",
+        "Nhập vai",
+        "Thế giới mở"
+      ],
+      "description": [
+        "Bản dịch sử dụng từ ngữ chửi thề thô tục, cân nhắc trước khi sử dụng.",
+        "Maneater là game nhập vai hành động thế giới mở, bạn vào vai một con cá mập bò cái bị gã thợ săn Scaly Pete rạch bụng mẹ lấy ra từ khi còn là cá con. Bơi khắp vùng Vịnh Port Clovis, ăn cá, ăn người, tiến hoá từ cá con thành quái vật Mega để trả thù - tất cả được dẫn dắt bởi người dẫn chuyện của chương trình truyền hình thực tế \"Shark Hunters vs Maneaters\".",
+        "Giống bản Maneater thường, nhưng các câu bị bíp **** và các câu chửi trong phụ đề được ghi rõ bằng từ tục tiếng Việt (lồng tiếng vẫn bíp như bản gốc). Font chữ thay trọn bộ để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Cảnh báo",
+          "text": "Bản dịch sử dụng từ ngữ chửi thề thô tục, cân nhắc trước khi sử dụng."
+        },
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật v1.0.2",
+          "text": "Bản Việt hoá làm trên bản cập nhật v1.0.2 của game. Bản khác có thể giữ tiếng Anh hoặc lỗi chữ."
+        }
+      ],
+      "done": [
+        "Toàn bộ lời dẫn chuyện, hội thoại Pete, Kyle, phụ đề cutscene",
+        "Nhiệm vụ, giao diện, menu, hướng dẫn, cài đặt",
+        "Mô tả tiến hoá, địa danh, mẹo màn tải"
+      ],
+      "kept": [
+        "Tên tiến hoá (Evolution), động tác (Lunge, Evade, Tailwhip...), Apex Predator",
+        "Tên người, địa danh, tiêu đề nhiệm vụ",
+        "Credit cuối game, dòng bản quyền, chữ nằm trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 4256,
+        "kept": 695,
+        "total": 0,
+        "chars": 261255
+      },
+      "sha256": "5ae0e8db88e07c637292bee988e57148c88a68ff105e5a3c1cafccddf4523cd2",
+      "size": 2477636,
+      "cd": "e214b08ead1735257b39d8dc146a3fb32ab687f8a885d4399c030f76a79e8e4e",
+      "fh": [
+        "2470bd0ccf8a12cfc3e26c6238b2b1f8"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Maneater_VietHoa_full_v1_tuc.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/maneater-chui-the_cover.jpg",
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/maneater-chui-the_bg.jpg"
+    },
+    {
+      "id": "maneater",
+      "title_id": "010093D00CB22000",
+      "name": "Maneater",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật v1.0.2",
+      "tagline": "ShaRkPG thế giới mở của Tripwire: làm cá mập bò mồ côi lớn lên, trả thù gã thợ săn Scaly Pete.",
+      "developer": "Tripwire Interactive / Blindside Interactive",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Hành động",
+        "Nhập vai",
+        "Thế giới mở"
+      ],
+      "description": [
+        "Maneater là game nhập vai hành động thế giới mở, bạn vào vai một con cá mập bò cái bị gã thợ săn Scaly Pete rạch bụng mẹ lấy ra từ khi còn là cá con. Bơi khắp vùng Vịnh Port Clovis, ăn cá, ăn người, tiến hoá từ cá con thành quái vật Mega để trả thù - tất cả được dẫn dắt bởi người dẫn chuyện của chương trình truyền hình thực tế \"Shark Hunters vs Maneaters\".",
+        "Bản Việt hoá dịch toàn bộ lời dẫn chuyện, hội thoại của Pete và con trai Kyle, phụ đề cutscene, nhiệm vụ, giao diện, menu, hướng dẫn và mô tả tiến hoá. Font chữ thay trọn bộ để hiện đủ dấu tiếng Việt. Chửi thề giữ kiểu bíp **** như bản gốc; có bản riêng \"Maneater (Chửi thề)\" ghi rõ từ tục."
+      ],
+      "highlights": [
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh: để ngôn ngữ máy/game là English."
+        },
+        {
+          "title": "Cần bản cập nhật v1.0.2",
+          "text": "Bản Việt hoá làm trên bản cập nhật v1.0.2 của game. Bản khác có thể giữ tiếng Anh hoặc lỗi chữ."
+        }
+      ],
+      "done": [
+        "Toàn bộ lời dẫn chuyện, hội thoại Pete, Kyle, phụ đề cutscene",
+        "Nhiệm vụ, giao diện, menu, hướng dẫn, cài đặt",
+        "Mô tả tiến hoá, địa danh, mẹo màn tải"
+      ],
+      "kept": [
+        "Tên tiến hoá (Evolution), động tác (Lunge, Evade, Tailwhip...), Apex Predator",
+        "Tên người, địa danh, tiêu đề nhiệm vụ",
+        "Credit cuối game, dòng bản quyền, chữ nằm trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 4256,
+        "kept": 695,
+        "total": 0,
+        "chars": 261255
+      },
+      "sha256": "f1d52da3efbbb012cf6edd4ad46f1d924303769cfdffe29055d3b46fc3e9ba4a",
+      "size": 2477940,
+      "cd": "63f47112ba332aacd6acbd2bf0f4d90dc5d43b84c70e121f7774c98bcad23f50",
+      "fh": [
+        "35a5619ff187bda4ca27e226054670a9"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Maneater_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/maneater_cover.jpg",
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/maneater_bg.jpg"
+    },
+    {
       "id": "mario-kart-8-deluxe",
       "title_id": "0100152000022000",
       "name": "Mario Kart 8 Deluxe",
@@ -12379,9 +12500,9 @@
         "ec7e4c454a984410bbc75073538959f9"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PokemonLegendsZA_VietHoa_full_v5.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/plza_cover.46af0f7e.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/plza_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/plza_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "pokemon-legends-arceus",
@@ -20097,9 +20218,9 @@
         "ceee430c1c1580299a49e869145cb6ea"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/SonicRacingCrossWorlds_VietHoa_full_v7.zip",
-      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_cover.2bfaacb7.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_bg.jpg"
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/soniccw_bg.jpg",
+      "mirrors": []
     },
     {
       "id": "splatoon-3",
@@ -23560,7 +23681,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797780808,
+  "seq": 1797816500,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
