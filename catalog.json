@@ -7141,8 +7141,8 @@
       "id": "ffr",
       "title_id": "0100606026F12000",
       "name": "Final Fantasy Resonance",
-      "mod_version": "v1",
-      "game_version": "1.0.1",
+      "mod_version": "v2",
+      "game_version": "1.0.2",
       "tagline": "Thế giới Veritas và hành trình của hiệp sĩ trẻ.",
       "developer": "",
       "release": "",
@@ -7169,21 +7169,27 @@
       "kept": [
         "Tên riêng, trang bị, kỹ năng"
       ],
-      "changelog": "Tương thích bản cập nhật 1.0.1.",
+      "changelog": "v2: Tương thích bản cập nhật 1.0.2, dịch thêm các dòng mới của bản cập nhật.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
-      "sha256": "7f3de66538b0cc7c54c18ddef78748c2e20411badb24a43c47a285f8d707c98b",
-      "size": 49258983,
-      "cd": "e5a4e57394083c63456d37644257b8155c92c84dceda04a472eb9aaba95b8742",
+      "stats": {
+        "lines": 26694,
+        "kept": 0,
+        "total": 0,
+        "chars": 1493043
+      },
+      "sha256": "8b195f9eee9a44a145f8a216fba131f13014946ec98d3f41eb67054ff10a6a4f",
+      "size": 49514275,
+      "cd": "e3ea5cd73df4e9a4fffb84b7ab22d0e2a736c6e90d6c5c46ffbcedef31b0849f",
       "fh": [
-        "fc8650b5473fd39f04e6a44c8640db2c",
-        "ca965995bd1c768eb7a54047af205cf3",
-        "cf10f1840fe97e9138d6b3096a7a66ef"
+        "0177a27c3b54c4de6ec992f134db9d28",
+        "cf10f1840fe97e9138d6b3096a7a66ef",
+        "ca965995bd1c768eb7a54047af205cf3"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/FFR_mods_100pct_v10_sidecar.zip",
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/FFR_VietHoa_full_v2.zip",
+      "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ffr_cover.2564c1b0.jpg",
-      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ffr_bg.jpg",
-      "mirrors": []
+      "background": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/ffr_bg.jpg"
     },
     {
       "id": "fhur",
@@ -27096,7 +27102,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797861987,
+  "seq": 1797900806,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
