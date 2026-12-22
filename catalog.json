@@ -21765,7 +21765,7 @@
       "id": "pokemon-violet",
       "title_id": "01008F6008C5E000",
       "name": "Pokémon Violet",
-      "mod_version": "v1",
+      "mod_version": "v2",
       "game_version": "4.0.0",
       "tagline": "Vùng Paldea mở rộng: nhập học Học viện Uva, đi tìm kho báu của riêng bạn cùng Miraidon.",
       "developer": "Game Freak",
@@ -21805,18 +21805,18 @@
         "Tên nhiệm vụ, danh hiệu, danh sách nhân sự làm game",
         "Chữ vẽ trong ảnh"
       ],
-      "changelog": "v1: bản Việt hoá đầu tiên.",
+      "changelog": "v2: sửa câu chào còn sót Master/Miss tiếng Anh ở cảnh nhà Nemona.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
       "stats": {
         "lines": 41223,
         "kept": 3310,
         "total": 0,
-        "chars": 2478330
+        "chars": 2478326
       },
-      "sha256": "c718e0b449545dd2de5343bd9109e276922dc5bf4586bae5690e71282eaf87a0",
-      "size": 24993591,
-      "cd": "680ebc88464b02c8bb6d5a561b7a8949dd44de7645a11ae13b4eb8d6402e5e2d",
+      "sha256": "d73d2ef2f127d16315998da2cf678e62c24e5d5bd598b6dd1fe917caed042af5",
+      "size": 24993580,
+      "cd": "eaa9de6c8eba574b362bfb0aadb0fa4c067e2d04815e9b897c68dd0a8db2b4d6",
       "fh": [
         "fa36851b93e75589f58083b69402013e",
         "97113f4ff0d69e9b557a68d5545786b7",
@@ -21976,7 +21976,7 @@
         "95022eccb19c0158b5c45ad182735dc3",
         "d76448e14407082ba48f85d8fd4d0118",
         "24d2b72aed76a4da50e8a45977bc2197",
-        "93896851fdb5295e0d9d45b4dc821062",
+        "694ff2d06e1becf1586abe2ccd153172",
         "a197420be609fe57dcc5c08dafc11c28",
         "a09e91528f2eb6b8457fd693490babfd",
         "a32cbb5d0702ce514749216e81452879",
@@ -22644,7 +22644,7 @@
         "ea4cc13d7bb9c87ce84ffcd0e145c232",
         "0151e1cb0a318e4ebcb33130997f47fa"
       ],
-      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PokemonViolet_VietHoa_full_v1.zip",
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PokemonViolet_VietHoa_full_v2.zip",
       "mirrors": [],
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pokemon-violet_cover.jpg"
     },
@@ -27989,7 +27989,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797903190,
+  "seq": 1797904885,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
