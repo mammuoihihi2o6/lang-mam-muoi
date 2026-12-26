@@ -3665,9 +3665,9 @@
       "kept": [
         "Tên nhân vật, địa danh",
         "Chữ vẽ sẵn trong ảnh",
-        "Một số dòng chưa rà soát (bản thử)"
+        "Một số dòng chưa rà soát"
       ],
-      "changelog": "v2: Sửa lỗi tải mãi không cài được (danh sách ghi sai gói); nội dung bản dịch không đổi. Bản thử test10, cần bản cập nhật 1.0.5 (v327680). Dùng plugin mới, xoá thư mục mod cũ (bản ghep/tomeocam) trước khi cài.",
+      "changelog": "v2: Sửa lỗi tải mãi không cài được (danh sách ghi sai gói); nội dung bản dịch không đổi. Cần bản cập nhật 1.0.5 (v327680). Dùng plugin mới, xoá thư mục mod cũ (bản ghep/tomeocam) trước khi cài.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
       "sha256": "1fa1bdfa900d5bbe98eacfa549ea530820e9d6bb890e13e893c7d4891857b083",
@@ -8559,7 +8559,7 @@
       ],
       "description": [
         "Guilty Gear -Strive- là game đối kháng của Arc System Works với đồ hoạ 3D mô phỏng nét vẽ 2D, bộ nhân vật cá tính và chế độ cốt truyện dài như một bộ phim.",
-        "Bản Việt hoá thử nghiệm dịch giao diện, menu, Command List, nhiệm vụ, thoại Arcade, thoại trước trận và toàn bộ cốt truyện (Story main và Another Story), kèm font có đủ dấu tiếng Việt. Trong game đặt ngôn ngữ là ENGLISH để dùng."
+        "Bản Việt hoá dịch giao diện, menu, Command List, nhiệm vụ, thoại Arcade, thoại trước trận và toàn bộ cốt truyện (Story main và Another Story), kèm font có đủ dấu tiếng Việt. Trong game đặt ngôn ngữ là ENGLISH để dùng."
       ],
       "highlights": [
         {
@@ -8587,7 +8587,7 @@
         "Thư viện, Niên biểu, Quan hệ (GG World)",
         "Chữ nằm trong ảnh"
       ],
-      "changelog": "v1: thêm credit Việt hoá ở mục Credit trong Option; dịch thêm giao diện và cốt truyện. Bản thử nghiệm, đặt ngôn ngữ ENGLISH trong game.",
+      "changelog": "v1: thêm credit Việt hoá ở mục Credit trong Option; dịch thêm giao diện và cốt truyện. Đặt ngôn ngữ ENGLISH trong game.",
       "credit": "Việt hoá bởi Mammuoihihi.",
       "cover_focus": 0.5,
       "stats": {
@@ -28056,7 +28056,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798250228,
+  "seq": 1798250379,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
