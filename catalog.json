@@ -6016,10 +6016,10 @@
     {
       "id": "dqm-withered-world",
       "title_id": "01000F1021FB0000",
-      "name": "Dragon Quest Monsters: The Dark Prince",
+      "name": "Dragon Quest Monsters: The Withered World",
       "mod_version": "v1",
       "game_version": "Xem bài gốc trên Discord",
-      "tagline": "JRPG thu phục quái vật: hoàng tử Psaro chinh phục quái vật, phối giống và thống trị thế giới dưới lòng đất.",
+      "tagline": "Cùng Bianca và Nera kết bạn với quái vật, nuôi lớn và dung hợp thành đội hình mạnh nhất.",
       "developer": "Square Enix",
       "release": "",
       "translator": "Cộng đồng",
@@ -6029,7 +6029,8 @@
         "JRPG"
       ],
       "description": [
-        "JRPG thu phục quái vật: hoàng tử Psaro chinh phục quái vật, phối giống và thống trị thế giới dưới lòng đất."
+        "Dragon Quest Monsters: The Withered World là game nhập vai thu phục quái vật. Bạn theo chân Bianca và Nera, hai người thuần quái vật mới vào nghề, trong chuyến phiêu lưu lớn nhất đời.",
+        "Kết bạn với những quái vật quen thuộc của dòng Dragon Quest, nuôi chúng lớn mạnh, dung hợp hai con thành một con mạnh hơn rồi lập đội ra trận. Quái vật trong đội còn đi theo bạn khi khám phá thế giới."
       ],
       "highlights": [],
       "done": [],
@@ -14620,8 +14621,8 @@
         "1b4c7dc354fbfa46eefea692e1c697bf"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Pikmin4_VietHoa_full_v1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pikmin-4_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pikmin-4_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "pipistrello-and-the-cursed-yoyo",
@@ -28055,7 +28056,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798247493,
+  "seq": 1798250091,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
