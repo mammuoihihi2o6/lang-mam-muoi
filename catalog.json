@@ -10966,6 +10966,73 @@
       "mirrors": []
     },
     {
+      "id": "legacy-of-kain-defiance",
+      "title_id": "0100760026272000",
+      "name": "Legacy of Kain: Defiance Remastered",
+      "mod_version": "v1",
+      "game_version": "1.0.7",
+      "tagline": "Ma cà rồng Kain và bóng ma Raziel, hai kẻ bị số phận trói buộc, cùng đi tìm sự thật về Nosgoth.",
+      "developer": "Crystal Dynamics",
+      "release": "",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Hành động",
+        "Phiêu lưu",
+        "Kinh dị"
+      ],
+      "description": [
+        "Legacy of Kain: Defiance Remastered đưa bạn thay phiên vào vai Kain và Raziel ở vùng đất Nosgoth đang suy tàn. Bạn chiến đấu bằng Soul Reaver cùng sức mạnh nguyên tố, giải đố trong các pháo đài, nghĩa trang cổ và dần vạch trần kẻ giật dây sau tất cả.",
+        "Bản Việt hoá dịch phụ đề, cốt truyện, nhiệm vụ, hướng dẫn, trang tra cứu và giao diện; font đã thay để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Dịch trọn cốt truyện",
+          "text": "Hơn 2.900 câu: phụ đề phim, lời thoại, lời dẫn, nhiệm vụ, hướng dẫn, trang tra cứu và giao diện."
+        },
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh, hãy để ngôn ngữ máy là English."
+        },
+        {
+          "title": "Cần bản cập nhật 1.0.7",
+          "text": "Bản Việt hoá làm trên game bản 1.0.7. Bản khác có thể lỗi chữ."
+        }
+      ],
+      "done": [
+        "Phụ đề phim, lời thoại, lời dẫn truyện",
+        "Nhiệm vụ, hướng dẫn chơi",
+        "Trang tra cứu, tư liệu về Nosgoth",
+        "Menu, giao diện, thông báo"
+      ],
+      "kept": [
+        "Tên nhân vật, quái vật (giữ tiếng Anh)",
+        "Tên chương, chiêu thức, vật phẩm (giữ tiếng Anh)",
+        "Điều khoản dịch vụ",
+        "Chữ vẽ trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 2896,
+        "kept": 429,
+        "total": 3325,
+        "chars": 336839
+      },
+      "sha256": "3b6bcb3b66b6d2375b712e63880393e8128ff3c06cfa987ef7423a7c6cfc9628",
+      "size": 1208829,
+      "cd": "e9853bec71931aaf1c2a844e308b9d11c110127c8156cd463a0132363fd7a592",
+      "fh": [
+        "5d9526763fb124ab538c4ea370249812",
+        "4e7040d16e62afbabe7454779ad61788",
+        "71d27739b2a637fc5298a511bb27b214",
+        "8d7b22128b44372a1a6b49e17c97b5fe"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/LOKDR_VietHoa_full_v3.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/legacy-of-kain-defiance_cover.jpg"
+    },
+    {
       "id": "lego-party",
       "title_id": "0100A760232D2000",
       "name": "LEGO Party",
@@ -28056,7 +28123,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798250379,
+  "seq": 1798254458,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
