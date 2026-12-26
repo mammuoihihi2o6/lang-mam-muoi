@@ -14558,6 +14558,72 @@
       "mirrors": []
     },
     {
+      "id": "pikmin-4",
+      "title_id": "0100B7C00933A000",
+      "name": "Pikmin 4",
+      "mod_version": "v1",
+      "game_version": "2.0.1",
+      "tagline": "Gia nhập Đội Cứu Hộ, cùng đàn Pikmin và chú chó Oatchi đi tìm Thuyền trưởng Olimar mất tích.",
+      "developer": "Nintendo",
+      "release": "21/07/2023",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Chiến thuật",
+        "Phiêu lưu",
+        "Giải đố"
+      ],
+      "description": [
+        "Pikmin 4 đưa bạn vào vai một đội viên cứu hộ tí hon hạ cánh xuống hành tinh lạ. Bạn chỉ huy đàn Pikmin khuân báu vật, đánh sinh vật, vượt chướng ngại, cùng chú chó Oatchi giải cứu những người gặp nạn và tìm Thuyền trưởng Olimar.",
+        "Bản Việt hoá dịch cốt truyện, hội thoại, nhiệm vụ, hướng dẫn, mô tả và giao diện; font đã thay để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Dịch trọn cốt truyện",
+          "text": "Hơn 9.000 câu: cốt truyện, hội thoại, phụ đề, nhiệm vụ, hướng dẫn chơi, mô tả báu vật và sinh vật, giao diện."
+        },
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh, hãy để ngôn ngữ máy là English."
+        },
+        {
+          "title": "Cần bản cập nhật 2.0.1",
+          "text": "Bản Việt hoá làm trên Pikmin 4 bản 2.0.1. Bản khác có thể lỗi chữ."
+        }
+      ],
+      "done": [
+        "Toàn bộ cốt truyện, hội thoại, phụ đề",
+        "Nhiệm vụ, hướng dẫn chơi, mẹo",
+        "Mô tả báu vật, sinh vật, trang bị",
+        "Menu, giao diện, thông báo"
+      ],
+      "kept": [
+        "Tên nhân vật, khu vực, hang động (giữ tiếng Anh)",
+        "Tên báu vật, sinh vật, trang bị, vật phẩm, kỹ năng (giữ tiếng Anh)",
+        "Thuật ngữ riêng của game: Dandori, Onion, Sparklium, Pup Drive...",
+        "Chữ vẽ trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 9301,
+        "kept": 1807,
+        "total": 11108,
+        "chars": 962120
+      },
+      "sha256": "e608cb2c436beee3cdfacd5e6357c64ae139f7e730d4d868b00c03728dfe6129",
+      "size": 10176342,
+      "cd": "467509f05ec9097d676d0d8d99731e085b9e385c3930c1a99aa8efc1a2592102",
+      "fh": [
+        "cd7c0772ac73f2b93f4550fec9b2aab3",
+        "bd345499d3e0ba86777fd380b8e6106a",
+        "1b4c7dc354fbfa46eefea692e1c697bf"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Pikmin4_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pikmin-4_cover.jpg"
+    },
+    {
       "id": "pipistrello-and-the-cursed-yoyo",
       "title_id": "0100D1E01FB56000",
       "name": "Pipistrello and the Cursed Yoyo",
@@ -22645,8 +22711,8 @@
         "0151e1cb0a318e4ebcb33130997f47fa"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PokemonViolet_VietHoa_full_v2.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pokemon-violet_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pokemon-violet_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "pool-party",
@@ -27989,7 +28055,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1797904885,
+  "seq": 1798247493,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
