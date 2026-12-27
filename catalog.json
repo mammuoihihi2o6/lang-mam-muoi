@@ -5761,6 +5761,84 @@
       "mirrors": []
     },
     {
+      "id": "digimon-story-time-stranger",
+      "title_id": "010062E01FE0C000",
+      "name": "Digimon Story: Time Stranger",
+      "mod_version": "v1",
+      "game_version": "1.2.2",
+      "tagline": "Đặc vụ ADAMAS điều tra hiện tượng dị thường, rồi vượt thời gian cùng Digimon để ngăn ngày tận thế.",
+      "developer": "Bandai Namco, Media.Vision",
+      "release": "10/07/2026",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Nhập vai",
+        "Phiêu lưu",
+        "Cốt truyện"
+      ],
+      "description": [
+        "Digimon Story: Time Stranger đưa bạn vào vai một đặc vụ của tổ chức bí mật ADAMAS, chuyên điều tra các hiện tượng dị thường ở Tokyo. Bạn thu thập, nuôi và tiến hóa Digimon, chiến đấu theo lượt, đi giữa thế giới loài người và thế giới Digimon để thay đổi tương lai.",
+        "Bản Việt hoá dịch cốt truyện, hội thoại, nhiệm vụ, tin nhắn Digiline, hướng dẫn, mô tả và giao diện, kèm phần chữ của các gói DLC; font đã thay để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Dịch trọn cốt truyện",
+          "text": "Hơn 30.000 câu: cốt truyện, hội thoại, nhiệm vụ, tin nhắn Digiline, hướng dẫn, mô tả kỹ năng và giao diện."
+        },
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh, hãy để ngôn ngữ game là English."
+        },
+        {
+          "title": "Cần bản cập nhật 1.2.2",
+          "text": "Bản Việt hoá làm trên game bản 1.2.2. Bản khác có thể lỗi chữ."
+        }
+      ],
+      "done": [
+        "Toàn bộ cốt truyện, hội thoại, nhiệm vụ phụ",
+        "Tin nhắn Digiline, trò chuyện với Digimon",
+        "Hướng dẫn chơi, mô tả kỹ năng và vật phẩm",
+        "Menu, giao diện, thông báo",
+        "Phần chữ của các gói DLC"
+      ],
+      "kept": [
+        "Tên nhân vật, Digimon, địa danh (giữ tiếng Anh)",
+        "Tên kỹ năng, vật phẩm, nhiệm vụ, bài nhạc (giữ tiếng Anh)",
+        "Điều khoản dịch vụ",
+        "Chữ vẽ trong ảnh: nút lệnh trong trận (Guard, Skills, Attack...), chữ đòn đánh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 30456,
+        "kept": 730,
+        "total": 31186,
+        "chars": 1874254
+      },
+      "sha256": "cd04dab5327da0d33b4a369486ddf34b71a720f8dfea661714a90c5b808ebb34",
+      "size": 3345796,
+      "cd": "f08bc67c41d41b5d87aa69a4987e5e14b7b8f189488c5c9f951cb6953eeaf2de",
+      "fh": [
+        "5405564b82c009b4b38484f5724c85f7",
+        "640c23c1c5f22488adab646579ab58bd",
+        "15c14cdb1a8b22340f5a9bedcb8dca14",
+        "99b9be1a053f252b6b0284cb9d4940ca",
+        "7d1594bd64a77b0c8bd7955e2649463c",
+        "a3257a67a63895756748f3fdd00ce592",
+        "530fdbd9163037df6aa9622b0016fb09",
+        "7bff4f4f20a6045d928a36076e390918",
+        "c6e27ca90bccfe2b99868772cfe4cb09",
+        "bff422be74458ea798eaeda8206f442b",
+        "07d0948aba505101702501f76433ec50",
+        "e9b5bd700538db8d88f2890c7b4c4083",
+        "c0a25c1dd77b11264c95075f79b01979",
+        "9c2cbb7c42f9da0dec00b19605563075"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DSTS_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/digimon-story-time-stranger_cover.jpg"
+    },
+    {
       "id": "discounty",
       "title_id": "0100D7401D59A000",
       "name": "Discounty",
@@ -11029,8 +11107,8 @@
         "8d7b22128b44372a1a6b49e17c97b5fe"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/LOKDR_VietHoa_full_v3.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/legacy-of-kain-defiance_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/legacy-of-kain-defiance_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "lego-party",
@@ -28123,7 +28201,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798254458,
+  "seq": 1798336403,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
