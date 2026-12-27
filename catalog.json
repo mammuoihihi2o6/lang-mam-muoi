@@ -5835,8 +5835,8 @@
         "9c2cbb7c42f9da0dec00b19605563075"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DSTS_VietHoa_full_v1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/digimon-story-time-stranger_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/digimon-story-time-stranger_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "discounty",
@@ -27739,6 +27739,72 @@
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Zenonia_VietHoa.zip",
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/zenonia_cover.jpg",
       "mirrors": []
+    },
+    {
+      "id": "zombiewood",
+      "title_id": "01001D801DD96000",
+      "name": "Zombiewood: Survival Shooter",
+      "mod_version": "v1",
+      "game_version": "2.0.0d",
+      "tagline": "Diễn viên đóng thế vác súng đi quay phim giữa Los Angeles đầy zombie.",
+      "developer": "Gameloft",
+      "release": "",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Hành động",
+        "Bắn súng"
+      ],
+      "description": [
+        "Zombiewood là game bắn súng hai cần nhìn từ trên xuống. Bạn vào vai diễn viên đóng phim hành động ở Los Angeles thời xác sống: chọn phim, quay từng cảnh ngắn, bắn hạ zombie rồi dùng xu nâng cấp vũ khí và trang phục.",
+        "Bản Việt hoá dịch lời thoại, hướng dẫn, mục tiêu, mô tả và giao diện; font đã thay để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Dịch lời thoại và giao diện",
+          "text": "Hơn 2.100 câu: lời thoại, hướng dẫn, mục tiêu, mô tả vũ khí, trang phục và menu."
+        },
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh, hãy để ngôn ngữ game là English."
+        },
+        {
+          "title": "Cần bản cập nhật 2.0.0d",
+          "text": "Bản Việt hoá làm trên game bản 2.0.0d. Bản khác có thể lỗi chữ."
+        }
+      ],
+      "done": [
+        "Lời thoại, lời giao việc trước và sau cảnh quay",
+        "Hướng dẫn chơi, trang trợ giúp",
+        "Mục tiêu, mô tả vũ khí, trang phục, vật phẩm",
+        "Menu, giao diện, thông báo"
+      ],
+      "kept": [
+        "Tên phim, tên cảnh, danh hiệu (giữ tiếng Anh)",
+        "Tên vũ khí, trang phục, vật phẩm hỗ trợ (giữ tiếng Anh)",
+        "Danh sách ê-kíp, chính sách pháp lý",
+        "Chữ vẽ trong ảnh"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 2179,
+        "kept": 760,
+        "total": 2939,
+        "chars": 102553
+      },
+      "sha256": "74ccecdf3b4abace0cbd06e887a9574777d3dd1ce41b56841b9d772b3619272a",
+      "size": 49074064,
+      "cd": "f69f0229133ff1c8a446d798082ec4bf0377fe4c310f48a897102a0620d26778",
+      "fh": [
+        "08c9ae1422ea05656643d4c02b6abe05",
+        "165b31c49b91236d87c95528e0650d0f",
+        "7eab2b718aeb38638253d75702fd3da1",
+        "13cde51427815ff5f4542153c59ce571"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Zombiewood_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/zombiewood_cover.jpg"
     }
   ],
   "themes": [
@@ -28201,7 +28267,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798336403,
+  "seq": 1798351396,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
