@@ -5924,8 +5924,8 @@
         "99e674cae1f959d764a3cf4b2a47bf88"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DiscoElysium_VietHoa_v1.1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/disco-elysium_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/disco-elysium_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "discounty",
@@ -10614,6 +10614,77 @@
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Inmost_VietHoa.zip",
       "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inmost_cover.jpg",
       "mirrors": []
+    },
+    {
+      "id": "inscryption",
+      "title_id": "010027F017B12000",
+      "name": "Inscryption",
+      "mod_version": "v1",
+      "game_version": "bản cập nhật v196608 (bản US)",
+      "tagline": "Một căn nhà gỗ tối om, một đôi mắt trong bóng đêm và một bộ bài biết nói. Muốn sống sót, ngươi phải chơi theo luật của hắn.",
+      "developer": "Daniel Mullins Games",
+      "release": "",
+      "translator": "duocbui",
+      "tags": [
+        "Thẻ bài",
+        "Roguelike",
+        "Giải đố",
+        "Kinh dị",
+        "Bí ẩn"
+      ],
+      "description": [
+        "Inscryption là tựa game pha trộn đấu bài roguelike, giải đố kiểu phòng thoát hiểm và kinh dị tâm lý. Bạn ngồi đối diện một kẻ bí ẩn trong căn nhà gỗ tối tăm, hiến tế sinh vật để triệu hồi những lá bài mạnh hơn, rồi rời bàn chơi để lục tìm manh mối quanh phòng. Càng đi sâu, những bí mật khắc trên các lá bài càng đen tối.",
+        "Bản Việt hoá của duocbui gồm hội thoại, lá bài, ấn ký, sách luật, hướng dẫn và giao diện, kèm phông chữ có dấu tiếng Việt theo phong cách của game."
+      ],
+      "highlights": [
+        {
+          "title": "Hơn 5.400 câu đã dịch",
+          "text": "5.467 câu, từ hội thoại, lá bài, sách luật đến giao diện."
+        },
+        {
+          "title": "Tự hiện tiếng Việt",
+          "text": "Không cần chọn hay đổi ngôn ngữ máy, mở game là có tiếng Việt."
+        },
+        {
+          "title": "Gói tải rất nhẹ",
+          "text": "Chỉ khoảng 1,7 MB thay vì gần 160 MB. Plugin chỉ thay phần chữ và phông khi game chạy, không chép lại dữ liệu gốc."
+        },
+        {
+          "title": "Cần đúng bản cập nhật của game",
+          "text": "Game bản US, cập nhật v196608. Sai bản thì game vẫn chạy nhưng giữ chữ gốc."
+        },
+        {
+          "title": "Nội dung dành cho người trưởng thành",
+          "text": "Game có máu, bạo lực và ngôn ngữ mạnh."
+        }
+      ],
+      "done": [
+        "Hội thoại và lời dẫn truyện",
+        "Tên và mô tả lá bài, ấn ký",
+        "Sách luật và hướng dẫn chơi",
+        "Menu, cài đặt và thông báo",
+        "Phông chữ có dấu tiếng Việt"
+      ],
+      "kept": [
+        "Tên riêng nhân vật",
+        "Âm thanh gốc"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dùng bản v1.4 của duocbui, đóng gói lại bằng plugin cho bản cập nhật v196608.",
+      "credit": "Việt hoá bởi duocbui.",
+      "cover_focus": 0.5,
+      "sha256": "214a2aec893b71b92195c6f63531067e426b6fe70114663343267d0892f95fe4",
+      "size": 1756612,
+      "cd": "c80ad610ee2191afc3a65feb7433f39daffe4dc5fa8ae972ae2bfe5d2635bb07",
+      "fh": [
+        "b9dd611667a575c0bbaecc21a8985534",
+        "9d5d0f7c780d43399ffbeb3f615a0aba",
+        "640c23c1c5f22488adab646579ab58bd",
+        "0eab66f32b5d3f53fd85733f97785905",
+        "1be367a44fa1d9b98adef5a36da8cc2d"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Inscryption_VietHoa_v1.4_vhplug.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inscryption_cover.jpg"
     },
     {
       "id": "into-the-breach",
@@ -28419,7 +28490,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798454400,
+  "seq": 1798458407,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
