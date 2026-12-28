@@ -6057,6 +6057,73 @@
       "mirrors": []
     },
     {
+      "id": "divinity-original-sin-2",
+      "title_id": "010027400CDC6000",
+      "name": "Divinity: Original Sin 2 - Definitive Edition",
+      "mod_version": "v1",
+      "game_version": "1.0.13",
+      "tagline": "Bị đày tới Fort Joy vì mang phép Source, bạn cùng đồng đội vượt ngục và bước vào cuộc đua thành thần.",
+      "developer": "Larian Studios",
+      "release": "04/09/2019",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Nhập vai",
+        "Chiến thuật",
+        "Cốt truyện",
+        "Co-op"
+      ],
+      "description": [
+        "Divinity: Original Sin 2 là game nhập vai theo lượt của Larian Studios, lấy bối cảnh Rivellon u tối và đầy hài đen. Bạn vào vai một Sourcerer bị tròng vòng cổ, chở tới nhà tù Fort Joy, rồi cùng các đồng đội như Ifan, Lohse, Sebille, The Red Prince, Beast và Fane tìm đường thoát thân. Lựa chọn của bạn thay đổi mối quan hệ, nhiệm vụ và cái kết.",
+        "Bản Việt hoá dịch cốt truyện, hội thoại, lời người kể, nhiệm vụ, sách, thư, mô tả và giao diện; font đã thay để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Dịch trọn cốt truyện",
+          "text": "Hơn 80.000 câu: hội thoại, lời người kể, lựa chọn, nhật ký nhiệm vụ, sách, thư, mô tả kỹ năng, vật phẩm và giao diện."
+        },
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh, hãy để ngôn ngữ game là English."
+        },
+        {
+          "title": "Cần bản cập nhật 1.0.13",
+          "text": "Bản Việt hoá làm trên game bản 1.0.13. Bản khác có thể lỗi chữ."
+        }
+      ],
+      "done": [
+        "Toàn bộ cốt truyện, hội thoại, lời người kể",
+        "Câu lựa chọn, nhật ký và mục tiêu nhiệm vụ",
+        "Sách, thư, ghi chú trong game",
+        "Mô tả kỹ năng, tài năng, vật phẩm, trạng thái",
+        "Menu, giao diện, hướng dẫn, thông báo"
+      ],
+      "kept": [
+        "Tên nhân vật, địa danh, tổ chức (giữ tiếng Anh)",
+        "Tên kỹ năng, tài năng, thuộc tính, trạng thái, vật phẩm (giữ tiếng Anh)",
+        "Tiêu đề nhiệm vụ, tên sách, tên bài hát (giữ tiếng Anh)",
+        "Thuật ngữ riêng của game: Source, Godwoken, Magister, Voidwoken...",
+        "Lồng tiếng gốc"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 80328,
+        "kept": 1198,
+        "total": 0,
+        "chars": 6158651
+      },
+      "sha256": "94eab00cc8629a9b10843b09cec37d1fa3f671e11fe65b6a4a62fada1fa52cfe",
+      "size": 6227044,
+      "cd": "e0c1fa1a86aeb0307e6261247dcc3e9cf08b6e661554d0a4136aead1f00c03aa",
+      "fh": [
+        "dcebdcb3ec91f49eaee5457575626bd1"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DOS2_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/divinity-original-sin-2_cover.jpg"
+    },
+    {
       "id": "dkc-returns",
       "title_id": "01009D901BC56000",
       "name": "Donkey Kong Country Returns",
@@ -10683,8 +10750,8 @@
         "1be367a44fa1d9b98adef5a36da8cc2d"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Inscryption_VietHoa_v1.4_vhplug.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inscryption_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/inscryption_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "into-the-breach",
@@ -28490,7 +28557,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798458407,
+  "seq": 1798473133,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
