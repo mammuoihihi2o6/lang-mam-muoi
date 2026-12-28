@@ -5839,6 +5839,95 @@
       "mirrors": []
     },
     {
+      "id": "disco-elysium",
+      "title_id": "01006C5015E84000",
+      "name": "Disco Elysium – The Final Cut",
+      "mod_version": "v1",
+      "game_version": "1.0.13 (v851968)",
+      "tagline": "Bạn là một thám tử mất trí nhớ. Có một cái xác treo trên cây sau khách sạn. Và ngay cả những giọng nói trong đầu bạn cũng chẳng thống nhất được bạn là ai.",
+      "developer": "ZA/UM",
+      "release": "",
+      "translator": "duocbui",
+      "tags": [
+        "Nhập vai",
+        "Trinh thám",
+        "Phiêu lưu",
+        "Tâm lý",
+        "Chính trị"
+      ],
+      "description": [
+        "Disco Elysium – The Final Cut là tựa game nhập vai trinh thám lấy bối cảnh thành phố Revachol, nơi những vết thương của một cuộc cách mạng thất bại vẫn chưa lành. Bạn vào vai Harry Du Bois, một thám tử tỉnh dậy sau trận say kinh hoàng, mất sạch ký ức về bản thân. Cùng trung úy Kim Kitsuragi, bạn phải điều tra một vụ án mạng giữa cuộc đình công đầy rẫy âm mưu chính trị, đồng thời đối diện với những góc khuất trong chính tâm trí mình.\n\nVới 24 kỹ năng nội tâm có cá tính riêng, mỗi cuộc đối thoại đều có thể trở thành một cuộc đấu trí, một màn hài kịch đen hoặc một lần bạn tự hủy hoại đời mình.",
+        "Bản Việt hoá bao gồm cốt truyện, hội thoại phân nhánh, lời độc thoại nội tâm, nhiệm vụ, vật phẩm, kỹ năng, giao diện và chế độ Ghép ảnh. Bản dịch được trau chuốt theo hướng văn học, đối chiếu với các tác phẩm song ngữ để giữ gìn chất trinh thám, hài đen, châm biếm chính trị và chiều sâu tâm lý đặc trưng của Disco Elysium."
+      ],
+      "highlights": [
+        {
+          "title": "Hơn 77.000 mục văn bản",
+          "text": "77.514 mục, gồm cả 247 mục Ghép ảnh mới thêm ở bản v1.1 của duocbui."
+        },
+        {
+          "title": "Chọn ngôn ngữ Français",
+          "text": "Tiếng Việt được thay vào vị trí tiếng Pháp. Hãy chọn Français trong phần cài đặt ngôn ngữ văn bản để kích hoạt bản Việt hoá."
+        },
+        {
+          "title": "Giữ phong cách phông chữ nguyên bản",
+          "text": "Ký tự tiếng Việt được dựng lại dựa trên phông chữ của game, hỗ trợ cả chế độ đọc dành cho người mắc chứng khó đọc."
+        },
+        {
+          "title": "Chú trọng chất lượng văn học",
+          "text": "Có tham khảo Ngủ Giấc Ngàn Thu, Một Chín Tám Tư, Lò Sát Sinh Số 5, Bắt Trẻ Đồng Xanh và Trại Súc Vật để giữ nhịp văn, cá tính nhân vật và chất châm biếm."
+        },
+        {
+          "title": "Nội dung dành cho người trưởng thành",
+          "text": "Game chứa ngôn ngữ thô tục, bạo lực, chất kích thích và nhiều vấn đề xã hội, chính trị nhạy cảm."
+        },
+        {
+          "title": "Có AI hỗ trợ dịch thuật và hiệu đính",
+          "text": "Do khối lượng văn bản rất lớn, một số câu chữ và lỗi hiển thị có thể vẫn còn sót. Mong nhận được góp ý từ người chơi."
+        }
+      ],
+      "done": [
+        "Hội thoại, phụ đề và lựa chọn phân nhánh",
+        "Lời độc thoại của 24 kỹ năng nội tâm",
+        "Nhiệm vụ, nhật ký điều tra và tương tác môi trường",
+        "Vật phẩm, trang phục, sách báo và tài liệu",
+        "Tủ Tư Tưởng (Thought Cabinet)",
+        "Hồ sơ nhân vật, bảng kỹ năng và hướng dẫn chơi",
+        "Menu, HUD, cài đặt và thông báo",
+        "Chế độ Ghép ảnh (Collage Mode)",
+        "113 hình ảnh chứa chữ được vẽ lại bằng tiếng Việt",
+        "Lời thơ đề từ mở đầu game"
+      ],
+      "kept": [
+        "Tên riêng nhân vật và địa danh theo ngữ cảnh nguyên tác",
+        "Lồng tiếng và âm thanh gốc",
+        "Danh sách ê-kíp phát triển",
+        "Tên cảnh, ghi chú nội bộ và dữ liệu kỹ thuật của nhà phát triển"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dùng bản v1.1 của duocbui. Đã bổ sung 247 mục trong chế độ Ghép ảnh: bộ lọc, khung ảnh, nhãn dán, địa điểm và những câu chuyện ẩn.",
+      "credit": "Việt hoá bởi duocbui.",
+      "cover_focus": 0.5,
+      "sha256": "61ae1191eb94cece8776360bb6997a355834c2001aedc9b94c7da5f529f7c1a1",
+      "size": 21371352,
+      "cd": "fe020ef649b746add6b659852c94f71c4c7aeb1d05d018ba2be8aca61f0ed9a8",
+      "fh": [
+        "18aabf190848725e2576eefb5c29ba06",
+        "903205247d064c039c738b6dd144fc09",
+        "9895ebc015226accf416b758ac1ca02a",
+        "63d3ba759d12804c5b31a9d5940d855c",
+        "0472ae380efe80ad3f8d621340534039",
+        "1d8d23f4b527761bf155f4f4830e9e89",
+        "81fc1d13a6decdeeceec65a6fbd055a7",
+        "2503b853079ebb1e5c6221219a194c7b",
+        "477c76da06c902a52b81bc04022fb97d",
+        "eb214fa719abca519221fec3ad9cb29f",
+        "280f3ef09207e1ffa5ae1e3fc63e894d",
+        "99e674cae1f959d764a3cf4b2a47bf88"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/DiscoElysium_VietHoa_v1.1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/disco-elysium_cover.jpg"
+    },
+    {
       "id": "discounty",
       "title_id": "0100D7401D59A000",
       "name": "Discounty",
@@ -25757,8 +25846,8 @@
         "465400b7da35cf6cc47d0831a26f6dff"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Invincible_VietHoa_full_v1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-invincible_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-invincible_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "the-rewinder",
@@ -28330,7 +28419,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798425782,
+  "seq": 1798454400,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
