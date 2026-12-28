@@ -25698,6 +25698,69 @@
       "mirrors": []
     },
     {
+      "id": "the-invincible",
+      "title_id": "01001C70249B8000",
+      "name": "The Invincible",
+      "mod_version": "v1",
+      "game_version": "Bản gốc (không cần update)",
+      "tagline": "Nữ khoa học gia lạc trên hành tinh Regis III, lần theo dấu đồng đội mất tích.",
+      "developer": "Starward Industries",
+      "release": "",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Phiêu lưu",
+        "Khoa học viễn tưởng"
+      ],
+      "description": [
+        "The Invincible là game phiêu lưu góc nhìn thứ nhất dựa trên tiểu thuyết cùng tên của Stanisław Lem. Bạn vào vai Yasna, nhà sinh học vũ trụ tỉnh dậy trên hành tinh Regis III, vừa tìm đồng đội mất tích vừa trò chuyện qua bộ đàm với Thuyền trưởng Novik. Lựa chọn của bạn quyết định cái kết.",
+        "Bản Việt hoá dịch lời thoại, lựa chọn, nhật ký, bản đồ, truyện tranh và giao diện; font viết tay đã thay để hiện đủ dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Dịch trọn cốt truyện",
+          "text": "Hơn 12.000 câu: lời thoại, lựa chọn, ghi chú, nhật ký, truyện tranh và menu."
+        },
+        {
+          "title": "Để ngôn ngữ English",
+          "text": "Tiếng Việt thay vào chỗ tiếng Anh, hãy để ngôn ngữ giao diện là English."
+        },
+        {
+          "title": "Bản đồ, nhật ký có dấu",
+          "text": "Chữ viết tay trên bản đồ và nhật ký dùng font mới, đủ dấu tiếng Việt."
+        }
+      ],
+      "done": [
+        "Lời thoại, phụ đề, lựa chọn",
+        "Ghi chú, nhật ký, chữ trên bản đồ",
+        "Truyện tranh, mục tiêu, gợi ý",
+        "Menu, cài đặt, thông báo"
+      ],
+      "kept": [
+        "Tên chương, tên riêng (giữ tiếng Anh)",
+        "Danh sách ê-kíp",
+        "Chữ vẽ trong ảnh, video",
+        "Lồng tiếng gốc"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch 100%.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 12092,
+        "kept": 236,
+        "total": 0,
+        "chars": 413678
+      },
+      "sha256": "cdda03b1eea554a47e8814905f1cf8cf6f1c35037c9da68695a14d3b6485830b",
+      "size": 651145,
+      "cd": "31189727ffc46069e391b160b99d556fb0118b63c68f4342fef8bc9214e27f53",
+      "fh": [
+        "465400b7da35cf6cc47d0831a26f6dff"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Invincible_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/the-invincible_cover.jpg"
+    },
+    {
       "id": "the-rewinder",
       "title_id": "0100CBD01569C000",
       "name": "The Rewinder",
@@ -27803,8 +27866,8 @@
         "13cde51427815ff5f4542153c59ce571"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/Zombiewood_VietHoa_full_v1.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/zombiewood_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/zombiewood_cover.jpg",
+      "mirrors": []
     }
   ],
   "themes": [
@@ -28267,7 +28330,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798351396,
+  "seq": 1798425782,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
