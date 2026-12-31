@@ -16107,8 +16107,8 @@
         "c81eebe045152820b8c7499ed972fff9"
       ],
       "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/PokmonLegendsArceus_VietHoa_v2.zip",
-      "mirrors": [],
-      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pokemon-legends-arceus_cover.jpg"
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/pokemon-legends-arceus_cover.jpg",
+      "mirrors": []
     },
     {
       "id": "pokemon-mystery-dungeon-rescue-team-dx",
@@ -21942,6 +21942,78 @@
       "mirrors": []
     },
     {
+      "id": "zelda-ocarina-of-time-port",
+      "title_id": "01003B3F305EA000",
+      "name": "The Legend of Zelda: Ocarina of Time (Port)",
+      "mod_version": "v1",
+      "game_version": "bản port NSP 0.1.170",
+      "tagline": "Cây sáo Ocarina, thanh Master Sword và hành trình xuyên thời gian của Link để cứu Hyrule.",
+      "developer": "Nintendo",
+      "release": "05/11/2026",
+      "translator": "Mammuoihihi",
+      "tags": [
+        "Game port",
+        "Phiêu lưu",
+        "Hành động",
+        "Giải đố"
+      ],
+      "description": [
+        "The Legend of Zelda: Ocarina of Time đưa cậu bé Link rời Rừng Kokiri, gặp Công chúa Zelda và vượt thời gian giữa hai thời thơ ấu và trưởng thành để ngăn Ganondorf chiếm lấy Triforce. Đây là bản port cài bằng NSP chạy trên Switch.",
+        "Bản Việt hoá dịch cốt truyện, hội thoại, nhiệm vụ, mô tả vật phẩm và giao diện, kèm phông chữ có dấu tiếng Việt."
+      ],
+      "highlights": [
+        {
+          "title": "Dịch trọn cốt truyện",
+          "text": "Hơn 18.400 câu: cốt truyện, hội thoại, nhiệm vụ, mô tả vật phẩm, giao diện."
+        },
+        {
+          "title": "Đã từng mở game trước khi cài?",
+          "text": "Xoá tệp switch/ounce2nx/games/oot-test/nsp-version.txt trên thẻ SD rồi mở lại game. Không xoá thì game vẫn dùng cấu hình cũ, chưa hiện tiếng Việt."
+        },
+        {
+          "title": "Chỉ dùng cho bản port NSP",
+          "text": "Dùng cho bản port có Title ID 01003B3F305EA000, cài cả game và hai DLC đi kèm. Không dùng cho bản khác."
+        },
+        {
+          "title": "Gói tải rất nhẹ",
+          "text": "Chỉ khoảng 2,6 MB, chỉ chứa phần tiếng Việt, không sửa dữ liệu gốc của game."
+        }
+      ],
+      "done": [
+        "Toàn bộ cốt truyện, hội thoại",
+        "Nhiệm vụ, gợi ý, hướng dẫn",
+        "Mô tả vật phẩm, trang bị",
+        "Menu, giao diện, thông báo",
+        "Phông chữ có dấu tiếng Việt"
+      ],
+      "kept": [
+        "Tên nhân vật, tộc, quái và boss",
+        "Tên vật phẩm, trang bị, bài hát, phép",
+        "Tên nhiệm vụ",
+        "Chữ vẽ trong ảnh, thẻ tên boss",
+        "Menu tuỳ chỉnh riêng của bản port"
+      ],
+      "changelog": "v1: bản đầu tiên trên app, dịch cho bản port NSP.",
+      "credit": "Việt hoá bởi Mammuoihihi.",
+      "cover_focus": 0.5,
+      "stats": {
+        "lines": 18484,
+        "kept": 1927,
+        "total": 20411,
+        "chars": 1444204
+      },
+      "sha256": "3a1608ff9924acd2eead6cb0cd9da007fa52ac4ac41221690a135097bf9bff00",
+      "size": 2682248,
+      "cd": "8053a251a7dae19c686d6b23f04bf9fa3a4fd0b2f6b84e73340151ca732f0932",
+      "fh": [
+        "2c0b1ad9fb362eda48b99eabb6017233",
+        "773a261f1458c6a51c09e767de8652c7"
+      ],
+      "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/OOT_NSP_VietHoa_full_v1.zip",
+      "mirrors": [],
+      "cover": "https://raw.githubusercontent.com/mammuoihihi2o6/lang-mam-muoi/main/images/zelda-ocarina-of-time-port_cover.jpg"
+    },
+    {
       "id": "zenonia",
       "title_id": "01006BE029808000",
       "name": "Zenonia",
@@ -22383,12 +22455,13 @@
       "title_id": "01001CD475D56000",
       "name": "Donkey Kong Bananza",
       "translator": "mammuoihihi",
-      "mod_version": "1.0",
+      "mod_version": "1.1",
       "tags": [
         "Game port"
       ],
       "description": [
-        "Bản Việt hoá cho Donkey Kong Bananza chạy bằng Ounce2NX. Chữ Việt nằm ở ngôn ngữ English (US)."
+        "Donkey Kong và Pauline đào xuyên lòng đất trong chuyến phiêu lưu phá phách. Bản port chạy trên Switch bằng Ounce2NX.",
+        "Chữ Việt nằm ở ngôn ngữ English (US). Dùng được cho cả bản cài bằng NSP, dữ liệu game bản 3.2.0."
       ],
       "done": [
         "Lời thoại",
@@ -22408,9 +22481,9 @@
         {
           "build": "e25c90c1c136638885659fd55bf8a03b",
           "game_version": "3.2.0",
-          "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/dkb-port_1.0_e25c90c1.goi",
+          "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/dkb-port_1.1_e25c90c1.goi",
           "size": 4379464,
-          "sha256": "d1db32c9e287df2bb3badab75dfe55c19116756b6e928303fc6ac1f4be7e3e9b",
+          "sha256": "044db5775549db427f1fc0489d5d28871f604e9b87a611ded790832b59e78020",
           "kind": "goi",
           "files": [
             {
@@ -22424,8 +22497,8 @@
               "duong": "Mals/USen.Product.300.sarc.zs",
               "goc_cd": 483352,
               "goc_sha": "77ba58bcfea69bea525b0a772409ba667e82f576aaf1710b48a4e8ca8e0d6eef",
-              "moi_cd": 447844,
-              "moi_sha": "d9d632235cbd6357786145b2e2124e7caccf3b424ccd5cad1761cdaeea1ece88"
+              "moi_cd": 447842,
+              "moi_sha": "68fdaedb0588d5312b3469b80904639e54291480f052c1cb9549a558e7e4966b"
             },
             {
               "duong": "System/Resource/ResourceSizeTable.Product.rsizetable.zs",
@@ -22436,7 +22509,8 @@
             }
           ]
         }
-      ]
+      ],
+      "changelog": "1.1: sửa lại xưng hô cho hợp game thiếu nhi, bỏ tao–mày."
     },
     {
       "id": "pokopia-port",
@@ -22448,7 +22522,8 @@
         "Game port"
       ],
       "description": [
-        "Bản Việt hoá cho Pokémon Pokopia chạy bằng Ounce2NX. Chữ Việt nằm ở ngôn ngữ tiếng Anh."
+        "Hoá thành Ditto, xây dựng và chăm chút thế giới cùng các Pokémon. Bản port chạy trên Switch bằng Ounce2NX.",
+        "Chữ Việt nằm ở ngôn ngữ tiếng Anh. Có gói cho hai bản dữ liệu game: 3.0.0 và bản NSP 655360."
       ],
       "done": [
         "Lời thoại",
@@ -22502,6 +22577,44 @@
               "moi_sha": "b84e466921386ae8cdadeb619ef7612735dfe8c5d5d438c8ea9651f2474fd5b3"
             }
           ]
+        },
+        {
+          "build": "76a489f3bd3642fa5e18bd83d32c98ba",
+          "game_version": "655360",
+          "url": "https://lang-mam-muoi-dl.onepiece2406.workers.dev/pokopia-port_1.0_76a489f3.goi",
+          "size": 1461504,
+          "sha256": "59fb3f4e6771ff2c9dea46faf248bf9045d38da3d843df41f7a8fadf38eeba62",
+          "kind": "roi",
+          "files": [
+            {
+              "duong": "romfs/LD_C0_R.BIN",
+              "goc_cd": 247317504,
+              "goc_sha": "",
+              "moi_cd": 248535296,
+              "moi_sha": ""
+            },
+            {
+              "duong": "romfs/LI_C0_R.IDX",
+              "goc_cd": 393536,
+              "goc_sha": "86fb3fae4e3092594e45c350f7f12e4cbe4a53b513f07c1f38498f6ec988c0b1",
+              "moi_cd": 393536,
+              "moi_sha": "4c54d04e06367b067c0ef9cc43645c550bd9e0bbeef411f54fe00de88fadf8ae"
+            },
+            {
+              "duong": "romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x4b13d561.fdata",
+              "goc_cd": 264309,
+              "goc_sha": "",
+              "moi_cd": 491680,
+              "moi_sha": ""
+            },
+            {
+              "duong": "romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb",
+              "goc_cd": 5752340,
+              "goc_sha": "47f715d98cbe8718ce0c5e51dd4666c6587796a51f72b904a76bde8d227be786",
+              "moi_cd": 5752340,
+              "moi_sha": "0732fbce0d6bf3d1d7af5662d3740bb9002513f2d8918d5e0a0ec85ceeadb93c"
+            }
+          ]
         }
       ]
     }
@@ -22511,7 +22624,7 @@
     "title": "Bản Việt hoá mới",
     "text": "Assassin's Creed: The Rebel Collection đã trở lại với bản 4.4 làm lại từ đầu: phụ đề Black Flag, Freedom Cry và Rogue dịch lại tay toàn bộ (nhớ xoá thư mục bản cũ trước khi cài). Thêm game mới VA-11 Hall-A. Vào tab Kho để tải. Chúc bạn chơi vui!"
   },
-  "seq": 1798597547,
+  "seq": 1798696935,
   "donate": {
     "bank": "970436",
     "account": "0821000183358",
